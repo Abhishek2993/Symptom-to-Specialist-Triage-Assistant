@@ -1,0 +1,138 @@
+# Evaluation protocol
+
+**Version 0.2 (Phase 3).** This document fixes, in advance, how every reported number is
+produced, so that results cannot be shaped after seeing them. Changes are logged at the end.
+
+## 1. Data splits and what touches them
+
+| Split | Used for | Never used for |
+|---|---|---|
+| DDXPlus train | fitting models (NB on complete records; LightGBM on masked copies) | tuning, reporting |
+| DDXPlus validate | early stopping, temperature calibration, urgency-threshold tuning | reporting |
+| DDXPlus test | `make eval` only | any choice of model, threshold or hyper-parameter |
+| Semigran vignettes | final external check, run once on the frozen system (Phase 8) | any tuning |
+
+Population: adults (18+) for validation and test, matching the intended use. Training uses all
+ages, with age as a feature.
+
+## 2. Reference standards for urgency
+
+DDXPlus has no per-patient triage label. Two reference standards are used:
+
+- **Primary: `reference_urgency` per condition** (`knowledge/conditions.yaml`). This is the
+  urgency a typical adult presentation of the condition warrants, written by the author and
+  pending clinician review. It differs on purpose from DDXPlus severity, which measures how
+  serious a disease is, not how fast care is needed. A suspected cancer, for example, needs a
+  fast-track referral within weeks, not the emergency department.
+- **Sensitivity analysis: DDXPlus severity** (1 = most severe). Severity 1-2 → EMERGENCY,
+  3 → URGENT, 4-5 → ROUTINE.
+
+Both are condition-level labels: every patient with a given condition gets the same reference.
+They cannot capture a severe presentation of a usually mild condition. That case is what the
+red-flag rules exist for, and it is evaluated on clinical vignettes, not on DDXPlus.
+
+## 3. Observation settings
+
+DDXPlus records are complete. To approximate a questionnaire, each test record is **masked**:
+
+- the initial complaint (DDXPlus `INITIAL_EVIDENCE`) and its parent questions are always known;
+- every other askable question is answered with probability *r*. Child questions are only
+  askable when their parent is answered positively; children of a parent answered "no" are
+  known at their default;
+- *r* ∈ {100%, 50%, 25%, 10%}; 100% is the standard, fully observed DDXPlus setting;
+- the mask is seeded and identical for every model.
+
+Random masking is a stand-in. Phase 3 replaces it with the real adaptive questionnaire
+(simulated patients answering questions chosen by information gain), and that interactive
+number becomes the headline.
+
+## 3a. Interactive evaluation (Phase 3, the headline)
+
+Simulated patients replace random masking. For each of 3,000 test adults, sampled at random
+with a fixed seed:
+
+1. **Red-flag screening** (`rules/`) is answered from the complete record through
+   `knowledge/ddxplus_redflag_map.yaml`. The 8 findings with no DDXPlus equivalent (e.g.
+   suicidal thoughts, heavy bleeding) are answered "no", so rules that depend only on them
+   cannot fire on DDXPlus.
+2. **Questionnaire:** age, sex and the chief complaint (`INITIAL_EVIDENCE`) are known at step 0.
+   Up to 12 further questions are asked by a policy and answered truthfully from the record.
+   Children of a question answered "no" are settled without being asked.
+3. **After every question** the Phase 2 models (unchanged, thresholds from validation) give a
+   differential and an urgency. Final urgency = max(model, red flags).
+
+Policies, all on the same patients with the same models:
+
+- information gain (greedy EIG under naive Bayes, Monte Carlo with 32 samples for
+  multi-choice questions);
+- fixed order (questions ranked once by EIG at the population prior);
+- random (askable questions in random order).
+
+The red-flag layer ablation compares three arms: red flags only, model only, and model + red
+flags. Every arm uses the same reference standard (§2).
+
+Disclosure: while building the engine, a 200-patient preliminary run on test patients
+(naive Bayes fitted on 50k training patients) was inspected to check that the engine worked.
+No setting was changed in response. The budget (12, from the project brief) and the Monte Carlo
+sample count were fixed beforehand, and the engine has no other tunable parameter.
+
+Simulated patients are an upper bound: they never misunderstand a question, never answer
+inconsistently, and their answers come from the same generator the models learned.
+
+## 4. Metrics
+
+| Metric | Definition |
+|---|---|
+| Top-k accuracy | true pathology among the k most probable (k = 1, 3, 5) |
+| NLL | mean −log P(true pathology) |
+| ECE | expected calibration error of the top-1 probability, 15 equal-width bins |
+| **Under-triage** (headline) | predicted urgency < reference urgency, any levels |
+| Dangerous under-triage | reference EMERGENCY, predicted ROUTINE |
+| Emergency sensitivity | among reference-EMERGENCY patients, share predicted EMERGENCY |
+| Over-triage | predicted urgency > reference urgency |
+| Specialist match | recommended specialist = true condition's primary specialist (strict: emergency referrals from over-triage and generalist fallbacks count as misses) |
+
+All rates have a 95% percentile-bootstrap CI: 1,000 resamples of test patients (200 for ECE),
+seed fixed in the config.
+
+## 5. Urgency policy and its tuning
+
+Risk-weighted over the differential ([ADR 0005](adr/0005-reference-standard-and-risk-weighted-urgency.md)):
+EMERGENCY if the summed probability of EMERGENCY-level conditions ≥ τ_E, else URGENT if the
+summed probability of URGENT-or-worse conditions ≥ τ_U, else ROUTINE. The thresholds are
+chosen on the validation split as the largest values that reach the target sensitivities
+(`configs/phase2.yaml`: 99% emergency, 95% urgent-or-worse). They are then applied unchanged
+to test. The report shows the full sensitivity / over-triage curve so that a different
+operating point can be judged.
+
+## 6. External validation: Semigran et al. (2015) vignettes, protocol
+
+Semigran HL, Linder JA, Gidengil C, Mehrotra A. *Evaluation of symptom checkers for self
+diagnosis and triage: audit study.* BMJ 2015;351:h3480. The paper used 45 standardised patient
+vignettes (15 emergent, 15 non-emergent, 15 self-care).
+
+1. **Encode once, before the system is ever run on them.** Each vignette's findings are mapped
+   to DDXPlus evidences and red-flag findings by a person who has not seen the system's output
+   on it. Findings with no DDXPlus equivalent are recorded as unmapped, not dropped silently.
+2. **Freeze:** the encoded file's SHA-256 is committed. The evaluation refuses to run if the
+   file changes.
+3. **Map triage levels:** emergent → EMERGENCY; non-emergent → URGENT or ROUTINE (both count as
+   correct); self-care → ROUTINE (this system has no self-care level, a stated limitation).
+4. **Report:** triage accuracy and under-triage with exact binomial CIs (n = 45, so a CI is
+   about ±14 percentage points), next to the published symptom-checker figures. Diagnosis
+   accuracy only for vignettes whose condition is among the 49 DDXPlus pathologies.
+5. **One run** on the frozen Phase 8 system. Any later re-run is reported as such.
+
+Status: not started. The encoding needs the real `release_evidences.json`.
+
+## 7. What these numbers do not show
+
+DDXPlus is synthetic, generated by a rule-based system from a proprietary knowledge base. High
+accuracy, particularly at 100% observed, mostly shows that a model has learned that generator.
+It is not evidence of clinical validity. The reference urgency per condition is the author's
+draft. Every report says so.
+
+## Change log
+
+- 0.1 (Phase 2): initial protocol.
+- 0.2 (Phase 3): interactive evaluation (§3a) added before the official run.

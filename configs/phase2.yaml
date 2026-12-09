@@ -1,0 +1,46 @@
+# Phase 2 baselines on the real DDXPlus (English) release.
+# Run: make train && make eval   (needs `make data` first)
+#
+# Memory: the LightGBM matrix is (max_patients x (1 + augment_copies)) rows x ~900 float32
+# columns, about 2.7 GB with these defaults. Lower max_patients on a small machine.
+name: phase2
+seed: 20261103
+data_dir: data/raw/ddxplus
+lock_file: manifests/ddxplus_en.lock.json
+artifacts_dir: data/models/phase2
+report_dir: eval/reports/phase2
+
+train:
+  max_patients: 250000          # of ~1.0 M train patients (all ages; age is a feature)
+  validation_patients: 50000    # adults; early stopping, calibration, threshold tuning
+  augment_copies: 2             # masked copies per patient ...
+  include_complete_copy: true   # ... plus the complete record
+  keep_prob: [0.05, 1.0]        # per-row share of questions answered, uniform
+  nb_alpha: 1.0
+  gbm:
+    num_boost_round: 1000
+    early_stopping_rounds: 30
+    params:
+      learning_rate: 0.1
+      num_leaves: 63
+
+urgency:                        # tuned on validation, applied unchanged to test
+  emergency_sensitivity: 0.99
+  urgent_sensitivity: 0.95
+
+specialist_min_confidence: 0.5
+
+evaluation:
+  population: adults
+  max_patients: null            # whole test split
+  observation_rates: [1.0, 0.5, 0.25, 0.1]
+  bootstrap_resamples: 1000
+
+# Phase 3: interactive evaluation (make eval-interactive). Uses the Phase 2 models.
+questionnaire:
+  n_patients: 3000              # random sample of test adults (seeded)
+  max_questions: 12
+  mc_samples: 32
+  policies: [information_gain, fixed_order, random]
+  report_steps: [0, 4, 8, 12]
+  report_dir: eval/reports/phase3

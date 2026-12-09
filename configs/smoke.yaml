@@ -1,0 +1,29 @@
+# End-to-end pipeline check on SYNTHETIC data (triage.data.synthetic). Not results.
+# Run: make smoke   (outputs go under data/smoke/, which is git-ignored)
+name: smoke
+seed: 7
+data_dir: data/smoke/ddxplus
+artifacts_dir: data/smoke/models
+report_dir: data/smoke/report
+
+train:
+  max_patients: 4000
+  validation_patients: 1000
+  augment_copies: 2
+  gbm:
+    num_boost_round: 60
+    early_stopping_rounds: 10
+    params: {num_leaves: 15, min_data_in_leaf: 20}
+
+evaluation:
+  population: adults
+  observation_rates: [1.0, 0.5, 0.25, 0.1]
+  bootstrap_resamples: 100
+
+questionnaire:
+  n_patients: 150
+  max_questions: 6
+  mc_samples: 8
+  report_steps: [0, 3, 6]
+  report_dir: data/smoke/report_interactive
+  redflag_map: data/smoke/ddxplus/synthetic_redflag_map.yaml
