@@ -1,0 +1,588 @@
+# Corpus manifest: which sources may be used to explain each DDXPlus condition.
+#
+# STATUS: draft, author's review, not clinically reviewed.
+#
+# Tier 1 - MedlinePlus Health Topics (NLM). Health-topic summaries are public domain (US federal
+#   government work); terms checked 2026-12-09 at https://medlineplus.gov/about/using/usingcontent/.
+#   `fit`: specific = the topic is about this condition;
+#          mentions = a broader topic whose summary names the condition.
+#   Topics that are only loosely related (they do not name the condition) are NOT listed: an
+#   explanation built on them would not be grounded in a source about that condition.
+# Tier 2 - review articles from the PubMed Central open-access subset, selected with the PubMed
+#   connector (docs/data/PUBMED_LICENCE_REVIEW.md). Only CC BY and CC BY-NC(-SA) licences;
+#   no-derivatives (ND), all-rights-reserved and unstated licences are excluded. The licence is
+#   re-verified from each downloaded full text at build time; a mismatch drops the article.
+#   `relevance`: core = patient-relevant overview / guideline / diagnosis review;
+#                partial = relevant but narrow, mechanistic or management-only.
+# A condition with no listed source gets no explanation: the system says
+# "insufficient information - see a general physician".
+
+version: "0.1.0"
+review_status: draft
+medlineplus_snapshot: "2026-12-09"
+sources:
+  medlineplus:
+    tier: 1
+    licence: public-domain
+    terms_url: https://medlineplus.gov/about/using/usingcontent/
+    terms_checked: "2026-12-09"
+    attribution: "Source: MedlinePlus, National Library of Medicine."
+    excluded: A.D.A.M. Medical Encyclopedia, drug and herb monographs (copyrighted, licensed to MedlinePlus only)
+  pmc:
+    tier: 2
+    licences_allowed: [CC-BY, CC-BY-SA, CC-BY-NC, CC-BY-NC-SA]
+    full_text_from: https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML
+    attribution: "{authors_short}. {title} {journal} {year}. doi:{doi}. Licence: {licence}."
+
+conditions:
+  - name: "Acute COPD exacerbation / infection"
+    medlineplus:
+      - {id: "27", title: "COPD", url: https://medlineplus.gov/copd.html, fit: specific}
+    pmc:
+      - pmcid: PMC10218914
+        pmid: "37240474"
+        doi: "10.3390/jcm12103369"
+        title: "COPD Exacerbation: Why It Is Important to Avoid ICU Admission."
+        journal: "J Clin Med"
+        year: 2023
+        licence: CC-BY-4.0
+        relevance: partial
+  - name: "Acute dystonic reactions"
+    medlineplus: []
+    pmc:
+      - pmcid: PMC11883798
+        pmid: "39925222"
+        doi: "10.1192/j.eurpsy.2025.18"
+        title: "The epidemiology and phenomenology of non-antipsychotic-induced dystonia: a hybrid systematic-narrative review."
+        journal: "Eur Psychiatry"
+        year: 2025
+        licence: CC-BY-4.0
+        relevance: core
+      - pmcid: PMC7770213
+        pmid: "32900259"
+        doi: "10.1177/0269881120944156"
+        title: "Neurobiological mechanisms associated with antipsychotic drug-induced dystonia."
+        journal: "J Psychopharmacol"
+        year: 2021
+        licence: CC-BY-4.0
+        relevance: partial
+  - name: "Acute laryngitis"
+    medlineplus:
+      - {id: "1660", title: "Throat Disorders", url: https://medlineplus.gov/throatdisorders.html, fit: mentions}
+    pmc: []
+  - name: "Acute otitis media"
+    medlineplus:
+      - {id: "115", title: "Ear Infections", url: https://medlineplus.gov/earinfections.html, fit: specific}
+    pmc:
+      - pmcid: PMC5446546
+        pmid: "28616364"
+        doi: "10.1007/s40136-017-0151-7"
+        title: "Recurrent Acute Otitis Media: What Are the Options for Treatment and Prevention?"
+        journal: "Curr Otorhinolaryngol Rep"
+        year: 2017
+        licence: CC-BY-4.0
+        relevance: partial
+      - pmcid: PMC7228535
+        pmid: "32371515"
+        doi: "10.1136/bmjopen-2019-035343"
+        title: "Clinical practice guidelines for acute otitis media in children: a systematic review and appraisal of European national guidelines."
+        journal: "BMJ Open"
+        year: 2020
+        licence: CC-BY
+        relevance: partial
+  - name: "Acute pulmonary edema"
+    medlineplus: []
+    pmc:
+      - pmcid: PMC10604083
+        pmid: "37887077"
+        doi: "10.3390/arm91050034"
+        title: "Cardiogenic Pulmonary Edema in Emergency Medicine."
+        journal: "Adv Respir Med"
+        year: 2023
+        licence: CC-BY-4.0
+        relevance: core
+  - name: "Acute rhinosinusitis"
+    medlineplus:
+      - {id: "404", title: "Sinusitis", url: https://medlineplus.gov/sinusitis.html, fit: specific}
+    pmc: []
+  - name: "Allergic sinusitis"
+    medlineplus:
+      - {id: "4746", title: "Hay Fever", url: https://medlineplus.gov/hayfever.html, fit: specific}
+      - {id: "404", title: "Sinusitis", url: https://medlineplus.gov/sinusitis.html, fit: specific}
+    pmc: []
+  - name: "Anaphylaxis"
+    medlineplus:
+      - {id: "6257", title: "Anaphylaxis", url: https://medlineplus.gov/anaphylaxis.html, fit: specific}
+    pmc: []
+  - name: "Anemia"
+    medlineplus:
+      - {id: "139", title: "Anemia", url: https://medlineplus.gov/anemia.html, fit: specific}
+    pmc:
+      - pmcid: PMC10383547
+        pmid: "37513543"
+        doi: "10.3390/nu15143125"
+        title: "Prevention and Management of Iron Deficiency/Iron-Deficiency Anemia in Women: An Asian Expert Consensus."
+        journal: "Nutrients"
+        year: 2023
+        licence: CC-BY-4.0
+        relevance: core
+      - pmcid: PMC11012269
+        pmid: "38610814"
+        doi: "10.3390/jcm13072049"
+        title: "Anemia and Its Connections to Inflammation in Older Adults: A Review."
+        journal: "J Clin Med"
+        year: 2024
+        licence: CC-BY-4.0
+        relevance: core
+  - name: "Atrial fibrillation"
+    medlineplus:
+      - {id: "4964", title: "Atrial Fibrillation", url: https://medlineplus.gov/atrialfibrillation.html, fit: specific}
+    pmc:
+      - pmcid: PMC8744894
+        pmid: "35008432"
+        doi: "10.3390/ijms23010006"
+        title: "Atrial Fibrillation: Pathogenesis, Predisposing Factors, and Genetics."
+        journal: "Int J Mol Sci"
+        year: 2021
+        licence: CC-BY-4.0
+        relevance: partial
+  - name: "Boerhaave"
+    medlineplus: []
+    pmc:
+      - pmcid: PMC12524210
+        pmid: "41095682"
+        doi: "10.3390/diagnostics15192463"
+        title: "Boerhaave Syndrome-Narrative Review."
+        journal: "Diagnostics (Basel)"
+        year: 2025
+        licence: CC-BY-4.0
+        relevance: core
+      - pmcid: PMC12734992
+        pmid: "41465803"
+        doi: "10.3390/life15121865"
+        title: "Laparoscopic Management of Boerhaave Syndrome: Case Series and Narrative Review."
+        journal: "Life (Basel)"
+        year: 2025
+        licence: CC-BY-4.0
+        relevance: partial
+  - name: "Bronchiectasis"
+    medlineplus:
+      - {id: "5977", title: "Bronchial Disorders", url: https://medlineplus.gov/bronchialdisorders.html, fit: mentions}
+    pmc: []
+  - name: "Bronchiolitis"
+    medlineplus:
+      - {id: "3101", title: "Respiratory Syncytial Virus Infections", url: https://medlineplus.gov/respiratorysyncytialvirusinfections.html, fit: mentions}
+      - {id: "5977", title: "Bronchial Disorders", url: https://medlineplus.gov/bronchialdisorders.html, fit: mentions}
+    pmc: []
+  - name: "Bronchitis"
+    medlineplus:
+      - {id: "5755", title: "Acute Bronchitis", url: https://medlineplus.gov/acutebronchitis.html, fit: specific}
+      - {id: "1608", title: "Chronic Bronchitis", url: https://medlineplus.gov/chronicbronchitis.html, fit: specific}
+    pmc: []
+  - name: "Bronchospasm / acute asthma exacerbation"
+    medlineplus:
+      - {id: "2", title: "Asthma", url: https://medlineplus.gov/asthma.html, fit: specific}
+    pmc: []
+  - name: "Chagas"
+    medlineplus:
+      - {id: "3660", title: "Chagas Disease", url: https://medlineplus.gov/chagasdisease.html, fit: specific}
+    pmc:
+      - pmcid: PMC10344417
+        pmid: "37377258"
+        doi: "10.36660/abc.20230269"
+        title: "SBC Guideline on the Diagnosis and Treatment of Patients with Cardiomyopathy of Chagas Disease - 2023."
+        journal: "Arq Bras Cardiol"
+        year: 2023
+        licence: CC-BY-4.0
+        relevance: core
+      - pmcid: PMC12407112
+        pmid: "40866797"
+        doi: "10.3201/eid3109.241700"
+        title: "Chagas Disease, an Endemic Disease in the United States."
+        journal: "Emerg Infect Dis"
+        year: 2025
+        licence: CC-BY-4.0
+        relevance: partial
+  - name: "Chronic rhinosinusitis"
+    medlineplus:
+      - {id: "404", title: "Sinusitis", url: https://medlineplus.gov/sinusitis.html, fit: specific}
+    pmc: []
+  - name: "Cluster headache"
+    medlineplus:
+      - {id: "273", title: "Headache", url: https://medlineplus.gov/headache.html, fit: mentions}
+    pmc: []
+  - name: "Croup"
+    medlineplus:
+      - {id: "6292", title: "Croup", url: https://medlineplus.gov/croup.html, fit: specific}
+    pmc: []
+  - name: "Ebola"
+    medlineplus:
+      - {id: "6202", title: "Ebola", url: https://medlineplus.gov/ebola.html, fit: specific}
+    pmc:
+      - pmcid: PMC6784166
+        pmid: "31450596"
+        doi: "10.3390/v11090780"
+        title: "Pulmonary Involvement during the Ebola Virus Disease."
+        journal: "Viruses"
+        year: 2019
+        licence: CC-BY-4.0
+        relevance: partial
+  - name: "Epiglottitis"
+    medlineplus: []
+    pmc:
+      - pmcid: PMC10351101
+        pmid: "36946336"
+        doi: "10.17305/bb.2022.8861"
+        title: "Acute epiglottitis caused by COVID-19: A systematic review."
+        journal: "Biomol Biomed"
+        year: 2023
+        licence: CC-BY-4.0
+        relevance: partial
+  - name: "GERD"
+    medlineplus:
+      - {id: "512", title: "GERD", url: https://medlineplus.gov/gerd.html, fit: specific}
+      - {id: "1653", title: "Heartburn", url: https://medlineplus.gov/heartburn.html, fit: specific}
+    pmc: []
+  - name: "Guillain-Barr\u00e9 syndrome"
+    medlineplus:
+      - {id: "1234", title: "Guillain-Barre Syndrome", url: https://medlineplus.gov/guillainbarresyndrome.html, fit: specific}
+    pmc:
+      - pmcid: PMC6821638
+        pmid: "31541214"
+        doi: "10.1038/s41582-019-0250-9"
+        title: "Diagnosis and management of Guillain-Barr\u00e9 syndrome in ten steps."
+        journal: "Nat Rev Neurol"
+        year: 2019
+        licence: CC-BY-4.0
+        relevance: core
+  - name: "HIV (initial infection)"
+    medlineplus:
+      - {id: "1", title: "HIV", url: https://medlineplus.gov/hiv.html, fit: specific}
+    pmc: []
+  - name: "Influenza"
+    medlineplus:
+      - {id: "299", title: "Flu", url: https://medlineplus.gov/flu.html, fit: specific}
+    pmc:
+      - pmcid: PMC5141587
+        pmid: "27927672"
+        doi: "10.1136/bmj.i6258"
+        title: "Influenza."
+        journal: "BMJ"
+        year: 2016
+        licence: CC-BY-NC-3.0
+        relevance: core
+  - name: "Inguinal hernia"
+    medlineplus:
+      - {id: "283", title: "Hernia", url: https://medlineplus.gov/hernia.html, fit: specific}
+    pmc: []
+  - name: "Larygospasm"
+    medlineplus: []
+    pmc:
+      - pmcid: PMC7164444
+        pmid: "32317893"
+        doi: "10.4103/sja.SJA_604_19"
+        title: "Negative pressure pulmonary edema following laryngospasm."
+        journal: "Saudi J Anaesth"
+        year: 2020
+        licence: CC-BY-NC-SA-4.0
+        relevance: partial
+  - name: "Localized edema"
+    medlineplus:
+      - {id: "1229", title: "Edema", url: https://medlineplus.gov/edema.html, fit: specific}
+    pmc: []
+  - name: "Myasthenia gravis"
+    medlineplus:
+      - {id: "336", title: "Myasthenia Gravis", url: https://medlineplus.gov/myastheniagravis.html, fit: specific}
+    pmc: []
+  - name: "Myocarditis"
+    medlineplus: []
+    pmc: []
+  - name: "PSVT"
+    medlineplus: []
+    pmc: []
+  - name: "Pancreatic neoplasm"
+    medlineplus:
+      - {id: "469", title: "Pancreatic Cancer", url: https://medlineplus.gov/pancreaticcancer.html, fit: specific}
+    pmc:
+      - pmcid: PMC6250924
+        pmid: "30487695"
+        doi: "10.3748/wjg.v24.i43.4846"
+        title: "Pancreatic cancer: A review of clinical diagnosis, epidemiology, treatment and outcomes."
+        journal: "World J Gastroenterol"
+        year: 2018
+        licence: CC-BY-NC-4.0
+        relevance: core
+      - pmcid: PMC7768873
+        pmid: "33357065"
+        doi: "10.1177/1533033820962117"
+        title: "Pancreatic Cancer: A Review of Risk Factors, Diagnosis, and Treatment."
+        journal: "Technol Cancer Res Treat"
+        year: 2020
+        licence: CC-BY-NC-4.0
+        relevance: core
+  - name: "Panic attack"
+    medlineplus:
+      - {id: "601", title: "Panic Disorder", url: https://medlineplus.gov/panicdisorder.html, fit: specific}
+    pmc:
+      - pmcid: PMC5717132
+        pmid: "29238651"
+        doi: "10.1007/s40501-017-0128-7"
+        title: "Management of Treatment-Resistant Panic Disorder."
+        journal: "Curr Treat Options Psychiatry"
+        year: 2017
+        licence: CC-BY-4.0
+        relevance: partial
+      - pmcid: PMC8767458
+        pmid: "35045991"
+        doi: "10.1136/bmj-2021-066084"
+        title: "Drug treatment for panic disorder with or without agoraphobia: systematic review and network meta-analysis of randomised controlled trials."
+        journal: "BMJ"
+        year: 2022
+        licence: CC-BY-NC
+        relevance: partial
+  - name: "Pericarditis"
+    medlineplus:
+      - {id: "5664", title: "Pericardial Disorders", url: https://medlineplus.gov/pericardialdisorders.html, fit: specific}
+    pmc:
+      - pmcid: PMC6497510
+        pmid: "31086751"
+        doi: "10.7759/cureus.4166"
+        title: "Pericarditis in Lupus."
+        journal: "Cureus"
+        year: 2019
+        licence: CC-BY-3.0
+        relevance: partial
+  - name: "Pneumonia"
+    medlineplus:
+      - {id: "363", title: "Pneumonia", url: https://medlineplus.gov/pneumonia.html, fit: specific}
+    pmc: []
+  - name: "Possible NSTEMI / STEMI"
+    medlineplus:
+      - {id: "5", title: "Heart Attack", url: https://medlineplus.gov/heartattack.html, fit: specific}
+    pmc:
+      - pmcid: PMC4592169
+        pmid: "26466071"
+        doi: "10.5935/abc.20150118"
+        title: "SBC guidelines on unstable angina and non-ST-elevation myocardial infarction: executive summary."
+        journal: "Arq Bras Cardiol"
+        year: 2015
+        licence: CC-BY-4.0
+        relevance: core
+      - pmcid: PMC4943796
+        pmid: "26466065"
+        doi: "10.1590/S1679-45082015RW3172"
+        title: "Acute management of unstable angina and non-ST segment elevation myocardial infarction."
+        journal: "Einstein (Sao Paulo)"
+        year: 2015
+        licence: CC-BY-4.0
+        relevance: core
+  - name: "Pulmonary embolism"
+    medlineplus:
+      - {id: "377", title: "Pulmonary Embolism", url: https://medlineplus.gov/pulmonaryembolism.html, fit: specific}
+    pmc:
+      - pmcid: PMC11428250
+        pmid: "39335450"
+        doi: "10.3390/biomedicines12091936"
+        title: "Decoding Pulmonary Embolism: Pathophysiology, Diagnosis, and Treatment."
+        journal: "Biomedicines"
+        year: 2024
+        licence: CC-BY-4.0
+        relevance: core
+      - pmcid: PMC8880178
+        pmid: "35202207"
+        doi: "10.3390/tomography8010042"
+        title: "Acute Pulmonary Embolism: Prognostic Role of Computed Tomography Pulmonary Angiography (CTPA)."
+        journal: "Tomography"
+        year: 2022
+        licence: CC-BY-4.0
+        relevance: partial
+  - name: "Pulmonary neoplasm"
+    medlineplus:
+      - {id: "86", title: "Lung Cancer", url: https://medlineplus.gov/lungcancer.html, fit: specific}
+    pmc:
+      - pmcid: PMC7618360
+        pmid: "41114991"
+        doi: "10.1001/jama.2025.17695"
+        title: "Lung Cancer in Nonsmoking Individuals: A Review."
+        journal: "JAMA"
+        year: 2025
+        licence: CC-BY-4.0
+        relevance: core
+      - pmcid: PMC8395394
+        pmid: "34445366"
+        doi: "10.3390/ijms22168661"
+        title: "Current and Future Development in Lung Cancer Diagnosis."
+        journal: "Int J Mol Sci"
+        year: 2021
+        licence: CC-BY-4.0
+        relevance: core
+  - name: "SLE"
+    medlineplus:
+      - {id: "82", title: "Lupus", url: https://medlineplus.gov/lupus.html, fit: specific}
+    pmc:
+      - pmcid: PMC12293469
+        pmid: "40710333"
+        doi: "10.3390/cells14141080"
+        title: "Pathogenesis of Autoimmunity/Systemic Lupus Erythematosus (SLE)."
+        journal: "Cells"
+        year: 2025
+        licence: CC-BY-4.0
+        relevance: partial
+      - pmcid: PMC8301935
+        pmid: "34206696"
+        doi: "10.3390/biom11070928"
+        title: "Clinical and Immunological Biomarkers for Systemic Lupus Erythematosus."
+        journal: "Biomolecules"
+        year: 2021
+        licence: CC-BY-4.0
+        relevance: partial
+  - name: "Sarcoidosis"
+    medlineplus:
+      - {id: "389", title: "Sarcoidosis", url: https://medlineplus.gov/sarcoidosis.html, fit: specific}
+    pmc:
+      - pmcid: PMC7159433
+        pmid: "32293205"
+        doi: "10.1164/rccm.202002-0251ST"
+        title: "Diagnosis and Detection of Sarcoidosis. An Official American Thoracic Society Clinical Practice Guideline."
+        journal: "Am J Respir Crit Care Med"
+        year: 2020
+        licence: CC-BY-NC-4.0
+        relevance: core
+      - pmcid: PMC8066110
+        pmid: "33807303"
+        doi: "10.3390/cells10040766"
+        title: "Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis."
+        journal: "Cells"
+        year: 2021
+        licence: CC-BY-4.0
+        relevance: core
+  - name: "Scombroid food poisoning"
+    medlineplus: []
+    pmc:
+      - pmcid: PMC13661066
+        pmid: "37171436"
+        doi: "10.4103/singaporemedj.SMJ-2021-323"
+        title: "Scombroid poisoning: an anaphylaxis mimic."
+        journal: "Singapore Med J"
+        year: 2026
+        licence: CC-BY-NC-SA-4.0
+        relevance: core
+      - pmcid: PMC9128715
+        pmid: "35313278"
+        doi: "10.4269/ajtmh.21-1345"
+        title: "Scombroid Fish Poisoning."
+        journal: "Am J Trop Med Hyg"
+        year: 2022
+        licence: CC-BY-4.0
+        relevance: core
+      - pmcid: PMC9821622
+        pmid: "36614252"
+        doi: "10.3390/ijms24010809"
+        title: "Molecular Mechanisms of Scombroid Food Poisoning."
+        journal: "Int J Mol Sci"
+        year: 2023
+        licence: CC-BY-4.0
+        relevance: partial
+  - name: "Spontaneous pneumothorax"
+    medlineplus:
+      - {id: "6143", title: "Collapsed Lung", url: https://medlineplus.gov/collapsedlung.html, fit: specific}
+    pmc:
+      - pmcid: PMC8836443
+        pmid: "35159942"
+        doi: "10.3390/jcm11030490"
+        title: "Aetiology of Primary Spontaneous Pneumothorax."
+        journal: "J Clin Med"
+        year: 2022
+        licence: CC-BY-4.0
+        relevance: core
+      - pmcid: PMC8432077
+        pmid: "34501282"
+        doi: "10.3390/jcm10173835"
+        title: "Thoracoscopy for Spontaneous Pneumothorax."
+        journal: "J Clin Med"
+        year: 2021
+        licence: CC-BY-4.0
+        relevance: partial
+  - name: "Spontaneous rib fracture"
+    medlineplus: []
+    pmc:
+      - pmcid: PMC11864390
+        pmid: "40026458"
+        doi: "10.56305/001c.82211"
+        title: "Rib Fracture Management in Older Adults: A Scoping Review."
+        journal: "J Brown Hosp Med"
+        year: 2023
+        licence: CC-BY-NC-4.0
+        relevance: partial
+  - name: "Stable angina"
+    medlineplus:
+      - {id: "142", title: "Angina", url: https://medlineplus.gov/angina.html, fit: specific}
+    pmc:
+      - pmcid: PMC3945741
+        pmid: "24483947"
+        doi: "10.1186/1471-2261-14-14"
+        title: "Impact of self-management interventions on stable angina symptoms and health-related quality of life: a meta-analysis."
+        journal: "BMC Cardiovasc Disord"
+        year: 2014
+        licence: CC-BY-2.0
+        relevance: partial
+      - pmcid: PMC6560669
+        pmid: "31245012"
+        doi: "10.1136/openhrt-2018-000989"
+        title: "Exercise-based cardiac rehabilitation for stable angina: systematic review and meta-analysis."
+        journal: "Open Heart"
+        year: 2019
+        licence: CC-BY-4.0
+        relevance: partial
+  - name: "Tuberculosis"
+    medlineplus:
+      - {id: "41", title: "Tuberculosis", url: https://medlineplus.gov/tuberculosis.html, fit: specific}
+    pmc: []
+  - name: "URTI"
+    medlineplus:
+      - {id: "196", title: "Common Cold", url: https://medlineplus.gov/commoncold.html, fit: specific}
+    pmc: []
+  - name: "Unstable angina"
+    medlineplus:
+      - {id: "142", title: "Angina", url: https://medlineplus.gov/angina.html, fit: specific}
+    pmc:
+      - pmcid: PMC4592169
+        pmid: "26466071"
+        doi: "10.5935/abc.20150118"
+        title: "SBC guidelines on unstable angina and non-ST-elevation myocardial infarction: executive summary."
+        journal: "Arq Bras Cardiol"
+        year: 2015
+        licence: CC-BY-4.0
+        relevance: core
+      - pmcid: PMC4943796
+        pmid: "26466065"
+        doi: "10.1590/S1679-45082015RW3172"
+        title: "Acute management of unstable angina and non-ST segment elevation myocardial infarction."
+        journal: "Einstein (Sao Paulo)"
+        year: 2015
+        licence: CC-BY-4.0
+        relevance: core
+  - name: "Viral pharyngitis"
+    medlineplus:
+      - {id: "4748", title: "Sore Throat", url: https://medlineplus.gov/sorethroat.html, fit: specific}
+    pmc: []
+  - name: "Whooping cough"
+    medlineplus:
+      - {id: "461", title: "Whooping Cough", url: https://medlineplus.gov/whoopingcough.html, fit: specific}
+    pmc:
+      - pmcid: PMC4896922
+        pmid: "27376050"
+        doi: "10.3389/fped.2016.00052"
+        title: "Rediscovering Pertussis."
+        journal: "Front Pediatr"
+        year: 2016
+        licence: CC-BY-4.0
+        relevance: core
+      - pmcid: PMC7746252
+        pmid: "32298213"
+        doi: "10.1080/21645515.2020.1738168"
+        title: "Pertussis in high-risk groups: an overview of the past quarter-century."
+        journal: "Hum Vaccin Immunother"
+        year: 2020
+        licence: CC-BY-4.0
+        relevance: partial

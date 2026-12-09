@@ -1,0 +1,1175 @@
+{
+ "37240474": {
+  "condition": "Acute COPD exacerbation / infection",
+  "pmc": "PMC10218914",
+  "doi": "10.3390/jcm12103369",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "27434033": {
+  "condition": "Acute COPD exacerbation / infection",
+  "pmc": "PMC4951145",
+  "doi": "10.1371/journal.pone.0158843",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "36601561": {
+  "condition": "Acute COPD exacerbation / infection",
+  "licence": null,
+  "verdict": "reject"
+ },
+ "18229562": {
+  "condition": "Acute COPD exacerbation / infection",
+  "licence": "all rights reserved",
+  "verdict": "reject"
+ },
+ "34170335": {
+  "condition": "Acute laryngitis",
+  "licence": null,
+  "verdict": "reject"
+ },
+ "42936441": {
+  "condition": "Acute laryngitis",
+  "licence": null,
+  "verdict": "reject"
+ },
+ "38428330": {
+  "condition": "Acute laryngitis",
+  "licence": "all rights reserved",
+  "verdict": "reject"
+ },
+ "27749540": {
+  "condition": "Acute laryngitis",
+  "licence": "CC BY-ND 4.0",
+  "verdict": "reject_nd"
+ },
+ "32371515": {
+  "condition": "Acute otitis media",
+  "pmc": "PMC7228535",
+  "doi": "10.1136/bmjopen-2019-035343",
+  "licence": "CC BY (statement: re-use permitted under CC BY)",
+  "verdict": "accept"
+ },
+ "38885271": {
+  "condition": "Acute otitis media",
+  "pmc": "PMC11182555",
+  "doi": "10.1371/journal.pone.0304742",
+  "licence": "CC BY (statement: Creative Commons Attribution License)",
+  "verdict": "accept"
+ },
+ "22968233": {
+  "condition": "Acute otitis media",
+  "licence": "free access, no licence",
+  "verdict": "reject"
+ },
+ "28616364": {
+  "condition": "Acute otitis media",
+  "pmc": "PMC5446546",
+  "doi": "10.1007/s40136-017-0151-7",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "37887077": {
+  "condition": "Acute pulmonary edema",
+  "pmc": "PMC10604083",
+  "doi": "10.3390/arm91050034",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "37614417": {
+  "condition": "Acute pulmonary edema",
+  "licence": null,
+  "verdict": "reject"
+ },
+ "22429697": {
+  "condition": "Acute pulmonary edema",
+  "licence": null,
+  "verdict": "reject"
+ },
+ "30100770": {
+  "condition": "Acute pulmonary edema",
+  "pmc": "PMC6067793",
+  "doi": "10.2147/OAJSM.S140028",
+  "licence": "CC BY-NC 3.0",
+  "verdict": "accept_nc"
+ },
+ "32495003": {
+  "condition": "Acute rhinosinusitis",
+  "licence": "free access, no licence",
+  "verdict": "reject"
+ },
+ "24700347": {
+  "condition": "Acute rhinosinusitis",
+  "licence": "free access, no licence",
+  "verdict": "reject"
+ },
+ "40575453": {
+  "condition": "Acute rhinosinusitis",
+  "licence": null,
+  "verdict": "reject"
+ },
+ "19144302": {
+  "condition": "Acute rhinosinusitis",
+  "licence": "all rights reserved",
+  "verdict": "reject"
+ },
+ "41324154": {
+  "condition": "Allergic sinusitis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "39731198": {
+  "condition": "Allergic sinusitis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "39351215": {
+  "condition": "Allergic sinusitis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "35463011": {
+  "condition": "Allergic sinusitis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "36219943": {
+  "condition": "Anaphylaxis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "39654057": {
+  "condition": "Anaphylaxis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "40802080": {
+  "condition": "Anaphylaxis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "38866583": {
+  "condition": "Anaphylaxis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "38610814": {
+  "condition": "Anemia",
+  "pmc": "PMC11012269",
+  "doi": "10.3390/jcm13072049",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "32053933": {
+  "condition": "Anemia",
+  "pmc": "PMC7071168",
+  "doi": "10.3390/nu12020447",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "38646536": {
+  "condition": "Anemia",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "37513543": {
+  "condition": "Anemia",
+  "pmc": "PMC10383547",
+  "doi": "10.3390/nu15143125",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "35008432": {
+  "condition": "Atrial fibrillation",
+  "pmc": "PMC8744894",
+  "doi": "10.3390/ijms23010006",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "38362546": {
+  "condition": "Atrial fibrillation",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "37914663": {
+  "condition": "Atrial fibrillation",
+  "licence": "CC BY-NC-ND (copyright statement)",
+  "verdict": "reject_nd"
+ },
+ "40960600": {
+  "condition": "Atrial fibrillation",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "41095682": {
+  "condition": "Boerhaave",
+  "pmc": "PMC12524210",
+  "doi": "10.3390/diagnostics15192463",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "40969176": {
+  "condition": "Boerhaave",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "41465803": {
+  "condition": "Boerhaave",
+  "pmc": "PMC12734992",
+  "doi": "10.3390/life15121865",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "32944354": {
+  "condition": "Boerhaave",
+  "licence": "all rights reserved",
+  "verdict": "reject"
+ },
+ "38782469": {
+  "condition": "Bronchiectasis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "ERS journal; often CC BY-NC, not stated in metadata"
+ },
+ "38960615": {
+  "condition": "Bronchiectasis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "ERS journal; often CC BY-NC, not stated in metadata"
+ },
+ "40174958": {
+  "condition": "Bronchiectasis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "ERS journal; often CC BY-NC, not stated in metadata"
+ },
+ "39384303": {
+  "condition": "Bronchiectasis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "ERS journal; often CC BY-NC, not stated in metadata"
+ },
+ "34349300": {
+  "condition": "Acute dystonic reactions",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "32900259": {
+  "condition": "Acute dystonic reactions",
+  "pmc": "PMC7770213",
+  "doi": "10.1177/0269881120944156",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "29204316": {
+  "condition": "Acute dystonic reactions",
+  "licence": "CC BY-NC-ND 4.0",
+  "verdict": "reject_nd"
+ },
+ "39925222": {
+  "condition": "Acute dystonic reactions",
+  "pmc": "PMC11883798",
+  "doi": "10.1192/j.eurpsy.2025.18",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "15162593": {
+  "condition": "Bronchitis",
+  "licence": "free access, no licence",
+  "verdict": "reject"
+ },
+ "15555832": {
+  "condition": "Bronchitis",
+  "licence": "all rights reserved",
+  "verdict": "reject"
+ },
+ "17025205": {
+  "condition": "Bronchitis",
+  "licence": "free access, no licence",
+  "verdict": "reject"
+ },
+ "1621745": {
+  "condition": "Bronchitis",
+  "licence": "publisher copyright, no licence",
+  "verdict": "reject"
+ },
+ "30323811": {
+  "condition": "Bronchospasm / acute asthma exacerbation",
+  "pmc": "PMC6172316",
+  "doi": "10.3389/fimmu.2018.02220",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "24211086": {
+  "condition": "Bronchospasm / acute asthma exacerbation",
+  "licence": "publisher copyright, no licence",
+  "verdict": "reject"
+ },
+ "40251545": {
+  "condition": "Bronchospasm / acute asthma exacerbation",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "31388549": {
+  "condition": "Bronchospasm / acute asthma exacerbation",
+  "licence": "CC BY-NC-ND 4.0",
+  "verdict": "reject_nd"
+ },
+ "40866797": {
+  "condition": "Chagas",
+  "pmc": "PMC12407112",
+  "doi": "10.3201/eid3109.241700",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "37377258": {
+  "condition": "Chagas",
+  "pmc": "PMC10344417",
+  "doi": "10.36660/abc.20230269",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "41048042": {
+  "condition": "Chagas",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "34589212": {
+  "condition": "Chagas",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "39985317": {
+  "condition": "Chronic rhinosinusitis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "38690264": {
+  "condition": "Chronic rhinosinusitis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "33603409": {
+  "condition": "Chronic rhinosinusitis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "39641584": {
+  "condition": "Chronic rhinosinusitis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "34919214": {
+  "condition": "Cluster headache",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "40437707": {
+  "condition": "Cluster headache",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "35233134": {
+  "condition": "Cluster headache",
+  "licence": "publisher copyright (NPS MedicineWise), no licence",
+  "verdict": "reject"
+ },
+ "41039211": {
+  "condition": "Cluster headache",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "BMC journal; probably CC BY, not stated in metadata"
+ },
+ "32080199": {
+  "condition": "Ebola",
+  "licence": "free access, no licence",
+  "verdict": "reject"
+ },
+ "39127058": {
+  "condition": "Ebola",
+  "licence": "all rights reserved (incl. text and data mining)",
+  "verdict": "reject"
+ },
+ "31450596": {
+  "condition": "Ebola",
+  "pmc": "PMC6784166",
+  "doi": "10.3390/v11090780",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "36851146": {
+  "condition": "Ebola",
+  "pmc": "PMC9963029",
+  "doi": "10.3390/vaccines11020268",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "17561078": {
+  "condition": "Epiglottitis",
+  "licence": "all rights reserved",
+  "verdict": "reject"
+ },
+ "38230383": {
+  "condition": "Epiglottitis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "36946336": {
+  "condition": "Epiglottitis",
+  "pmc": "PMC10351101",
+  "doi": "10.17305/bb.2022.8861",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "29564363": {
+  "condition": "Epiglottitis",
+  "licence": "CC BY-NC-ND 4.0",
+  "verdict": "reject_nd"
+ },
+ "35226174": {
+  "condition": "GERD",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "41132014": {
+  "condition": "GERD",
+  "pmc": "PMC12580067",
+  "doi": "10.4166/kjg.2025.115",
+  "licence": "CC BY-NC 4.0",
+  "verdict": "accept_nc"
+ },
+ "37630773": {
+  "condition": "GERD",
+  "pmc": "PMC10458865",
+  "doi": "10.3390/nu15163583",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "37034973": {
+  "condition": "GERD",
+  "licence": "all rights reserved",
+  "verdict": "reject"
+ },
+ "38813755": {
+  "condition": "Guillain-Barr\u00e9 syndrome",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "31541214": {
+  "condition": "Guillain-Barr\u00e9 syndrome",
+  "pmc": "PMC6821638",
+  "doi": "10.1038/s41582-019-0250-9",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "39058828": {
+  "condition": "Guillain-Barr\u00e9 syndrome",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "40748027": {
+  "condition": "Guillain-Barr\u00e9 syndrome",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "27716734": {
+  "condition": "HIV (initial infection)",
+  "licence": "CC BY-NC-ND 4.0",
+  "verdict": "reject_nd"
+ },
+ "28931369": {
+  "condition": "HIV (initial infection)",
+  "pmc": "PMC5607499",
+  "doi": "10.1186/s12879-017-2732-y",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "31850686": {
+  "condition": "HIV (initial infection)",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "21852945": {
+  "condition": "HIV (initial infection)",
+  "pmc": "PMC3154847",
+  "doi": "10.1371/journal.ppat.1002055",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "36030813": {
+  "condition": "Influenza",
+  "licence": "all rights reserved",
+  "verdict": "reject"
+ },
+ "27927672": {
+  "condition": "Influenza",
+  "pmc": "PMC5141587",
+  "doi": "10.1136/bmj.i6258",
+  "licence": "CC BY-NC 3.0",
+  "verdict": "accept_nc"
+ },
+ "14643124": {
+  "condition": "Influenza",
+  "licence": "all rights reserved",
+  "verdict": "reject"
+ },
+ "35486404": {
+  "condition": "Influenza",
+  "pmc": "PMC9055450",
+  "doi": "10.1001/jamanetworkopen.2022.8873",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "34609697": {
+  "condition": "Inguinal hernia",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "Springer 'The Author(s)'; probably CC BY, not stated in metadata"
+ },
+ "19636493": {
+  "condition": "Inguinal hernia",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "Springer 'The Author(s)'; probably CC BY, not stated in metadata"
+ },
+ "35286471": {
+  "condition": "Inguinal hernia",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "Springer 'The Author(s)'; probably CC BY, not stated in metadata"
+ },
+ "36786812": {
+  "condition": "Inguinal hernia",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "Springer 'The Author(s)'; probably CC BY, not stated in metadata"
+ },
+ "35099721": {
+  "condition": "Larygospasm",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "32317893": {
+  "condition": "Larygospasm",
+  "pmc": "PMC7164444",
+  "doi": "10.4103/sja.SJA_604_19",
+  "licence": "CC BY-NC-SA 4.0",
+  "verdict": "accept_nc"
+ },
+ "29416448": {
+  "condition": "Larygospasm",
+  "pmc": "PMC5789465",
+  "doi": "10.4103/sja.SJA_504_17",
+  "licence": "CC BY-NC-SA 3.0",
+  "verdict": "accept_nc"
+ },
+ "37311643": {
+  "condition": "Larygospasm",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "37245039": {
+  "condition": "Localized edema",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "35234349": {
+  "condition": "Localized edema",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "36086680": {
+  "condition": "Localized edema",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "42234870": {
+  "condition": "Localized edema",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "27358333": {
+  "condition": "Myasthenia gravis",
+  "licence": "publisher copyright (AAN), no licence",
+  "verdict": "reject"
+ },
+ "38186498": {
+  "condition": "Myasthenia gravis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "Cureus; usually CC BY, not stated in metadata"
+ },
+ "39987373": {
+  "condition": "Myasthenia gravis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "Crown copyright"
+ },
+ "38321574": {
+  "condition": "Myasthenia gravis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "33046850": {
+  "condition": "Myocarditis",
+  "licence": "free access, no licence",
+  "verdict": "reject"
+ },
+ "39703606": {
+  "condition": "Myocarditis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "39202282": {
+  "condition": "Myasthenia gravis; Myocarditis",
+  "pmc": "PMC11353298",
+  "doi": "10.3390/diagnostics14161794",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "37547170": {
+  "condition": "Myocarditis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "31541680": {
+  "condition": "PSVT",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "34659918": {
+  "condition": "PSVT",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "Cureus; usually CC BY, not stated in metadata"
+ },
+ "38073952": {
+  "condition": "PSVT",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "Cureus; usually CC BY, not stated in metadata"
+ },
+ "40863402": {
+  "condition": "PSVT",
+  "pmc": "PMC12387273",
+  "doi": "10.3390/jpm15080341",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "30487695": {
+  "condition": "Pancreatic neoplasm",
+  "pmc": "PMC6250924",
+  "doi": "10.3748/wjg.v24.i43.4846",
+  "licence": "CC BY-NC 4.0",
+  "verdict": "accept_nc"
+ },
+ "33357065": {
+  "condition": "Pancreatic neoplasm",
+  "pmc": "PMC7768873",
+  "doi": "10.1177/1533033820962117",
+  "licence": "CC BY-NC 4.0",
+  "verdict": "accept_nc"
+ },
+ "41358172": {
+  "condition": "Pancreatic neoplasm",
+  "licence": "all rights reserved",
+  "verdict": "reject"
+ },
+ "31514451": {
+  "condition": "Pancreatic neoplasm",
+  "pmc": "PMC6770382",
+  "doi": "10.3390/ijms20184504",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "35045991": {
+  "condition": "Panic attack",
+  "pmc": "PMC8767458",
+  "doi": "10.1136/bmj-2021-066084",
+  "licence": "CC BY-NC (statement: re-use permitted under CC BY-NC)",
+  "verdict": "accept_nc"
+ },
+ "29238651": {
+  "condition": "Panic attack",
+  "pmc": "PMC5717132",
+  "doi": "10.1007/s40501-017-0128-7",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "38601643": {
+  "condition": "Panic attack",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "35495823": {
+  "condition": "Panic attack",
+  "licence": "journal copyright, no licence",
+  "verdict": "reject"
+ },
+ "35595949": {
+  "condition": "Pericarditis",
+  "licence": "exclusive licence to publisher",
+  "verdict": "reject"
+ },
+ "37167363": {
+  "condition": "Pericarditis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "36749541": {
+  "condition": "Pericarditis",
+  "licence": "exclusive licence to publisher",
+  "verdict": "reject"
+ },
+ "31086751": {
+  "condition": "Pericarditis",
+  "pmc": "PMC6497510",
+  "doi": "10.7759/cureus.4166",
+  "licence": "CC BY 3.0",
+  "verdict": "accept"
+ },
+ "31573350": {
+  "condition": "Pneumonia",
+  "licence": "publisher copyright (ATS), no licence",
+  "verdict": "reject"
+ },
+ "32561442": {
+  "condition": "Pneumonia",
+  "licence": "publisher copyright, no licence",
+  "verdict": "reject"
+ },
+ "33024653": {
+  "condition": "Pneumonia",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "BMC journal; probably CC BY, not stated in metadata"
+ },
+ "40107661": {
+  "condition": "Pneumonia",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "ERS journal; often CC BY-NC, not stated in metadata"
+ },
+ "37009192": {
+  "condition": "Possible NSTEMI / STEMI",
+  "licence": "journal copyright, no licence",
+  "verdict": "reject"
+ },
+ "37087452": {
+  "condition": "Possible NSTEMI / STEMI",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "BMC journal; probably CC BY, not stated in metadata"
+ },
+ "37724944": {
+  "condition": "Possible NSTEMI / STEMI",
+  "licence": "CC BY-NC-ND 4.0",
+  "verdict": "reject_nd"
+ },
+ "39658094": {
+  "condition": "Possible NSTEMI / STEMI",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "37207830": {
+  "condition": "Pulmonary embolism",
+  "licence": "all rights reserved",
+  "verdict": "reject"
+ },
+ "37173409": {
+  "condition": "Pulmonary embolism",
+  "licence": "publisher copyright, no licence",
+  "verdict": "reject"
+ },
+ "39335450": {
+  "condition": "Pulmonary embolism",
+  "pmc": "PMC11428250",
+  "doi": "10.3390/biomedicines12091936",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "35202207": {
+  "condition": "Pulmonary embolism",
+  "pmc": "PMC8880178",
+  "doi": "10.3390/tomography8010042",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "34445366": {
+  "condition": "Pulmonary neoplasm",
+  "pmc": "PMC8395394",
+  "doi": "10.3390/ijms22168661",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "40133478": {
+  "condition": "Pulmonary neoplasm",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "36075878": {
+  "condition": "Pulmonary neoplasm",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "41114991": {
+  "condition": "Pulmonary neoplasm",
+  "pmc": "PMC7618360",
+  "doi": "10.1001/jama.2025.17695",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "34206696": {
+  "condition": "SLE",
+  "pmc": "PMC8301935",
+  "doi": "10.3390/biom11070928",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "39472388": {
+  "condition": "SLE",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "40710333": {
+  "condition": "SLE",
+  "pmc": "PMC12293469",
+  "doi": "10.3390/cells14141080",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "35210867": {
+  "condition": "SLE",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "32293205": {
+  "condition": "Sarcoidosis",
+  "pmc": "PMC7159433",
+  "doi": "10.1164/rccm.202002-0251ST",
+  "licence": "CC BY-NC 4.0",
+  "verdict": "accept_nc"
+ },
+ "33807303": {
+  "condition": "Sarcoidosis",
+  "pmc": "PMC8066110",
+  "doi": "10.3390/cells10040766",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "33329511": {
+  "condition": "Sarcoidosis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "38610818": {
+  "condition": "Sarcoidosis",
+  "pmc": "PMC11012707",
+  "doi": "10.3390/jcm13072054",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "35313278": {
+  "condition": "Scombroid food poisoning",
+  "pmc": "PMC9128715",
+  "doi": "10.4269/ajtmh.21-1345",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "36614252": {
+  "condition": "Scombroid food poisoning",
+  "pmc": "PMC9821622",
+  "doi": "10.3390/ijms24010809",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "37171436": {
+  "condition": "Scombroid food poisoning",
+  "pmc": "PMC13661066",
+  "doi": "10.4103/singaporemedj.SMJ-2021-323",
+  "licence": "CC BY-NC-SA 4.0",
+  "verdict": "accept_nc"
+ },
+ "31803558": {
+  "condition": "Scombroid food poisoning",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "Cureus; usually CC BY, not stated in metadata"
+ },
+ "39144356": {
+  "condition": "Spontaneous pneumothorax",
+  "licence": "all rights reserved",
+  "verdict": "reject"
+ },
+ "34501282": {
+  "condition": "Spontaneous pneumothorax",
+  "pmc": "PMC8432077",
+  "doi": "10.3390/jcm10173835",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "35159942": {
+  "condition": "Spontaneous pneumothorax",
+  "pmc": "PMC8836443",
+  "doi": "10.3390/jcm11030490",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "41905781": {
+  "condition": "Spontaneous pneumothorax",
+  "pmc": "PMC13033888",
+  "doi": "10.1177/17534666261437339",
+  "licence": "CC BY-NC 4.0",
+  "verdict": "accept_nc"
+ },
+ "40026458": {
+  "condition": "Spontaneous rib fracture",
+  "pmc": "PMC11864390",
+  "doi": "10.56305/001c.82211",
+  "licence": "CC BY-NC 4.0",
+  "verdict": "accept_nc"
+ },
+ "37644941": {
+  "condition": "Spontaneous rib fracture",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "Cureus; usually CC BY, not stated in metadata"
+ },
+ "32292684": {
+  "condition": "Spontaneous rib fracture",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "Cureus; usually CC BY, not stated in metadata"
+ },
+ "38323515": {
+  "condition": "Spontaneous rib fracture",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "41055899": {
+  "condition": "Stable angina",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "36237352": {
+  "condition": "Stable angina",
+  "licence": "society copyright, no licence",
+  "verdict": "reject"
+ },
+ "24483947": {
+  "condition": "Stable angina",
+  "pmc": "PMC3945741",
+  "doi": "10.1186/1471-2261-14-14",
+  "licence": "CC BY 2.0",
+  "verdict": "accept"
+ },
+ "31245012": {
+  "condition": "Stable angina",
+  "pmc": "PMC6560669",
+  "doi": "10.1136/openhrt-2018-000989",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "40127662": {
+  "condition": "Tuberculosis",
+  "licence": "all rights reserved (incl. text and data mining)",
+  "verdict": "reject"
+ },
+ "26405286": {
+  "condition": "Tuberculosis",
+  "licence": "publisher copyright (ERS), no licence",
+  "verdict": "reject"
+ },
+ "35173740": {
+  "condition": "Tuberculosis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "38860538": {
+  "condition": "Tuberculosis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "Cochrane review; licence not stated in metadata"
+ },
+ "38915872": {
+  "condition": "URTI",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "paediatric journal; licence not stated"
+ },
+ "33805186": {
+  "condition": "URTI",
+  "pmc": "PMC8064383",
+  "doi": "10.3390/healthcare9040366",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "33115481": {
+  "condition": "URTI",
+  "pmc": "PMC7594481",
+  "doi": "10.1186/s12890-020-01315-3",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "31791237": {
+  "condition": "URTI",
+  "pmc": "PMC6889668",
+  "doi": "10.1186/s12872-019-1206-0",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "26466065": {
+  "condition": "Unstable angina",
+  "pmc": "PMC4943796",
+  "doi": "10.1590/S1679-45082015RW3172",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "24489594": {
+  "condition": "Unstable angina",
+  "pmc": "PMC3892475",
+  "doi": "10.1155/2013/948319",
+  "licence": "CC BY 3.0",
+  "verdict": "accept"
+ },
+ "35537418": {
+  "condition": "Unstable angina",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "26466071": {
+  "condition": "Unstable angina",
+  "pmc": "PMC4592169",
+  "doi": "10.5935/abc.20150118",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "8905509": {
+  "condition": "Bronchitis",
+  "licence": "free access, no licence",
+  "verdict": "reject"
+ },
+ "16428698": {
+  "condition": "Bronchitis",
+  "licence": "society copyright, no licence",
+  "verdict": "reject"
+ },
+ "41924750": {
+  "condition": "Bronchitis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "40676390": {
+  "condition": "Bronchitis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "27313630": {
+  "condition": "Bronchitis",
+  "pmc": "PMC4903120",
+  "doi": "10.1155/2016/2386596",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "24439883": {
+  "condition": "Viral pharyngitis",
+  "licence": "all rights reserved",
+  "verdict": "reject"
+ },
+ "8890141": {
+  "condition": "Viral pharyngitis",
+  "licence": "publisher copyright, no licence",
+  "verdict": "reject"
+ },
+ "34430824": {
+  "condition": "Viral pharyngitis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "licence not stated in PubMed metadata"
+ },
+ "40632467": {
+  "condition": "Viral pharyngitis",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "paediatric drug journal"
+ },
+ "39537933": {
+  "condition": "Whooping cough",
+  "licence": null,
+  "verdict": "unknown",
+  "note": "paediatric journal"
+ },
+ "27376050": {
+  "condition": "Whooping cough",
+  "pmc": "PMC4896922",
+  "doi": "10.3389/fped.2016.00052",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ },
+ "29702631": {
+  "condition": "Whooping cough",
+  "pmc": "PMC5919600",
+  "doi": "10.15585/mmwr.rr6702a1",
+  "licence": "CC BY 3.0",
+  "verdict": "accept"
+ },
+ "32298213": {
+  "condition": "Whooping cough",
+  "pmc": "PMC7746252",
+  "doi": "10.1080/21645515.2020.1738168",
+  "licence": "CC BY 4.0",
+  "verdict": "accept"
+ }
+}

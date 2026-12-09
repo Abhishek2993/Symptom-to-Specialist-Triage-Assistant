@@ -2,7 +2,7 @@
 DATA_DIR ?= data/raw/ddxplus
 LOCK     ?= manifests/ddxplus_en.lock.json
 
-.PHONY: help setup lint format typecheck test check data data-lock data-report train eval eval-interactive smoke
+.PHONY: help setup lint format typecheck test check data data-lock data-report train eval eval-interactive corpus corpus-lock eval-retrieval smoke
 
 help:  ## Show available targets
 	@grep -E '^[a-zA-Z_-]+:.*?## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-16s %s\n", $$1, $$2}'
@@ -43,6 +43,15 @@ eval:  ## Evaluate on the DDXPlus test split -> eval/reports/phase2/report.md
 
 eval-interactive:  ## Phase 3: simulated patients through screening + questionnaire -> eval/reports/phase3/
 	uv run python -m triage.evaluation.interactive --config configs/phase2.yaml
+
+corpus:  ## Phase 4: download open-licence sources, verify licences, build chunks; check the lock
+	uv run python -m triage.corpus.build
+
+corpus-lock:  ## Rebuild the corpus and rewrite manifests/corpus.lock.json (commit it afterwards)
+	uv run python -m triage.corpus.build --write-lock
+
+eval-retrieval:  ## Phase 4: retrieval and grounding-support evaluation -> eval/reports/phase4/
+	uv run python -m triage.evaluation.retrieval --config configs/phase4.yaml
 
 smoke:  ## End-to-end pipeline check on SYNTHETIC data -> data/smoke/ (not results)
 	uv run python -m triage.data.synthetic --out data/smoke/ddxplus --patients 4000

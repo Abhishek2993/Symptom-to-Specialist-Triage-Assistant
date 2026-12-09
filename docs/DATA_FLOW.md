@@ -37,8 +37,20 @@ server. It is opt-in and is disclosed on screen.
 - The free-text trip-wire reads the complaint text in memory (truncated to 5,000
   characters) and returns only finding ids plus the matched words. Nothing is stored.
 
+## Implemented so far (Phase 4: retrieval)
+
+- Retrieval runs entirely on the machine: BM25 and the embedding model (BAAI/bge-small-en-v1.5,
+  ONNX runtime on CPU) need no network at query time. The patient's symptoms used as the query
+  stay in memory.
+- The embedding model is downloaded once from Hugging Face at setup; no user data is involved.
+- The passage index is a NumPy matrix in memory, not a vector-database service, so there is no
+  database process, file or telemetry that could hold queries (ADR 0007).
+
 ## Dataset and corpus (offline, development time only)
 
 - DDXPlus is downloaded once from figshare and checked against `manifests/ddxplus_en.lock.json`.
   It contains synthetic patients only.
-- Corpus sources are downloaded by script; the processed corpus is not committed.
+- Corpus sources are downloaded by script (`make corpus`): MedlinePlus health-topic summaries
+  (public domain) and open-licence PMC reviews from Europe PMC. Only the manifest's sources are
+  fetched; the requests carry no user data. The processed corpus is not committed; the SHA-256
+  of every source file is (`manifests/corpus.lock.json`).

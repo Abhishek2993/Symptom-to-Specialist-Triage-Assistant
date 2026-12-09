@@ -1,16 +1,31 @@
 # Corpus sources and licences
 
 Every source used for retrieval-augmented explanations is listed here with its licence,
-**verified from the source's own terms before ingestion** (Phase 4). "Freely readable online"
-is not the same as "openly licensed". Sources whose terms do not allow this use are excluded.
-The processed corpus is never committed to this repository; it is rebuilt by script.
+**verified from the source's own terms before ingestion**. "Freely readable online" is not the
+same as "openly licensed". Sources whose terms do not allow this use are excluded. The processed
+corpus is never committed to this repository. It is rebuilt by `make corpus` from
+[`knowledge/corpus_manifest.yaml`](knowledge/corpus_manifest.yaml), and the SHA-256 and licence
+of every source file are committed in [`manifests/corpus.lock.json`](manifests/corpus.lock.json).
 
-| Source | Planned use | Licence (to verify in Phase 4) | Status |
-|---|---|---|---|
-| StatPearls (NCBI Bookshelf) | Condition chapters for the 49 pathologies | Expected CC BY-NC-ND 4.0: non-commercial use OK; no redistribution of modified text | pending verification |
-| MedlinePlus Health Topics (NLM) | Plain-language summaries | Expected public domain (US government work) for NLM-authored pages. **The A.D.A.M. Medical Encyclopedia on MedlinePlus is licensed content and is excluded.** | pending verification |
-| WHO guidelines / fact sheets | Infectious diseases (TB, Ebola, HIV, influenza) | Expected CC BY-NC-SA 3.0 IGO | pending verification |
-| NICE CKS | Cited as the source for red-flag rules only | Use outside the UK may need a licence; **not ingested** unless confirmed | citation only |
-| "Clinical Methods" (Walker, Hall & Hurst, 3rd ed., NCBI Bookshelf) | History-taking background | Hosted with publisher permission; probably not openly licensed | likely excluded |
+## In the corpus (Phase 4)
 
-Datasets are documented separately: [docs/data/DDXPLUS_DATA_CARD.md](docs/data/DDXPLUS_DATA_CARD.md).
+| Tier | Source | Used for | Licence, as verified | How it is enforced |
+|---|---|---|---|---|
+| 1 | **MedlinePlus Health Topics** (US National Library of Medicine), XML snapshot 2026-12-09 | Plain-language explanations | **Public domain** (US federal government work). Terms checked 2026-12-09 at [medlineplus.gov/about/using/usingcontent](https://medlineplus.gov/about/using/usingcontent/): "Summaries on health topic pages" are not copyrighted. Requested credit: "Source: MedlinePlus, National Library of Medicine." | Only the NLM-written topic *summaries* from the official XML are used; linked pages are never fetched. The credit line is stored in every passage. |
+| 2 | **Review articles from the PubMed Central open-access subset**, full text via Europe PMC | Clinical detail, with citations | **CC BY** (any version) or **CC BY-NC(-SA)**, per article. Of 193 "open-access" reviews checked, only 66 (34%) had such a licence ([review](docs/data/PUBMED_LICENCE_REVIEW.md)). | Allow-list at manifest load; licence re-read from each downloaded full text and compared with the manifest (mismatch, ND or no licence → dropped); licence and attribution (authors, title, journal, year, DOI) stored in every passage. NC articles are flagged: a commercial use would have to drop them. |
+
+## Not in the corpus
+
+| Source | Why not |
+|---|---|
+| MedlinePlus A.D.A.M. Medical Encyclopedia, drug and herb monographs | Copyrighted, licensed to MedlinePlus only (stated on the same terms page). |
+| StatPearls (NCBI Bookshelf) | CC BY-NC-ND 4.0. "No derivatives" rules out chunking and summarising. Could only be linked or quoted verbatim, so it is left out of the index. |
+| PMC reviews with ND, "all rights reserved", publisher-only or unstated licences | Not openly licensed for adaptation (107 of the 193 checked). |
+| NICE CKS / NICE guidelines | Cited as sources for red-flag rules only. Reuse outside the UK needs a licence; not ingested. |
+| WHO guidelines and fact sheets | Typically CC BY-NC-SA 3.0 IGO, which would be acceptable, but not needed for the current coverage. Candidate for later. |
+| "Clinical Methods" (Walker, Hall & Hurst, NCBI Bookshelf) | Hosted with publisher permission; not openly licensed. |
+
+## Datasets
+
+Documented separately: [docs/data/DDXPLUS_DATA_CARD.md](docs/data/DDXPLUS_DATA_CARD.md)
+(DDXPlus, CC BY 4.0).

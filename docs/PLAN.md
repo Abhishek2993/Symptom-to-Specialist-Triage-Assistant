@@ -50,7 +50,7 @@ Living document. Each phase ends with working code, tests and a note in `docs/pr
 | 1 ✅ | Canonical symptom vocabulary; versioned red-flag YAML with citations; pure rules engine; screening checklist; keyword trip-wire; crisis-line action | Every rule has positive / negative / boundary cases; property test: adding findings never lowers urgency |
 | 2 ✅ | Tri-state encoding + masking; naive Bayes and LightGBM; calibration; urgency policy; metrics with bootstrap CIs; Semigran vignettes encoded and frozen | `make eval` → report v0: top-1/3/5, ECE, urgency confusion, under/over-triage |
 | 3 ✅ | Expected-information-gain question selection; DDXPlus question dependencies; stopping rule; simulated patients | Accuracy & under-triage vs. #questions, against random and fixed-order baselines |
-| 4 | Licence verification → CORPUS_SOURCES.md; ingest StatPearls (Bookshelf OA subset), MedlinePlus Health Topics, WHO; condition-tagged chunks; Chroma (telemetry off); MedCPT vs BGE | Recall@k per condition on an auto-labelled retrieval set |
+| 4 ✅ | Licence verification → CORPUS_SOURCES.md; MedlinePlus Health Topics + licence-checked PMC reviews (StatPearls excluded: ND licence); condition-tagged chunks; in-memory index (no vector DB, ADR 0007); BM25 vs BGE-small vs hybrid; rank-based grounding-support rule | Hit@k / MRR and true- vs wrong-condition support on DDXPlus symptom queries, per condition (EVALUATION.md §3b) |
 | 5 | LLM provider interface; cited explanations with a post-hoc citation validator; escalate-only reranker; pinned model digests, temperature 0, cached outputs | Ablations (classical / LLM / hybrid; ± rules); faithfulness via NLI + manual annotation of 50–100 explanations |
 | 6 | Overpass provider; opening_hours parsing; "hours unknown" shown; timeouts | Fixture-based tests; emergency output never blocked on this |
 | 7 | Web UI; fixed disclaimer; cloud-mode banner; printable summary; no telemetry | Mobile check; privacy checklist |
@@ -61,6 +61,8 @@ Living document. Each phase ends with working code, tests and a note in `docs/pr
 - Clinician review of `knowledge/conditions.yaml` and `rules/` (strongly recommended before
   any result is called "safe").
 - Hardware for local LLM (decides model size in Phase 5).
+- Corpus gaps: myocarditis and PSVT have no admitted source, several conditions only broad
+  MedlinePlus pages. More CC BY reviews (or WHO material) could close them (Phase 4).
 - ~~Verify India crisis-line numbers~~ Done in Phase 1 (112, 108, Tele-MANAS 14416).
 - Check the 11 `unverified` rule sources in `rules/red_flags.v1.yaml` (nhs.uk / NICE were not
   reachable from the build environment).

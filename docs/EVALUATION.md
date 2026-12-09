@@ -79,6 +79,34 @@ sample count were fixed beforehand, and the engine has no other tunable paramete
 Simulated patients are an upper bound: they never misunderstand a question, never answer
 inconsistently, and their answers come from the same generator the models learned.
 
+## 3b. Retrieval evaluation (Phase 4)
+
+Fixed before the first run on real data. Implementation: `triage.evaluation.retrieval`,
+config `configs/phase4.yaml`, `make eval-retrieval`.
+
+1. **Corpus:** exactly what `make corpus` builds from `knowledge/corpus_manifest.yaml`, checked
+   against `manifests/corpus.lock.json`. Conditions with no admitted source stay without one;
+   they are reported, never filled from loosely related pages.
+2. **Queries:** a DDXPlus patient's own symptoms in words (question text of each positive
+   yes/no symptom, plus the meaning of any non-default multiple-choice answer, such as pain
+   location). Antecedents and 0–10 scales are left out. Random adult samples: 1,500 from the
+   validation split and 3,000 from the test split, fixed seeds.
+3. **Search metrics** (unrestricted search over all passages, patients whose condition has
+   passages): hit@k (a passage about the true condition is in the top k), MRR, and the true
+   condition's rank when conditions are scored by their best passage.
+4. **Grounding support:** a candidate condition is explained only if its sources rank in the
+   top `max_rank` conditions for the patient's symptoms. Measured for the true condition, and
+   for a plausible wrong one: the most likely other condition in the patient's DDXPlus
+   differential.
+5. **Choices on validation only:** the method (BM25, dense, hybrid) with the highest validation
+   MRR, and the `max_rank` that maximises true-support minus wrong-support (ties → the smaller,
+   stricter value). Both are then applied unchanged to the test sample.
+6. **Reported:** all three methods on test with 95% bootstrap CIs; the share of true conditions
+   that are supported, weak (sources exist but do not match) or without source; a per-condition
+   table; and which tier the cited passages come from.
+
+Not measured here: whether an explanation is faithful to its passages (Phase 5).
+
 ## 4. Metrics
 
 | Metric | Definition |
@@ -108,8 +136,17 @@ operating point can be judged.
 ## 6. External validation: Semigran et al. (2015) vignettes, protocol
 
 Semigran HL, Linder JA, Gidengil C, Mehrotra A. *Evaluation of symptom checkers for self
-diagnosis and triage: audit study.* BMJ 2015;351:h3480. The paper used 45 standardised patient
-vignettes (15 emergent, 15 non-emergent, 15 self-care).
+diagnosis and triage: audit study.* BMJ 2015;351:h3480. PMID 26157077, PMCID PMC4496786,
+doi:10.1136/bmj.h3480 (verified 2026-12-09). The paper used 45 standardised patient vignettes
+(15 emergent, 15 non-emergent, 15 self-care) on 23 symptom checkers.
+
+**Published figures to compare against:** appropriate triage 57% (95% CI 52–61%); emergent
+80% (75–86%), non-emergent 55% (47–63%), self-care 33% (26–40%). Correct diagnosis listed
+first 34% (31–37%), within the top 20 58% (55–62%).
+
+**Licence:** the article is © the authors with no open licence. The vignette text is therefore
+**not committed**; only our structured encoding of each vignette's findings (facts), with the
+vignette number and the citation.
 
 1. **Encode once, before the system is ever run on them.** Each vignette's findings are mapped
    to DDXPlus evidences and red-flag findings by a person who has not seen the system's output
@@ -136,3 +173,5 @@ draft. Every report says so.
 
 - 0.1 (Phase 2): initial protocol.
 - 0.2 (Phase 3): interactive evaluation (§3a) added before the official run.
+- 0.3 (Phase 4): retrieval evaluation (§3b) added before the official run; Semigran citation
+  verified, comparison figures and the no-vignette-text rule added to §6.

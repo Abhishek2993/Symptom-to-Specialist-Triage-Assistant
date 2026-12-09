@@ -1,0 +1,1184 @@
+{
+ "generated": "2026-12-09",
+ "method": "PubMed connector: search (review, PMC open-access filter) -> licence check (get_copyright_status) -> title-level relevance judgement by the author. Draft; verify licence again via the PMC OA service at build time.",
+ "conditions": {
+  "Acute COPD exacerbation / infection": {
+   "usable": [
+    {
+     "pmid": "37240474",
+     "pmcid": "PMC10218914",
+     "doi": "10.3390/jcm12103369",
+     "title": "COPD Exacerbation: Why It Is Important to Avoid ICU Admission.",
+     "journal": "J Clin Med",
+     "year": "2023",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    }
+   ],
+   "dropped": [
+    {
+     "pmid": "27434033",
+     "pmcid": "PMC4951145",
+     "doi": "10.1371/journal.pone.0158843",
+     "title": "A Systematic Review of Diagnostic Biomarkers of COPD Exacerbation.",
+     "journal": "PLoS One",
+     "year": "2016",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "biomarker research"
+    }
+   ],
+   "licence_unknown_pmids": []
+  },
+  "Acute dystonic reactions": {
+   "usable": [
+    {
+     "pmid": "32900259",
+     "pmcid": "PMC7770213",
+     "doi": "10.1177/0269881120944156",
+     "title": "Neurobiological mechanisms associated with antipsychotic drug-induced dystonia.",
+     "journal": "J Psychopharmacol",
+     "year": "2021",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    },
+    {
+     "pmid": "39925222",
+     "pmcid": "PMC11883798",
+     "doi": "10.1192/j.eurpsy.2025.18",
+     "title": "The epidemiology and phenomenology of non-antipsychotic-induced dystonia: a hybrid systematic-narrative review.",
+     "journal": "Eur Psychiatry",
+     "year": "2025",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    }
+   ],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "34349300"
+   ]
+  },
+  "Acute laryngitis": {
+   "usable": [],
+   "dropped": [],
+   "licence_unknown_pmids": []
+  },
+  "Acute otitis media": {
+   "usable": [
+    {
+     "pmid": "32371515",
+     "pmcid": "PMC7228535",
+     "doi": "10.1136/bmjopen-2019-035343",
+     "title": "Clinical practice guidelines for acute otitis media in children: a systematic review and appraisal of European national guidelines.",
+     "journal": "BMJ Open",
+     "year": "2020",
+     "licence": "CC BY (statement: re-use permitted under CC BY)",
+     "non_commercial": false,
+     "relevance": "partial"
+    },
+    {
+     "pmid": "28616364",
+     "pmcid": "PMC5446546",
+     "doi": "10.1007/s40136-017-0151-7",
+     "title": "Recurrent Acute Otitis Media: What Are the Options for Treatment and Prevention?",
+     "journal": "Curr Otorhinolaryngol Rep",
+     "year": "2017",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    }
+   ],
+   "dropped": [
+    {
+     "pmid": "38885271",
+     "pmcid": "PMC11182555",
+     "doi": "10.1371/journal.pone.0304742",
+     "title": "Antibiotic treatment to prevent pediatric acute otitis media infectious complications: A meta-analysis.",
+     "journal": "PLoS One",
+     "year": "2024",
+     "licence": "CC BY (statement: Creative Commons Attribution License)",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "paediatric"
+    }
+   ],
+   "licence_unknown_pmids": []
+  },
+  "Acute pulmonary edema": {
+   "usable": [
+    {
+     "pmid": "37887077",
+     "pmcid": "PMC10604083",
+     "doi": "10.3390/arm91050034",
+     "title": "Cardiogenic Pulmonary Edema in Emergency Medicine.",
+     "journal": "Adv Respir Med",
+     "year": "2023",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    }
+   ],
+   "dropped": [
+    {
+     "pmid": "30100770",
+     "pmcid": "PMC6067793",
+     "doi": "10.2147/OAJSM.S140028",
+     "title": "Swimming-induced pulmonary edema: current perspectives.",
+     "journal": "Open Access J Sports Med",
+     "year": "2018",
+     "licence": "CC BY-NC 3.0",
+     "non_commercial": true,
+     "relevance": "drop",
+     "drop_reason": "swimming-induced oedema, not the DDXPlus condition"
+    }
+   ],
+   "licence_unknown_pmids": []
+  },
+  "Acute rhinosinusitis": {
+   "usable": [],
+   "dropped": [],
+   "licence_unknown_pmids": []
+  },
+  "Allergic sinusitis": {
+   "usable": [],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "41324154",
+    "39731198",
+    "39351215",
+    "35463011"
+   ]
+  },
+  "Anaphylaxis": {
+   "usable": [],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "36219943",
+    "39654057",
+    "40802080",
+    "38866583"
+   ]
+  },
+  "Anemia": {
+   "usable": [
+    {
+     "pmid": "38610814",
+     "pmcid": "PMC11012269",
+     "doi": "10.3390/jcm13072049",
+     "title": "Anemia and Its Connections to Inflammation in Older Adults: A Review.",
+     "journal": "J Clin Med",
+     "year": "2024",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    },
+    {
+     "pmid": "37513543",
+     "pmcid": "PMC10383547",
+     "doi": "10.3390/nu15143125",
+     "title": "Prevention and Management of Iron Deficiency/Iron-Deficiency Anemia in Women: An Asian Expert Consensus.",
+     "journal": "Nutrients",
+     "year": "2023",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    }
+   ],
+   "dropped": [
+    {
+     "pmid": "32053933",
+     "pmcid": "PMC7071168",
+     "doi": "10.3390/nu12020447",
+     "title": "Iron Deficiency and Iron Deficiency Anemia: Implications and Impact in Pregnancy, Fetal Development, and Early Childhood Parameters.",
+     "journal": "Nutrients",
+     "year": "2020",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "pregnancy (out of scope)"
+    }
+   ],
+   "licence_unknown_pmids": [
+    "38646536"
+   ]
+  },
+  "Atrial fibrillation": {
+   "usable": [
+    {
+     "pmid": "35008432",
+     "pmcid": "PMC8744894",
+     "doi": "10.3390/ijms23010006",
+     "title": "Atrial Fibrillation: Pathogenesis, Predisposing Factors, and Genetics.",
+     "journal": "Int J Mol Sci",
+     "year": "2021",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    }
+   ],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "38362546",
+    "40960600"
+   ]
+  },
+  "Boerhaave": {
+   "usable": [
+    {
+     "pmid": "41095682",
+     "pmcid": "PMC12524210",
+     "doi": "10.3390/diagnostics15192463",
+     "title": "Boerhaave Syndrome-Narrative Review.",
+     "journal": "Diagnostics (Basel)",
+     "year": "2025",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    },
+    {
+     "pmid": "41465803",
+     "pmcid": "PMC12734992",
+     "doi": "10.3390/life15121865",
+     "title": "Laparoscopic Management of Boerhaave Syndrome: Case Series and Narrative Review.",
+     "journal": "Life (Basel)",
+     "year": "2025",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    }
+   ],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "40969176"
+   ]
+  },
+  "Bronchiectasis": {
+   "usable": [],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "38782469",
+    "38960615",
+    "40174958",
+    "39384303"
+   ]
+  },
+  "Bronchitis": {
+   "usable": [],
+   "dropped": [
+    {
+     "pmid": "27313630",
+     "pmcid": "PMC4903120",
+     "doi": "10.1155/2016/2386596",
+     "title": "Valuing the Economic Costs of Allergic Rhinitis, Acute Bronchitis, and Asthma from Exposure to Indoor Dampness and Mold in the US.",
+     "journal": "J Environ Public Health",
+     "year": "2016",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "economic study"
+    }
+   ],
+   "licence_unknown_pmids": [
+    "41924750",
+    "40676390"
+   ]
+  },
+  "Bronchospasm / acute asthma exacerbation": {
+   "usable": [],
+   "dropped": [
+    {
+     "pmid": "30323811",
+     "pmcid": "PMC6172316",
+     "doi": "10.3389/fimmu.2018.02220",
+     "title": "Involvement and Possible Role of Eosinophils in Asthma Exacerbation.",
+     "journal": "Front Immunol",
+     "year": "2018",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "mechanistic"
+    }
+   ],
+   "licence_unknown_pmids": [
+    "40251545"
+   ]
+  },
+  "Chagas": {
+   "usable": [
+    {
+     "pmid": "40866797",
+     "pmcid": "PMC12407112",
+     "doi": "10.3201/eid3109.241700",
+     "title": "Chagas Disease, an Endemic Disease in the United States.",
+     "journal": "Emerg Infect Dis",
+     "year": "2025",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    },
+    {
+     "pmid": "37377258",
+     "pmcid": "PMC10344417",
+     "doi": "10.36660/abc.20230269",
+     "title": "SBC Guideline on the Diagnosis and Treatment of Patients with Cardiomyopathy of Chagas Disease - 2023.",
+     "journal": "Arq Bras Cardiol",
+     "year": "2023",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    }
+   ],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "41048042",
+    "34589212"
+   ]
+  },
+  "Chronic rhinosinusitis": {
+   "usable": [],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "39985317",
+    "38690264",
+    "33603409",
+    "39641584"
+   ]
+  },
+  "Cluster headache": {
+   "usable": [],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "34919214",
+    "40437707",
+    "41039211"
+   ]
+  },
+  "Ebola": {
+   "usable": [
+    {
+     "pmid": "31450596",
+     "pmcid": "PMC6784166",
+     "doi": "10.3390/v11090780",
+     "title": "Pulmonary Involvement during the Ebola Virus Disease.",
+     "journal": "Viruses",
+     "year": "2019",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    }
+   ],
+   "dropped": [
+    {
+     "pmid": "36851146",
+     "pmcid": "PMC9963029",
+     "doi": "10.3390/vaccines11020268",
+     "title": "Ebola Virus Disease Vaccines: Development, Current Perspectives & Challenges.",
+     "journal": "Vaccines (Basel)",
+     "year": "2023",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "vaccine development"
+    }
+   ],
+   "licence_unknown_pmids": []
+  },
+  "Epiglottitis": {
+   "usable": [
+    {
+     "pmid": "36946336",
+     "pmcid": "PMC10351101",
+     "doi": "10.17305/bb.2022.8861",
+     "title": "Acute epiglottitis caused by COVID-19: A systematic review.",
+     "journal": "Biomol Biomed",
+     "year": "2023",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    }
+   ],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "38230383"
+   ]
+  },
+  "GERD": {
+   "usable": [],
+   "dropped": [
+    {
+     "pmid": "41132014",
+     "pmcid": "PMC12580067",
+     "doi": "10.4166/kjg.2025.115",
+     "title": "[Gastroesophageal Reflux Disease].",
+     "journal": "Korean J Gastroenterol",
+     "year": "2025",
+     "licence": "CC BY-NC 4.0",
+     "non_commercial": true,
+     "relevance": "drop",
+     "drop_reason": "article in Korean"
+    },
+    {
+     "pmid": "37630773",
+     "pmcid": "PMC10458865",
+     "doi": "10.3390/nu15163583",
+     "title": "Functional Food in Relation to Gastroesophageal Reflux Disease (GERD).",
+     "journal": "Nutrients",
+     "year": "2023",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "diet supplements"
+    }
+   ],
+   "licence_unknown_pmids": [
+    "35226174"
+   ]
+  },
+  "Guillain-Barr\u00e9 syndrome": {
+   "usable": [
+    {
+     "pmid": "31541214",
+     "pmcid": "PMC6821638",
+     "doi": "10.1038/s41582-019-0250-9",
+     "title": "Diagnosis and management of Guillain-Barr\u00e9 syndrome in ten steps.",
+     "journal": "Nat Rev Neurol",
+     "year": "2019",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    }
+   ],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "38813755",
+    "39058828",
+    "40748027"
+   ]
+  },
+  "HIV (initial infection)": {
+   "usable": [],
+   "dropped": [
+    {
+     "pmid": "28931369",
+     "pmcid": "PMC5607499",
+     "doi": "10.1186/s12879-017-2732-y",
+     "title": "Acute HIV infection presenting as hemophagocytic lymphohistiocytosis: case report and review of the literature.",
+     "journal": "BMC Infect Dis",
+     "year": "2017",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "single case (HLH)"
+    },
+    {
+     "pmid": "21852945",
+     "pmcid": "PMC3154847",
+     "doi": "10.1371/journal.ppat.1002055",
+     "title": "The cytokine network of acute HIV infection: a promising target for vaccines and therapy to reduce viral set-point?",
+     "journal": "PLoS Pathog",
+     "year": "2011",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "basic immunology"
+    }
+   ],
+   "licence_unknown_pmids": [
+    "31850686"
+   ]
+  },
+  "Influenza": {
+   "usable": [
+    {
+     "pmid": "27927672",
+     "pmcid": "PMC5141587",
+     "doi": "10.1136/bmj.i6258",
+     "title": "Influenza.",
+     "journal": "BMJ",
+     "year": "2016",
+     "licence": "CC BY-NC 3.0",
+     "non_commercial": true,
+     "relevance": "core"
+    }
+   ],
+   "dropped": [
+    {
+     "pmid": "35486404",
+     "pmcid": "PMC9055450",
+     "doi": "10.1001/jamanetworkopen.2022.8873",
+     "title": "Association of Influenza Vaccination With Cardiovascular Risk: A Meta-analysis.",
+     "journal": "JAMA Netw Open",
+     "year": "2022",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "vaccination and CV risk"
+    }
+   ],
+   "licence_unknown_pmids": []
+  },
+  "Inguinal hernia": {
+   "usable": [],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "34609697",
+    "19636493",
+    "35286471",
+    "36786812"
+   ]
+  },
+  "Larygospasm": {
+   "usable": [
+    {
+     "pmid": "32317893",
+     "pmcid": "PMC7164444",
+     "doi": "10.4103/sja.SJA_604_19",
+     "title": "Negative pressure pulmonary edema following laryngospasm.",
+     "journal": "Saudi J Anaesth",
+     "year": "2020",
+     "licence": "CC BY-NC-SA 4.0",
+     "non_commercial": true,
+     "relevance": "partial"
+    }
+   ],
+   "dropped": [
+    {
+     "pmid": "29416448",
+     "pmcid": "PMC5789465",
+     "doi": "10.4103/sja.SJA_504_17",
+     "title": "Intravenous lidocaine and postextubation laryngospasm.",
+     "journal": "Saudi J Anaesth",
+     "year": "2018",
+     "licence": "CC BY-NC-SA 3.0",
+     "non_commercial": true,
+     "relevance": "drop",
+     "drop_reason": "anaesthesia drug trial"
+    }
+   ],
+   "licence_unknown_pmids": [
+    "35099721",
+    "37311643"
+   ]
+  },
+  "Localized edema": {
+   "usable": [],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "37245039",
+    "35234349",
+    "36086680",
+    "42234870"
+   ]
+  },
+  "Myasthenia gravis": {
+   "usable": [],
+   "dropped": [
+    {
+     "pmid": "39202282",
+     "pmcid": "PMC11353298",
+     "doi": "10.3390/diagnostics14161794",
+     "title": "Myocarditis, Myositis, and Myasthenia Gravis Overlap Syndrome Associated with Immune Checkpoint Inhibitors: A Systematic Review.",
+     "journal": "Diagnostics (Basel)",
+     "year": "2024",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "immune-checkpoint-inhibitor overlap syndrome"
+    }
+   ],
+   "licence_unknown_pmids": [
+    "38186498",
+    "39987373",
+    "38321574"
+   ]
+  },
+  "Myocarditis": {
+   "usable": [],
+   "dropped": [
+    {
+     "pmid": "39202282",
+     "pmcid": "PMC11353298",
+     "doi": "10.3390/diagnostics14161794",
+     "title": "Myocarditis, Myositis, and Myasthenia Gravis Overlap Syndrome Associated with Immune Checkpoint Inhibitors: A Systematic Review.",
+     "journal": "Diagnostics (Basel)",
+     "year": "2024",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "immune-checkpoint-inhibitor overlap syndrome"
+    }
+   ],
+   "licence_unknown_pmids": [
+    "39703606",
+    "37547170"
+   ]
+  },
+  "PSVT": {
+   "usable": [],
+   "dropped": [
+    {
+     "pmid": "40863402",
+     "pmcid": "PMC12387273",
+     "doi": "10.3390/jpm15080341",
+     "title": "Fetal Supraventricular Tachycardia: What Do We Know up to This Day?",
+     "journal": "J Pers Med",
+     "year": "2025",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "fetal SVT"
+    }
+   ],
+   "licence_unknown_pmids": [
+    "31541680",
+    "34659918",
+    "38073952"
+   ]
+  },
+  "Pancreatic neoplasm": {
+   "usable": [
+    {
+     "pmid": "30487695",
+     "pmcid": "PMC6250924",
+     "doi": "10.3748/wjg.v24.i43.4846",
+     "title": "Pancreatic cancer: A review of clinical diagnosis, epidemiology, treatment and outcomes.",
+     "journal": "World J Gastroenterol",
+     "year": "2018",
+     "licence": "CC BY-NC 4.0",
+     "non_commercial": true,
+     "relevance": "core"
+    },
+    {
+     "pmid": "33357065",
+     "pmcid": "PMC7768873",
+     "doi": "10.1177/1533033820962117",
+     "title": "Pancreatic Cancer: A Review of Risk Factors, Diagnosis, and Treatment.",
+     "journal": "Technol Cancer Res Treat",
+     "year": "2020",
+     "licence": "CC BY-NC 4.0",
+     "non_commercial": true,
+     "relevance": "core"
+    }
+   ],
+   "dropped": [
+    {
+     "pmid": "31514451",
+     "pmcid": "PMC6770382",
+     "doi": "10.3390/ijms20184504",
+     "title": "Chemoresistance in Pancreatic Cancer.",
+     "journal": "Int J Mol Sci",
+     "year": "2019",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "chemoresistance biology"
+    }
+   ],
+   "licence_unknown_pmids": []
+  },
+  "Panic attack": {
+   "usable": [
+    {
+     "pmid": "35045991",
+     "pmcid": "PMC8767458",
+     "doi": "10.1136/bmj-2021-066084",
+     "title": "Drug treatment for panic disorder with or without agoraphobia: systematic review and network meta-analysis of randomised controlled trials.",
+     "journal": "BMJ",
+     "year": "2022",
+     "licence": "CC BY-NC (statement: re-use permitted under CC BY-NC)",
+     "non_commercial": true,
+     "relevance": "partial"
+    },
+    {
+     "pmid": "29238651",
+     "pmcid": "PMC5717132",
+     "doi": "10.1007/s40501-017-0128-7",
+     "title": "Management of Treatment-Resistant Panic Disorder.",
+     "journal": "Curr Treat Options Psychiatry",
+     "year": "2017",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    }
+   ],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "38601643"
+   ]
+  },
+  "Pericarditis": {
+   "usable": [
+    {
+     "pmid": "31086751",
+     "pmcid": "PMC6497510",
+     "doi": "10.7759/cureus.4166",
+     "title": "Pericarditis in Lupus.",
+     "journal": "Cureus",
+     "year": "2019",
+     "licence": "CC BY 3.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    }
+   ],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "37167363"
+   ]
+  },
+  "Pneumonia": {
+   "usable": [],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "33024653",
+    "40107661"
+   ]
+  },
+  "Possible NSTEMI / STEMI": {
+   "usable": [
+    {
+     "pmid": "26466065",
+     "pmcid": "PMC4943796",
+     "doi": "10.1590/S1679-45082015RW3172",
+     "title": "Acute management of unstable angina and non-ST segment elevation myocardial infarction.",
+     "journal": "Einstein (Sao Paulo)",
+     "year": "2015",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    },
+    {
+     "pmid": "26466071",
+     "pmcid": "PMC4592169",
+     "doi": "10.5935/abc.20150118",
+     "title": "SBC guidelines on unstable angina and non-ST-elevation myocardial infarction: executive summary.",
+     "journal": "Arq Bras Cardiol",
+     "year": "2015",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    }
+   ],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "37087452",
+    "39658094"
+   ]
+  },
+  "Pulmonary embolism": {
+   "usable": [
+    {
+     "pmid": "39335450",
+     "pmcid": "PMC11428250",
+     "doi": "10.3390/biomedicines12091936",
+     "title": "Decoding Pulmonary Embolism: Pathophysiology, Diagnosis, and Treatment.",
+     "journal": "Biomedicines",
+     "year": "2024",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    },
+    {
+     "pmid": "35202207",
+     "pmcid": "PMC8880178",
+     "doi": "10.3390/tomography8010042",
+     "title": "Acute Pulmonary Embolism: Prognostic Role of Computed Tomography Pulmonary Angiography (CTPA).",
+     "journal": "Tomography",
+     "year": "2022",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    }
+   ],
+   "dropped": [],
+   "licence_unknown_pmids": []
+  },
+  "Pulmonary neoplasm": {
+   "usable": [
+    {
+     "pmid": "34445366",
+     "pmcid": "PMC8395394",
+     "doi": "10.3390/ijms22168661",
+     "title": "Current and Future Development in Lung Cancer Diagnosis.",
+     "journal": "Int J Mol Sci",
+     "year": "2021",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    },
+    {
+     "pmid": "41114991",
+     "pmcid": "PMC7618360",
+     "doi": "10.1001/jama.2025.17695",
+     "title": "Lung Cancer in Nonsmoking Individuals: A Review.",
+     "journal": "JAMA",
+     "year": "2025",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    }
+   ],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "40133478",
+    "36075878"
+   ]
+  },
+  "SLE": {
+   "usable": [
+    {
+     "pmid": "34206696",
+     "pmcid": "PMC8301935",
+     "doi": "10.3390/biom11070928",
+     "title": "Clinical and Immunological Biomarkers for Systemic Lupus Erythematosus.",
+     "journal": "Biomolecules",
+     "year": "2021",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    },
+    {
+     "pmid": "40710333",
+     "pmcid": "PMC12293469",
+     "doi": "10.3390/cells14141080",
+     "title": "Pathogenesis of Autoimmunity/Systemic Lupus Erythematosus (SLE).",
+     "journal": "Cells",
+     "year": "2025",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    }
+   ],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "39472388",
+    "35210867"
+   ]
+  },
+  "Sarcoidosis": {
+   "usable": [
+    {
+     "pmid": "32293205",
+     "pmcid": "PMC7159433",
+     "doi": "10.1164/rccm.202002-0251ST",
+     "title": "Diagnosis and Detection of Sarcoidosis. An Official American Thoracic Society Clinical Practice Guideline.",
+     "journal": "Am J Respir Crit Care Med",
+     "year": "2020",
+     "licence": "CC BY-NC 4.0",
+     "non_commercial": true,
+     "relevance": "core"
+    },
+    {
+     "pmid": "33807303",
+     "pmcid": "PMC8066110",
+     "doi": "10.3390/cells10040766",
+     "title": "Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis.",
+     "journal": "Cells",
+     "year": "2021",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    }
+   ],
+   "dropped": [
+    {
+     "pmid": "38610818",
+     "pmcid": "PMC11012707",
+     "doi": "10.3390/jcm13072054",
+     "title": "Sarcoidosis-Associated Pulmonary Hypertension.",
+     "journal": "J Clin Med",
+     "year": "2024",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "sarcoid pulmonary hypertension"
+    }
+   ],
+   "licence_unknown_pmids": [
+    "33329511"
+   ]
+  },
+  "Scombroid food poisoning": {
+   "usable": [
+    {
+     "pmid": "35313278",
+     "pmcid": "PMC9128715",
+     "doi": "10.4269/ajtmh.21-1345",
+     "title": "Scombroid Fish Poisoning.",
+     "journal": "Am J Trop Med Hyg",
+     "year": "2022",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    },
+    {
+     "pmid": "36614252",
+     "pmcid": "PMC9821622",
+     "doi": "10.3390/ijms24010809",
+     "title": "Molecular Mechanisms of Scombroid Food Poisoning.",
+     "journal": "Int J Mol Sci",
+     "year": "2023",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    },
+    {
+     "pmid": "37171436",
+     "pmcid": "PMC13661066",
+     "doi": "10.4103/singaporemedj.SMJ-2021-323",
+     "title": "Scombroid poisoning: an anaphylaxis mimic.",
+     "journal": "Singapore Med J",
+     "year": "2026",
+     "licence": "CC BY-NC-SA 4.0",
+     "non_commercial": true,
+     "relevance": "core"
+    }
+   ],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "31803558"
+   ]
+  },
+  "Spontaneous pneumothorax": {
+   "usable": [
+    {
+     "pmid": "34501282",
+     "pmcid": "PMC8432077",
+     "doi": "10.3390/jcm10173835",
+     "title": "Thoracoscopy for Spontaneous Pneumothorax.",
+     "journal": "J Clin Med",
+     "year": "2021",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    },
+    {
+     "pmid": "35159942",
+     "pmcid": "PMC8836443",
+     "doi": "10.3390/jcm11030490",
+     "title": "Aetiology of Primary Spontaneous Pneumothorax.",
+     "journal": "J Clin Med",
+     "year": "2022",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    }
+   ],
+   "dropped": [
+    {
+     "pmid": "41905781",
+     "pmcid": "PMC13033888",
+     "doi": "10.1177/17534666261437339",
+     "title": "Spontaneous pneumothorax-associated with genetic disorders.",
+     "journal": "Ther Adv Respir Dis",
+     "year": "2026",
+     "licence": "CC BY-NC 4.0",
+     "non_commercial": true,
+     "relevance": "drop",
+     "drop_reason": "rare genetic syndromes"
+    }
+   ],
+   "licence_unknown_pmids": []
+  },
+  "Spontaneous rib fracture": {
+   "usable": [
+    {
+     "pmid": "40026458",
+     "pmcid": "PMC11864390",
+     "doi": "10.56305/001c.82211",
+     "title": "Rib Fracture Management in Older Adults: A Scoping Review.",
+     "journal": "J Brown Hosp Med",
+     "year": "2023",
+     "licence": "CC BY-NC 4.0",
+     "non_commercial": true,
+     "relevance": "partial"
+    }
+   ],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "37644941",
+    "32292684",
+    "38323515"
+   ]
+  },
+  "Stable angina": {
+   "usable": [
+    {
+     "pmid": "24483947",
+     "pmcid": "PMC3945741",
+     "doi": "10.1186/1471-2261-14-14",
+     "title": "Impact of self-management interventions on stable angina symptoms and health-related quality of life: a meta-analysis.",
+     "journal": "BMC Cardiovasc Disord",
+     "year": "2014",
+     "licence": "CC BY 2.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    },
+    {
+     "pmid": "31245012",
+     "pmcid": "PMC6560669",
+     "doi": "10.1136/openhrt-2018-000989",
+     "title": "Exercise-based cardiac rehabilitation for stable angina: systematic review and meta-analysis.",
+     "journal": "Open Heart",
+     "year": "2019",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    }
+   ],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "41055899"
+   ]
+  },
+  "Tuberculosis": {
+   "usable": [],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "35173740",
+    "38860538"
+   ]
+  },
+  "URTI": {
+   "usable": [],
+   "dropped": [
+    {
+     "pmid": "33805186",
+     "pmcid": "PMC8064383",
+     "doi": "10.3390/healthcare9040366",
+     "title": "Part I: Relationship among Training Load Management, Salivary Immunoglobulin A, and Upper Respiratory Tract Infection in Team Sport: A Systematic Review.",
+     "journal": "Healthcare (Basel)",
+     "year": "2021",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "athletes' training load"
+    },
+    {
+     "pmid": "33115481",
+     "pmcid": "PMC7594481",
+     "doi": "10.1186/s12890-020-01315-3",
+     "title": "Association between inhaled corticosteroids and upper respiratory tract infection in patients with chronic obstructive pulmonary disease: a meta-analysis of randomized controlled trials.",
+     "journal": "BMC Pulm Med",
+     "year": "2020",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "inhaled corticosteroids in asthma/COPD"
+    },
+    {
+     "pmid": "31791237",
+     "pmcid": "PMC6889668",
+     "doi": "10.1186/s12872-019-1206-0",
+     "title": "Associations of maternal upper respiratory tract infection/influenza during early pregnancy with congenital heart disease in offspring: evidence from a case-control study and meta-analysis.",
+     "journal": "BMC Cardiovasc Disord",
+     "year": "2019",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "maternal infection and congenital heart disease"
+    }
+   ],
+   "licence_unknown_pmids": [
+    "38915872"
+   ]
+  },
+  "Unstable angina": {
+   "usable": [
+    {
+     "pmid": "26466065",
+     "pmcid": "PMC4943796",
+     "doi": "10.1590/S1679-45082015RW3172",
+     "title": "Acute management of unstable angina and non-ST segment elevation myocardial infarction.",
+     "journal": "Einstein (Sao Paulo)",
+     "year": "2015",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    },
+    {
+     "pmid": "26466071",
+     "pmcid": "PMC4592169",
+     "doi": "10.5935/abc.20150118",
+     "title": "SBC guidelines on unstable angina and non-ST-elevation myocardial infarction: executive summary.",
+     "journal": "Arq Bras Cardiol",
+     "year": "2015",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    }
+   ],
+   "dropped": [
+    {
+     "pmid": "24489594",
+     "pmcid": "PMC3892475",
+     "doi": "10.1155/2013/948319",
+     "title": "Xuesaitong soft capsule (chinese patent medicine) for the treatment of unstable angina pectoris: a meta-analysis and systematic review.",
+     "journal": "Evid Based Complement Alternat Med",
+     "year": "2013",
+     "licence": "CC BY 3.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "herbal medicine trial"
+    }
+   ],
+   "licence_unknown_pmids": [
+    "35537418"
+   ]
+  },
+  "Viral pharyngitis": {
+   "usable": [],
+   "dropped": [],
+   "licence_unknown_pmids": [
+    "34430824",
+    "40632467"
+   ]
+  },
+  "Whooping cough": {
+   "usable": [
+    {
+     "pmid": "27376050",
+     "pmcid": "PMC4896922",
+     "doi": "10.3389/fped.2016.00052",
+     "title": "Rediscovering Pertussis.",
+     "journal": "Front Pediatr",
+     "year": "2016",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "core"
+    },
+    {
+     "pmid": "32298213",
+     "pmcid": "PMC7746252",
+     "doi": "10.1080/21645515.2020.1738168",
+     "title": "Pertussis in high-risk groups: an overview of the past quarter-century.",
+     "journal": "Hum Vaccin Immunother",
+     "year": "2020",
+     "licence": "CC BY 4.0",
+     "non_commercial": false,
+     "relevance": "partial"
+    }
+   ],
+   "dropped": [
+    {
+     "pmid": "29702631",
+     "pmcid": "PMC5919600",
+     "doi": "10.15585/mmwr.rr6702a1",
+     "title": "Prevention of Pertussis, Tetanus, and Diphtheria with Vaccines in the United States: Recommendations of the Advisory Committee on Immunization Practices (ACIP).",
+     "journal": "MMWR Recomm Rep",
+     "year": "2018",
+     "licence": "CC BY 3.0",
+     "non_commercial": false,
+     "relevance": "drop",
+     "drop_reason": "vaccine recommendations"
+    }
+   ],
+   "licence_unknown_pmids": [
+    "39537933"
+   ]
+  }
+ }
+}

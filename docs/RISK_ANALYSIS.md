@@ -1,6 +1,6 @@
 # Risk analysis
 
-**Version 0.4 (draft, Phase 3).** Written in the spirit of ISO 14971 (hazard → cause →
+**Version 0.5 (draft, Phase 4).** Written in the spirit of ISO 14971 (hazard → cause →
 control → residual risk). This is a lightweight, lifecycle document: it was started before
 any model was built and is updated at the end of each phase, with residual-risk estimates
 replaced by measured values as the evaluation produces them.
@@ -14,7 +14,7 @@ judgement until replaced by evaluation results.
 | H1 | Emergency classified as ROUTINE/URGENT (under-triage) | Model error; missing question; atypical presentation | 5 | 3 | Red-flag rules before any model (P1 ✅); monotone rules, three-valued logic, gate-soundness check at load (P1 ✅); risk-weighted urgency over full differential with calibrated probabilities and validation-tuned thresholds (P2 ✅); escalate-only policy (P2 ✅ `combine`, P5) | 57 rule cases; property tests: screening urgency = full-knowledge urgency (P1 ✅); under-triage rate + emergency sensitivity with CIs (P2, P3, P8) | TBD – measured |
 | H2 | Red flag missed because it was only in free text | Free-text understanding failure | 5 | 3 | Checklist shown to everyone regardless of free text; trip-wire can only add a confirmation question, never clear one (P1 ✅) | 62 must-catch phrasings, all caught (P1 ✅) | Low (checklist is the safety net); trip-wire is English-only |
 | H3 | Confident answer for a condition outside the 49 modelled | Closed-world classifier | 4 | 4 | Complaint-level gate: only the 93 DDXPlus chief complaints are accepted (P3 ✅); answer-level check and never-ROUTINE default for out-of-scope (P7/P8) | Out-of-scope vignettes (P8) | Medium: complaint gate cannot see e.g. knee pain under "pain somewhere" |
-| H4 | Fabricated or unsupported explanation | LLM hallucination | 3 | 3 | Mandatory citations + post-hoc citation validator; abstain on low support (P5) | Faithfulness evaluation (P5) | TBD |
+| H4 | Fabricated or unsupported explanation | LLM hallucination | 3 | 3 | Grounding-support rule: a candidate is explained only if its sources rank among the top conditions for the patient's symptoms, else "insufficient information" (P4 ✅); mandatory citations + post-hoc citation validator (P5) | Faithfulness evaluation (P5) | TBD |
 | H5 | Wrong symptom in the doctor summary | LLM rewriting user input | 3 | 2 | Summary is a deterministic template of the user's answers (P7) | Unit tests (P7) | Low |
 | H6 | User treats output as a diagnosis and delays care | Over-reliance | 4 | 3 | Non-dismissable disclaimers; wording guidelines; emergency numbers everywhere (P7) | UI review checklist (P7) | Medium (inherent to self-triage) |
 | H7 | Health data disclosed to third parties | Cloud LLM; logs; Overpass / map tiles | 3 | 3 | Stateless backend; no answer logging; local default; coarse generic facility queries; disclosure (P5–P7) | DATA_FLOW.md audit; log-content test (P7) | Low (local) / Medium (cloud) |
@@ -29,6 +29,8 @@ judgement until replaced by evaluation results.
 | H16 | Reported performance better than real (leakage, tuning on test, synthetic numbers quoted) | Process error | 3 | 3 | Protocol fixed in advance (EVALUATION.md); test split only touched by `make eval`; provenance (commit, config, data-lock hashes) in every report; synthetic reports stamped "NOT results" (P2 ✅) | Integration test checks the banner (P2 ✅) | Low |
 | H17 | Red flag missed in the app because a questionnaire answer was not linked to a finding | Gap or error in the DDXPlus → finding map | 5 | 2 | Versioned map with every finding mapped or explicitly unmapped with a reason; values resolved by name against the release at load; merge can only escalate (P3 ✅) | Map unit tests, real-release resolution test (P3 ✅) | Medium until clinician review of the map |
 | H18 | Questionnaire performance over-estimated | Simulated patients answer truthfully, consistently, from the same generator the model learned | 3 | 5 | Stated as an upper bound in every interactive report; external vignettes (P8) | Vignette evaluation (P8) | High until P8; inherent to synthetic evaluation |
+| H19 | Explanation quotes a source whose licence does not allow the use | Licence misread in metadata; "free to read" mistaken for open licence; licence changed | 2 | 3 | Manifest allow-list (no ND, no unstated licence) enforced at load; licence re-read from each downloaded full text and must agree with the manifest, else the article is dropped; licence and attribution stored in every passage; MedlinePlus: only public-domain summaries, A.D.A.M. excluded (P4 ✅) | Unit tests on licence parsing and the shipped manifest; build report lists dropped articles (P4 ✅) | Low |
+| H20 | Explanation built from a page about something else | Condition has no specific source; retrieval returns the nearest page | 3 | 3 | Manifest lists only topics that are about the condition or name it; conditions without one get no explanation; support rule abstains when sources do not match the symptoms (P4 ✅) | Per-condition support table in the retrieval report (P4 ✅) | Medium: 2 conditions have no source and several only broad ones |
 
 ## Change log
 
@@ -36,3 +38,4 @@ judgement until replaced by evaluation results.
 - 0.2 (Phase 1): controls for H1 (partial), H2, H10, H12 implemented; H13 and H14 added.
 - 0.3 (Phase 2): H1 model-side controls implemented; H15 and H16 added.
 - 0.4 (Phase 3): H3 complaint gate; H17 and H18 added.
+- 0.5 (Phase 4): H4 support rule; H19 (corpus licences) and H20 (off-topic sources) added.
