@@ -1,0 +1,252 @@
+# Condition knowledge map: DDXPlus pathology -> specialist routing.
+#
+# STATUS: DRAFT v0.2. Not clinically reviewed.
+#   - Names were written from the DDXPlus paper/README and checked against the downloaded
+#     release_conditions.json (`uv run pytest -m real_data`): all 49 match.
+#   - Specialist assignments are the author's initial proposal for an Indian outpatient
+#     context where patients can often self-refer to specialists. They need clinician review.
+#
+# Design: the specialist is a deterministic lookup, never chosen by an LLM.
+# (docs/adr/0003-deterministic-specialist-and-monotone-urgency.md)
+#
+# Fields
+#   reference_urgency    the urgency a typical adult presentation of this condition warrants
+#                        (EMERGENCY / URGENT within 24 h / ROUTINE). This is the REFERENCE
+#                        STANDARD that under-triage is measured against (docs/EVALUATION.md).
+#                        It is not DDXPlus `severity`, which describes how serious a disease is,
+#                        not how fast care is needed (e.g. a suspected cancer is severe but needs
+#                        a fast-track referral, not the emergency department). DDXPlus severity is
+#                        used as a second reference standard in a sensitivity analysis.
+#   primary_specialist   who to see first for this condition (outside an emergency)
+#   alternatives         acceptable alternatives if the primary is not available nearby
+#   pediatric_predominant  condition mostly affects children; the MVP is adults-only (18+),
+#                          so these are in the knowledge map but out of the active scope.
+#   notes                short rationale shown in reviews (not shown to users)
+#
+# The system's predicted urgency is computed separately (src/triage/urgency/policy.py) from the
+# model's differential and the red-flag rules. Emergency routing comes from urgency, not from
+# `primary_specialist`. `emergency_medicine` here means the condition itself is normally
+# managed in an emergency department.
+
+version: "0.2.0"
+review_status: draft
+conditions:
+  - name: "Acute COPD exacerbation / infection"
+    reference_urgency: URGENT
+    primary_specialist: pulmonologist
+    alternatives: [general_physician]
+  - name: "Acute dystonic reactions"
+    reference_urgency: URGENT
+    primary_specialist: emergency_medicine
+    alternatives: [neurologist]
+    notes: "Usually drug-induced; needs prompt treatment. Urgency: Prompt treatment needed; airway involvement is caught by red flags."
+  - name: "Acute laryngitis"
+    reference_urgency: ROUTINE
+    primary_specialist: ent
+    alternatives: [general_physician]
+  - name: "Acute otitis media"
+    reference_urgency: ROUTINE
+    primary_specialist: ent
+    alternatives: [general_physician]
+  - name: "Acute pulmonary edema"
+    reference_urgency: EMERGENCY
+    primary_specialist: emergency_medicine
+    alternatives: [cardiologist]
+  - name: "Acute rhinosinusitis"
+    reference_urgency: ROUTINE
+    primary_specialist: ent
+    alternatives: [general_physician]
+  - name: "Allergic sinusitis"
+    reference_urgency: ROUTINE
+    primary_specialist: ent
+    alternatives: [allergist, general_physician]
+  - name: "Anaphylaxis"
+    reference_urgency: EMERGENCY
+    primary_specialist: emergency_medicine
+    alternatives: [allergist]
+    notes: "Follow-up with an allergist after emergency treatment."
+  - name: "Anemia"
+    reference_urgency: ROUTINE
+    primary_specialist: general_physician
+    alternatives: [hematologist]
+  - name: "Atrial fibrillation"
+    reference_urgency: URGENT
+    primary_specialist: cardiologist
+    alternatives: [general_physician]
+  - name: "Boerhaave"
+    reference_urgency: EMERGENCY
+    primary_specialist: emergency_medicine
+    alternatives: [general_surgeon]
+    notes: "Oesophageal rupture; surgical emergency."
+  - name: "Bronchiectasis"
+    reference_urgency: ROUTINE
+    primary_specialist: pulmonologist
+    alternatives: [general_physician]
+  - name: "Bronchiolitis"
+    reference_urgency: URGENT
+    primary_specialist: pediatrician
+    alternatives: [general_physician]
+    pediatric_predominant: true
+    notes: "Urgency: Paediatric; outside the adult scope."
+  - name: "Bronchitis"
+    reference_urgency: ROUTINE
+    primary_specialist: general_physician
+    alternatives: [pulmonologist]
+  - name: "Bronchospasm / acute asthma exacerbation"
+    reference_urgency: URGENT
+    primary_specialist: pulmonologist
+    alternatives: [general_physician]
+    notes: "Urgency: Severe attacks are escalated by red flags."
+  - name: "Chagas"
+    reference_urgency: ROUTINE
+    primary_specialist: infectious_disease
+    alternatives: [cardiologist]
+    notes: "Rare outside Latin America; relevant to travel history."
+  - name: "Chronic rhinosinusitis"
+    reference_urgency: ROUTINE
+    primary_specialist: ent
+    alternatives: [general_physician]
+  - name: "Cluster headache"
+    reference_urgency: ROUTINE
+    primary_specialist: neurologist
+    alternatives: [general_physician]
+    notes: "Urgency: Very painful but not dangerous; severe pain is escalated by RF-PAIN-001."
+  - name: "Croup"
+    reference_urgency: URGENT
+    primary_specialist: pediatrician
+    alternatives: [general_physician]
+    pediatric_predominant: true
+    notes: "Urgency: Paediatric; outside the adult scope."
+  - name: "Ebola"
+    reference_urgency: EMERGENCY
+    primary_specialist: emergency_medicine
+    alternatives: [infectious_disease]
+    notes: "Requires isolation; public-health notification. Urgency: Isolation and public-health response."
+  - name: "Epiglottitis"
+    reference_urgency: EMERGENCY
+    primary_specialist: emergency_medicine
+    alternatives: [ent]
+    notes: "Airway risk."
+  - name: "GERD"
+    reference_urgency: ROUTINE
+    primary_specialist: gastroenterologist
+    alternatives: [general_physician]
+  - name: "Guillain-Barré syndrome"
+    reference_urgency: EMERGENCY
+    primary_specialist: neurologist
+    alternatives: [emergency_medicine]
+    notes: "Can progress to respiratory failure. Urgency: Risk of respiratory failure; needs hospital assessment."
+  - name: "HIV (initial infection)"
+    reference_urgency: ROUTINE
+    primary_specialist: infectious_disease
+    alternatives: [general_physician]
+    notes: "Urgency: Prompt testing advised; not a 24-hour need."
+  - name: "Influenza"
+    reference_urgency: ROUTINE
+    primary_specialist: general_physician
+    alternatives: []
+  - name: "Inguinal hernia"
+    reference_urgency: ROUTINE
+    primary_specialist: general_surgeon
+    alternatives: [general_physician]
+    notes: "Urgency: Incarceration presents as sudden severe abdominal pain (red flag)."
+  - name: "Larygospasm"
+    reference_urgency: URGENT
+    primary_specialist: ent
+    alternatives: [emergency_medicine]
+    notes: "Spelling follows the dataset release (sic); verified against release_conditions.json."
+  - name: "Localized edema"
+    reference_urgency: ROUTINE
+    primary_specialist: general_physician
+    alternatives: []
+  - name: "Myasthenia gravis"
+    reference_urgency: URGENT
+    primary_specialist: neurologist
+    alternatives: []
+    notes: "Urgency: New weakness; risk of myasthenic crisis."
+  - name: "Myocarditis"
+    reference_urgency: EMERGENCY
+    primary_specialist: cardiologist
+    alternatives: [emergency_medicine]
+  - name: "PSVT"
+    reference_urgency: URGENT
+    primary_specialist: cardiologist
+    alternatives: [emergency_medicine]
+    notes: "Urgency: An ongoing episode with symptoms warrants emergency care (red flags)."
+  - name: "Pancreatic neoplasm"
+    reference_urgency: ROUTINE
+    primary_specialist: gastroenterologist
+    alternatives: [oncologist]
+    notes: "Urgency: Suspected cancer needs a fast-track referral (weeks), not a 24-hour visit."
+  - name: "Panic attack"
+    reference_urgency: ROUTINE
+    primary_specialist: psychiatrist
+    alternatives: [general_physician]
+    notes: "Cardiac causes must be excluded first; never the sole explanation for chest pain."
+  - name: "Pericarditis"
+    reference_urgency: URGENT
+    primary_specialist: cardiologist
+    alternatives: [emergency_medicine]
+  - name: "Pneumonia"
+    reference_urgency: URGENT
+    primary_specialist: general_physician
+    alternatives: [pulmonologist]
+  - name: "Possible NSTEMI / STEMI"
+    reference_urgency: EMERGENCY
+    primary_specialist: emergency_medicine
+    alternatives: [cardiologist]
+  - name: "Pulmonary embolism"
+    reference_urgency: EMERGENCY
+    primary_specialist: emergency_medicine
+    alternatives: [pulmonologist]
+  - name: "Pulmonary neoplasm"
+    reference_urgency: ROUTINE
+    primary_specialist: pulmonologist
+    alternatives: [oncologist]
+    notes: "Urgency: Suspected cancer needs a fast-track referral (weeks), not a 24-hour visit."
+  - name: "SLE"
+    reference_urgency: ROUTINE
+    primary_specialist: rheumatologist
+    alternatives: [general_physician]
+  - name: "Sarcoidosis"
+    reference_urgency: ROUTINE
+    primary_specialist: pulmonologist
+    alternatives: [rheumatologist]
+  - name: "Scombroid food poisoning"
+    reference_urgency: ROUTINE
+    primary_specialist: general_physician
+    alternatives: []
+  - name: "Spontaneous pneumothorax"
+    reference_urgency: EMERGENCY
+    primary_specialist: emergency_medicine
+    alternatives: [pulmonologist]
+  - name: "Spontaneous rib fracture"
+    reference_urgency: URGENT
+    primary_specialist: general_physician
+    alternatives: [orthopedist]
+  - name: "Stable angina"
+    reference_urgency: URGENT
+    primary_specialist: cardiologist
+    alternatives: [general_physician]
+    notes: "Urgency: New exertional chest pain cannot be reliably told apart from unstable angina by self-report."
+  - name: "Tuberculosis"
+    reference_urgency: ROUTINE
+    primary_specialist: pulmonologist
+    alternatives: [infectious_disease, general_physician]
+    notes: "In India, also free diagnosis and treatment through the national TB programme. Urgency: Prompt assessment; free testing via the national TB programme in India."
+  - name: "URTI"
+    reference_urgency: ROUTINE
+    primary_specialist: general_physician
+    alternatives: []
+  - name: "Unstable angina"
+    reference_urgency: EMERGENCY
+    primary_specialist: emergency_medicine
+    alternatives: [cardiologist]
+  - name: "Viral pharyngitis"
+    reference_urgency: ROUTINE
+    primary_specialist: general_physician
+    alternatives: [ent]
+  - name: "Whooping cough"
+    reference_urgency: ROUTINE
+    primary_specialist: general_physician
+    alternatives: []

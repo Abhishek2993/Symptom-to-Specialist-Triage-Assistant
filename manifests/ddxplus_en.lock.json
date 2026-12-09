@@ -1,0 +1,36 @@
+{
+  "source": "figshare:22687585",
+  "article_id": 22687585,
+  "files": [
+    {
+      "name": "release_conditions.json",
+      "size": 20889,
+      "md5": "a992eadcff3099dd72e1820fbd2115aa",
+      "sha256": "56edf4682d8e86a4209fc3a33932e50ce03d1cc1fecc326c26d5ef8fa5c24890"
+    },
+    {
+      "name": "release_evidences.json",
+      "size": 120263,
+      "md5": "0660962abe0bbf99e1fb77188c253597",
+      "sha256": "281c78b044ae60514e28ecc9052d08a8225dd3e2db3f00f8788b99c47b05e0c0"
+    },
+    {
+      "name": "release_test_patients.zip",
+      "size": 18986243,
+      "md5": "6fd53d331cf19ed4439bf4f46b92ee94",
+      "sha256": "ad3bb981f3453fd7abffb35cc595a1c02197e409c581bff97c1265c33eb00d23"
+    },
+    {
+      "name": "release_train_patients.zip",
+      "size": 140923730,
+      "md5": "f75a78420ccb061951daa4db2d62139b",
+      "sha256": "174ae1d56f36a15b7144838ecd214e1e1748a5369fc90c559529b6dc6ecfb218"
+    },
+    {
+      "name": "release_validate_patients.zip",
+      "size": 18706053,
+      "md5": "e4db88e9082f18410de6fd0cb7e74d18",
+      "sha256": "625a96855becf0efe5da339fd3d440aa99597d48f784957a97dacc3fceaa7e40"
+    }
+  ]
+}

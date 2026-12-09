@@ -1,0 +1,6 @@
+AGE,DIFFERENTIAL_DIAGNOSIS,SEX,PATHOLOGY,EVIDENCES,INITIAL_EVIDENCE
+18,"[['URTI', 0.6], ['Pneumonia', 0.4]]",M,URTI,"['E_91', 'E_201', 'E_53', 'E_55_@_V_89', 'E_55_@_V_108', 'E_56_@_4', 'E_204_@_V_10']",E_91
+34,"[['Pneumonia', 0.7], ['URTI', 0.2], ['Pulmonary embolism', 0.1]]",F,Pneumonia,"['E_91', 'E_201', 'E_66']",E_201
+61,"[['Pulmonary embolism', 0.55], ['Pneumonia', 0.45]]",M,Pulmonary embolism,"['E_66', 'E_53', 'E_55_@_V_160', 'E_56_@_8', 'E_204_@_V_20']",E_66
+3,"[['URTI', 1.0]]",F,URTI,"['E_91', 'E_201']",E_91
+45,"[['Pneumonia', 0.5], ['URTI', 0.5]]",F,URTI,"['E_201', 'E_91']",E_201

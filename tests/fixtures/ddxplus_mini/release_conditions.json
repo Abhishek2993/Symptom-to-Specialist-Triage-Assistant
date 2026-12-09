@@ -1,0 +1,15 @@
+{
+  "URTI": {"condition_name": "URTI", "cond-name-fr": "IVRS ou virémie",
+           "cond-name-eng": "URTI", "icd10-id": "J06.9",
+           "symptoms": {"E_91": {}, "E_201": {}, "E_53": {}, "E_55": {}, "E_56": {}},
+           "antecedents": {"E_204": {}}, "severity": 5},
+  "Pneumonia": {"condition_name": "Pneumonia", "cond-name-fr": "Pneumonie",
+                "cond-name-eng": "Pneumonia", "icd10-id": "J18.9",
+                "symptoms": {"E_91": {}, "E_201": {}, "E_66": {}},
+                "antecedents": {}, "severity": 3},
+  "Pulmonary embolism": {"condition_name": "Pulmonary embolism",
+                         "cond-name-fr": "Embolie pulmonaire",
+                         "cond-name-eng": "Pulmonary embolism", "icd10-id": "I26.9",
+                         "symptoms": {"E_66": {}, "E_53": {}, "E_55": {}, "E_56": {}},
+                         "antecedents": {"E_204": {}}, "severity": 2}
+}

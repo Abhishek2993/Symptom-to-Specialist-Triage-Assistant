@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Tooling caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+.coverage
+coverage.xml
+htmlcov/
+
+# Data, models and corpora are never committed (licences + size).
+# Integrity is tracked through manifests/*.lock.json instead.
+/data/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Local secrets
+.env
+.env.*
