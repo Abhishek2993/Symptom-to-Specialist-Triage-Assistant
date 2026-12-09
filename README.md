@@ -15,7 +15,8 @@ A web app that takes a main complaint and a short adaptive questionnaire and ret
 The goal is to shorten the path to the right doctor. The system does not diagnose or treat.
 
 > **Note on history:** Phases 0–3 were rebuilt after the original workspace was lost before
-> it was pushed. Their commits are marked *reconstructed* and all results were re-run. See
+> it was pushed. Their commits are marked *reconstructed*; all results were re-run and match the
+> originals exactly. See
 > [docs/RECONSTRUCTION.md](docs/RECONSTRUCTION.md).
 
 ## Design principles
