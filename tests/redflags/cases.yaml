@@ -1,0 +1,224 @@
+# Case-by-case verification of rules/red_flags.v1.yaml.
+#
+# Each case gives answers (unanswered = unknown) and states which rules MUST fire, which
+# MUST NOT fire, and optionally the expected red-flag urgency (null = nothing fired).
+# tests/redflags/test_rule_cases.py also checks that every rule has at least one positive
+# and one negative case.
+
+cases:
+  # ---------------------------------------------------------------- cardiac
+  - name: chest pain alone is urgent, not emergency (documented deviation)
+    answers: {chest_pain: true, breathlessness: false, fainted: false,
+              chest_pain_spreading: false, chest_pain_pressure_like: false, cold_sweat: false,
+              nausea_or_vomiting: false, lightheaded: false}
+    fires: [RF-CARD-003]
+    not_fires: [RF-CARD-001, RF-CARD-002]
+    urgency: URGENT
+  - name: chest pain with breathlessness
+    answers: {chest_pain: true, breathlessness: true}
+    fires: [RF-CARD-001, RF-CARD-003, RF-RESP-004]
+    urgency: EMERGENCY
+  - name: chest pain spreading to the arm
+    answers: {chest_pain: true, chest_pain_spreading: true}
+    fires: [RF-CARD-001]
+    urgency: EMERGENCY
+  - name: chest pain with cold sweat
+    answers: {chest_pain: true, cold_sweat: true}
+    fires: [RF-CARD-001]
+  - name: chest pain with nausea
+    answers: {chest_pain: true, nausea_or_vomiting: true}
+    fires: [RF-CARD-001]
+  - name: chest pain with light-headedness
+    answers: {chest_pain: true, lightheaded: true}
+    fires: [RF-CARD-001]
+  - name: chest pain after fainting
+    answers: {chest_pain: true, fainted: true}
+    fires: [RF-CARD-001, RF-NEURO-006]
+    urgency: EMERGENCY
+  - name: sweating and nausea without chest pain do not fire the cardiac rule
+    answers: {chest_pain: false, cold_sweat: true, nausea_or_vomiting: true, breathlessness: true}
+    not_fires: [RF-CARD-001, RF-CARD-002, RF-CARD-003]
+  - name: pressure-like chest pain
+    answers: {chest_pain: true, chest_pain_pressure_like: true}
+    fires: [RF-CARD-002]
+    urgency: EMERGENCY
+  - name: pressure-like answer without chest pain (implausible) does not fire
+    answers: {chest_pain: false, chest_pain_pressure_like: true}
+    not_fires: [RF-CARD-002]
+
+  # ---------------------------------------------------------------- respiratory
+  - name: too breathless to finish a sentence
+    answers: {breathlessness: true, cannot_speak_full_sentences: true}
+    fires: [RF-RESP-001, RF-RESP-004]
+    urgency: EMERGENCY
+  - name: blue lips
+    answers: {blue_lips_or_skin: true}
+    fires: [RF-RESP-001]
+    urgency: EMERGENCY
+  - name: breathless but can talk
+    answers: {breathlessness: true, cannot_speak_full_sentences: false, blue_lips_or_skin: false,
+              chest_pain: false, coughing_blood: false, hives_or_widespread_rash: false}
+    fires: [RF-RESP-004]
+    not_fires: [RF-RESP-001, RF-RESP-002, RF-CARD-001]
+    urgency: URGENT
+  - name: breathless and coughing blood
+    answers: {breathlessness: true, coughing_blood: true}
+    fires: [RF-RESP-002, RF-RESP-003, RF-RESP-004]
+    urgency: EMERGENCY
+  - name: coughing blood without breathlessness
+    answers: {breathlessness: false, coughing_blood: true}
+    fires: [RF-RESP-003]
+    not_fires: [RF-RESP-002, RF-RESP-004]
+  - name: nothing respiratory
+    answers: {breathlessness: false, coughing_blood: false, blue_lips_or_skin: false}
+    not_fires: [RF-RESP-001, RF-RESP-002, RF-RESP-003, RF-RESP-004]
+
+  # ---------------------------------------------------------------- neurological
+  - name: facial droop
+    answers: {face_arm_weakness: true}
+    fires: [RF-NEURO-001]
+    urgency: EMERGENCY
+  - name: sudden speech difficulty
+    answers: {speech_difficulty: true}
+    fires: [RF-NEURO-001]
+  - name: no FAST signs
+    answers: {face_arm_weakness: false, speech_difficulty: false}
+    not_fires: [RF-NEURO-001]
+  - name: sudden double vision
+    answers: {sudden_vision_problem: true}
+    fires: [RF-NEURO-002]
+    urgency: EMERGENCY
+  - name: sudden loss of balance
+    answers: {sudden_balance_loss: true}
+    fires: [RF-NEURO-002]
+  - name: no BE signs
+    answers: {sudden_vision_problem: false, sudden_balance_loss: false}
+    not_fires: [RF-NEURO-002]
+  - name: thunderclap headache
+    answers: {thunderclap_headache: true}
+    fires: [RF-NEURO-003]
+    urgency: EMERGENCY
+  - name: no thunderclap headache
+    answers: {thunderclap_headache: false}
+    not_fires: [RF-NEURO-003]
+  - name: seizure
+    answers: {seizure: true}
+    fires: [RF-NEURO-004]
+  - name: no seizure
+    answers: {seizure: false}
+    not_fires: [RF-NEURO-004]
+  - name: new confusion
+    answers: {new_confusion: true}
+    fires: [RF-NEURO-005]
+  - name: no confusion
+    answers: {new_confusion: false}
+    not_fires: [RF-NEURO-005]
+  - name: faint alone is urgent
+    answers: {fainted: true, chest_pain: false, hives_or_widespread_rash: false}
+    fires: [RF-NEURO-006]
+    not_fires: [RF-CARD-001, RF-ALLERGY-002]
+    urgency: URGENT
+  - name: no faint
+    answers: {fainted: false}
+    not_fires: [RF-NEURO-006]
+
+  # ---------------------------------------------------------------- infection
+  - name: non-blanching rash alone (no fever) still fires
+    answers: {non_blanching_rash: true, fever: false}
+    fires: [RF-INF-001]
+    urgency: EMERGENCY
+  - name: fever with stiff neck
+    answers: {non_blanching_rash: false, fever: true, stiff_neck: true}
+    fires: [RF-INF-001]
+  - name: stiff neck without fever
+    answers: {non_blanching_rash: false, fever: false, stiff_neck: true}
+    not_fires: [RF-INF-001]
+  - name: fever without stiff neck or rash
+    answers: {non_blanching_rash: false, fever: true, stiff_neck: false, fever_danger_signs: false}
+    not_fires: [RF-INF-001, RF-INF-002]
+    urgency: null
+  - name: fever with sepsis danger signs
+    answers: {fever: true, fever_danger_signs: true}
+    fires: [RF-INF-002]
+    urgency: EMERGENCY
+  - name: danger signs answered yes without fever do not fire sepsis
+    answers: {fever: false, fever_danger_signs: true}
+    not_fires: [RF-INF-002]
+
+  # ---------------------------------------------------------------- allergy
+  - name: throat swelling
+    answers: {throat_swelling: true}
+    fires: [RF-ALLERGY-001]
+    urgency: EMERGENCY
+  - name: no throat swelling
+    answers: {throat_swelling: false}
+    not_fires: [RF-ALLERGY-001]
+  - name: hives with breathlessness
+    answers: {hives_or_widespread_rash: true, breathlessness: true}
+    fires: [RF-ALLERGY-002]
+    urgency: EMERGENCY
+  - name: hives with fainting
+    answers: {hives_or_widespread_rash: true, fainted: true}
+    fires: [RF-ALLERGY-002]
+  - name: hives alone are not anaphylaxis (RCUK)
+    answers: {hives_or_widespread_rash: true, breathlessness: false, fainted: false}
+    not_fires: [RF-ALLERGY-002]
+
+  # ---------------------------------------------------------------- bleeding / abdomen
+  - name: heavy bleeding
+    answers: {heavy_bleeding: true}
+    fires: [RF-BLEED-001]
+  - name: no heavy bleeding
+    answers: {heavy_bleeding: false}
+    not_fires: [RF-BLEED-001]
+  - name: vomiting blood
+    answers: {vomiting_blood: true}
+    fires: [RF-BLEED-002]
+  - name: no vomiting blood
+    answers: {vomiting_blood: false}
+    not_fires: [RF-BLEED-002]
+  - name: sudden severe abdominal pain
+    answers: {sudden_severe_abdominal_pain: true}
+    fires: [RF-ABD-001]
+    urgency: EMERGENCY
+  - name: no sudden abdominal pain
+    answers: {sudden_severe_abdominal_pain: false}
+    not_fires: [RF-ABD-001]
+  - name: black tarry stools
+    answers: {black_tarry_stool: true}
+    fires: [RF-GI-001]
+    urgency: URGENT
+  - name: no black stools
+    answers: {black_tarry_stool: false}
+    not_fires: [RF-GI-001]
+
+  # ---------------------------------------------------------------- other
+  - name: suicidal thoughts trigger crisis support
+    answers: {suicidal_thoughts: true}
+    fires: [RF-MH-001]
+    urgency: EMERGENCY
+  - name: no suicidal thoughts
+    answers: {suicidal_thoughts: false}
+    not_fires: [RF-MH-001]
+  - name: one swollen leg
+    answers: {one_leg_swollen: true}
+    fires: [RF-VASC-001]
+    urgency: URGENT
+  - name: no swollen leg
+    answers: {one_leg_swollen: false}
+    not_fires: [RF-VASC-001]
+
+  # ---------------------------------------------------------------- pain scale boundaries
+  - name: pain 6/10 is below the threshold
+    answers: {pain_intensity: 6}
+    not_fires: [RF-PAIN-001]
+  - name: pain 7/10 is at the threshold
+    answers: {pain_intensity: 7}
+    fires: [RF-PAIN-001]
+    urgency: URGENT
+  - name: pain 10/10
+    answers: {pain_intensity: 10}
+    fires: [RF-PAIN-001]
+  - name: no pain
+    answers: {pain_intensity: 0}
+    not_fires: [RF-PAIN-001]

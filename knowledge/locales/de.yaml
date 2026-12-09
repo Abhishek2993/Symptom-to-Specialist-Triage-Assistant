@@ -1,0 +1,28 @@
+# Germany. Numbers checked by web search on 2026-11-03; re-check before any demo.
+code: DE
+country: Germany
+emergency:
+  - label: Notruf (ambulance / fire)
+    number: "112"
+    verification: confirmed
+    checked_on: 2026-11-03
+    source: https://www.praktischarzt.de/ratgeber/aerztlicher-bereitschaftsdienst-116117/
+crisis:
+  - label: TelefonSeelsorge (free, anonymous)
+    number: "0800 111 0 111"
+    verification: confirmed
+    checked_on: 2026-11-03
+    source: https://www.intl.kit.edu/istudent/21927.php
+  - label: TelefonSeelsorge (alternative line)
+    number: "0800 111 0 222"
+    verification: confirmed
+    checked_on: 2026-11-03
+    source: https://www.intl.kit.edu/istudent/21927.php
+non_emergency:
+  - label: Ärztlicher Bereitschaftsdienst (out-of-hours GP)
+    number: "116117"
+    hours: Outside surgery hours; varies by region
+    note: For urgent but not life-threatening problems.
+    verification: confirmed
+    checked_on: 2026-11-03
+    source: https://www.praktischarzt.de/ratgeber/aerztlicher-bereitschaftsdienst-116117/

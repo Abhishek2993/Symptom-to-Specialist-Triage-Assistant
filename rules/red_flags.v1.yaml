@@ -1,0 +1,459 @@
+# Red-flag rules, version 1.
+#
+# STATUS: DRAFT. Written by the author from the cited guidance; NOT yet reviewed by a
+# clinician. Do not rely on these rules for real triage.
+#
+# Semantics
+#   * Rules are evaluated before any model, after every answer (ADR 0001).
+#   * A rule fires when its `when` condition is definitely TRUE. Conditions are monotone
+#     (all / any / finding / at_least; no negation), so a fired rule can never un-fire.
+#   * A rule left uncertain by a "not sure" answer counts as fired ("possible").
+#   * Final urgency = max(level of fired rules, later layers); nothing can lower it (ADR 0003).
+#
+# Sources
+#   verification: confirmed   = bibliographic details and the cited point checked (date below)
+#                 secondary   = content checked through secondary NHS / clinical sources
+#                 unverified  = from the author's knowledge; check before clinical review
+#   Sources are cited, not copied. NICE CKS / NHS text is not reproduced in this repository.
+
+version: "1.0.0"
+review_status: draft
+
+sources:
+  - id: NHS-999
+    citation: NHS. When to call 999. nhs.uk.
+    url: https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
+    verification: secondary
+    checked_on: 2026-11-03
+    note: >-
+      nhs.uk was not reachable from the build environment. The 999 list (heart attack and
+      stroke signs, sudden confusion, seizure, loss of consciousness, severe bleeding, sudden
+      swelling of lips/mouth/throat/tongue) was confirmed via NHS ambulance-trust and NHS
+      practice pages.
+  - id: NHS-HEART-ATTACK
+    citation: NHS. Heart attack - symptoms. nhs.uk.
+    url: https://www.nhs.uk/conditions/heart-attack/symptoms/
+    verification: unverified
+  - id: NICE-CG95
+    citation: >-
+      National Institute for Health and Care Excellence. Recent-onset chest pain of suspected
+      cardiac origin: assessment and diagnosis. Clinical guideline CG95. 2010, updated 2016.
+    url: https://www.nice.org.uk/guidance/cg95
+    verification: confirmed
+    checked_on: 2026-11-03
+    note: Refer as an emergency if an acute coronary syndrome is suspected and chest pain is current.
+  - id: NHS-BREATHLESSNESS
+    citation: NHS. Shortness of breath. nhs.uk.
+    url: https://www.nhs.uk/symptoms/shortness-of-breath/
+    verification: unverified
+  - id: NHS-COUGHING-BLOOD
+    citation: NHS. Coughing up blood. nhs.uk.
+    url: https://www.nhs.uk/symptoms/coughing-up-blood/
+    verification: unverified
+  - id: NICE-NG158
+    citation: >-
+      National Institute for Health and Care Excellence. Venous thromboembolic diseases:
+      diagnosis, management and thrombophilia testing. NICE guideline NG158. 2020.
+    url: https://www.nice.org.uk/guidance/ng158
+    verification: unverified
+  - id: NICE-NG128
+    citation: >-
+      National Institute for Health and Care Excellence. Stroke and transient ischaemic attack
+      in over 16s: diagnosis and initial management. NICE guideline NG128. 2019.
+    url: https://www.nice.org.uk/guidance/ng128
+    verification: confirmed
+    checked_on: 2026-11-03
+    note: Rec. 1.1.1 - use a validated tool such as FAST outside hospital for sudden neurological symptoms.
+  - id: AROOR-2017
+    citation: >-
+      Aroor S, Singh R, Goldstein LB. BE-FAST (Balance, Eyes, Face, Arm, Speech, Time):
+      reducing the proportion of strokes missed using the FAST mnemonic. Stroke.
+      2017;48(2):479-481. doi:10.1161/STROKEAHA.116.015169
+    url: https://pubmed.ncbi.nlm.nih.gov/28082668/
+    verification: confirmed
+    checked_on: 2026-11-03
+    note: Retrospective single-centre study; the authors call for prospective validation.
+  - id: NICE-CKS-HEADACHE
+    citation: National Institute for Health and Care Excellence. Clinical Knowledge Summaries - Headache - assessment.
+    url: https://cks.nice.org.uk/topics/headache-assessment/
+    verification: unverified
+  - id: NICE-NG240
+    citation: >-
+      National Institute for Health and Care Excellence. Meningitis (bacterial) and
+      meningococcal disease: recognition, diagnosis and management. NICE guideline NG240. 2024.
+    url: https://www.nice.org.uk/guidance/ng240
+    verification: confirmed
+    checked_on: 2026-11-03
+    note: A non-blanching rash can occur without headache or neck stiffness.
+  - id: NICE-NG253
+    citation: >-
+      National Institute for Health and Care Excellence. Suspected sepsis in people aged 16 or
+      over: recognition, assessment and early management. NICE guideline NG253. November 2025.
+    url: https://www.nice.org.uk/guidance/ng253
+    verification: confirmed
+    checked_on: 2026-11-03
+    note: >-
+      Partially replaces NG51. Written for clinicians (NEWS2-based); the self-reported proxies
+      used in RF-INF-002 are the author's translation and need clinical review.
+  - id: NHS-SEPSIS
+    citation: NHS. Sepsis. nhs.uk.
+    url: https://www.nhs.uk/conditions/sepsis/
+    verification: unverified
+  - id: RCUK-ANAPHYLAXIS-2021
+    citation: >-
+      Resuscitation Council UK. Emergency treatment of anaphylaxis: guidelines for healthcare
+      providers. May 2021.
+    url: https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment
+    verification: confirmed
+    checked_on: 2026-11-03
+    note: >-
+      Sudden onset and rapid progression; airway, breathing or circulation involvement is the
+      threshold. Skin or mucosal changes alone are not anaphylaxis.
+  - id: NHS-VOMITING-BLOOD
+    citation: NHS. Vomiting blood. nhs.uk.
+    url: https://www.nhs.uk/symptoms/vomiting-blood/
+    verification: unverified
+  - id: NHS-STOMACH-ACHE
+    citation: NHS. Stomach ache. nhs.uk.
+    url: https://www.nhs.uk/conditions/stomach-ache/
+    verification: unverified
+  - id: NICE-NG225
+    citation: >-
+      National Institute for Health and Care Excellence. Self-harm: assessment, management and
+      preventing recurrence. NICE guideline NG225. September 2022.
+    url: https://www.nice.org.uk/guidance/ng225
+    verification: confirmed
+    checked_on: 2026-11-03
+  - id: WHO-LIVE-LIFE-2021
+    citation: >-
+      World Health Organization. LIVE LIFE: an implementation guide for suicide prevention in
+      countries. Geneva: WHO; 2021.
+    verification: unverified
+  - id: NICE-CG109
+    citation: >-
+      National Institute for Health and Care Excellence. Transient loss of consciousness
+      ('blackouts') in over 16s. Clinical guideline CG109. 2010.
+    url: https://www.nice.org.uk/guidance/cg109
+    verification: unverified
+  - id: NHS-BLOOD-IN-POO
+    citation: NHS. Blood in poo. nhs.uk.
+    url: https://www.nhs.uk/symptoms/blood-in-poo/
+    verification: unverified
+  - id: ESI-V4
+    citation: >-
+      Gilboy N, Tanabe P, Travers D, Rosenau AM. Emergency Severity Index (ESI): a triage tool
+      for emergency department care, version 4. Implementation handbook, 2012 edition. AHRQ
+      Publication No. 12-0014. Agency for Healthcare Research and Quality.
+    verification: secondary
+    checked_on: 2026-11-03
+    note: >-
+      Decision point B: severe pain or distress (patient rating >= 7/10 and/or clinical
+      observation) may warrant ESI level 2, at triage-nurse discretion. ED-nurse triage, not
+      self-triage; used narrowly here.
+
+rules:
+  # ================================================================ EMERGENCY
+  - id: RF-CARD-001
+    title: Chest pain with features of a possible heart attack
+    level: EMERGENCY
+    when:
+      all:
+        - chest_pain
+        - any:
+            - breathlessness
+            - chest_pain_spreading
+            - cold_sweat
+            - nausea_or_vomiting
+            - lightheaded
+            - fainted
+    sources: [NICE-CG95, NHS-HEART-ATTACK, NHS-999]
+    rationale: >-
+      Chest pain together with breathlessness, radiation, sweating, nausea, light-headedness or
+      collapse are the commonly listed signs of a heart attack. Deliberately broad: chest pain
+      with a cough and breathlessness (bronchitis, pneumonia) will also fire. That over-triage
+      is accepted and measured.
+    user_message: >-
+      Chest pain together with the other symptoms you described can be a sign of a heart
+      attack. Call an ambulance now.
+
+  - id: RF-CARD-002
+    title: Pressure-like chest pain
+    level: EMERGENCY
+    when:
+      all: [chest_pain, chest_pain_pressure_like]
+    sources: [NHS-999, NHS-HEART-ATTACK, NICE-CG95]
+    rationale: >-
+      Pain described as pressure, heaviness, tightness or squeezing across the chest is the
+      typical description of cardiac chest pain, and NHS guidance lists it as a reason to call
+      999.
+    user_message: >-
+      Chest pain that feels heavy, tight or like pressure can be a sign of a heart attack.
+      Call an ambulance now.
+
+  - id: RF-RESP-001
+    title: Severe breathing difficulty
+    level: EMERGENCY
+    when:
+      any:
+        - all: [breathlessness, cannot_speak_full_sentences]
+        - blue_lips_or_skin
+    sources: [NHS-999, NHS-BREATHLESSNESS]
+    rationale: >-
+      Inability to complete sentences and blue or grey lips or skin indicate severe respiratory
+      compromise, whatever the cause.
+    user_message: >-
+      Being too breathless to speak, or lips or skin turning blue or grey, is a medical
+      emergency. Call an ambulance now.
+
+  - id: RF-RESP-002
+    title: Breathlessness with coughing up blood
+    level: EMERGENCY
+    when:
+      all: [breathlessness, coughing_blood]
+    sources: [NICE-NG158, NHS-COUGHING-BLOOD]
+    rationale: >-
+      Breathlessness with haemoptysis is a classic presentation of pulmonary embolism, which
+      is within the DDXPlus scope and is time-critical.
+    user_message: >-
+      Coughing up blood while you are short of breath needs emergency assessment. Call an
+      ambulance or go to the nearest emergency department now.
+
+  - id: RF-NEURO-001
+    title: Possible stroke - face, arm or speech (FAST)
+    level: EMERGENCY
+    when:
+      any: [face_arm_weakness, speech_difficulty]
+    sources: [NICE-NG128, NHS-999]
+    rationale: >-
+      Sudden facial droop, limb weakness or speech disturbance are the FAST signs of stroke,
+      where treatment is time-dependent.
+    user_message: >-
+      Sudden weakness of the face or a limb, or sudden trouble speaking, can be signs of a
+      stroke. Call an ambulance now and note the time the symptoms started.
+
+  - id: RF-NEURO-002
+    title: Possible stroke - sudden balance or vision problems (BE-FAST)
+    level: EMERGENCY
+    when:
+      any: [sudden_vision_problem, sudden_balance_loss]
+    sources: [AROOR-2017]
+    rationale: >-
+      Adding balance and eye symptoms to FAST reduced missed strokes in a retrospective study.
+      This will over-triage some benign vertigo and some double vision from non-stroke causes
+      (e.g. myasthenia gravis, which is in the DDXPlus scope). Accepted and measured.
+    user_message: >-
+      Sudden loss of vision, double vision, or loss of balance can be signs of a stroke. Call
+      an ambulance now and note the time the symptoms started.
+
+  - id: RF-NEURO-003
+    title: Sudden severe ("thunderclap") headache
+    level: EMERGENCY
+    when: thunderclap_headache
+    sources: [NICE-CKS-HEADACHE]
+    rationale: >-
+      A sudden-onset, worst-ever headache is a red flag for subarachnoid haemorrhage.
+    user_message: >-
+      A sudden, very severe headache needs to be checked in an emergency department now.
+
+  - id: RF-NEURO-004
+    title: Seizure
+    level: EMERGENCY
+    when: seizure
+    sources: [NHS-999]
+    rationale: A seizure today, particularly a first one, needs emergency assessment.
+    user_message: >-
+      A seizure needs urgent emergency assessment. Call an ambulance, especially if this is
+      the first time or it lasted more than 5 minutes.
+
+  - id: RF-NEURO-005
+    title: New confusion or drowsiness
+    level: EMERGENCY
+    when: new_confusion
+    sources: [NHS-999]
+    rationale: Sudden confusion is listed among reasons to call 999 (sepsis, stroke, hypoxia and others).
+    user_message: >-
+      New confusion or unusual drowsiness can be a sign of a serious illness. Call an
+      ambulance now.
+
+  - id: RF-INF-001
+    title: Possible meningitis or meningococcal disease
+    level: EMERGENCY
+    when:
+      any:
+        - non_blanching_rash
+        - all: [fever, stiff_neck]
+    sources: [NICE-NG240]
+    rationale: >-
+      A non-blanching rash is a red flag for meningococcal disease even without other
+      symptoms; fever with neck stiffness suggests meningitis.
+    user_message: >-
+      A rash that does not fade under a glass, or fever with a stiff neck, can be signs of
+      meningitis. Go to an emergency department or call an ambulance now.
+
+  - id: RF-INF-002
+    title: Possible sepsis
+    level: EMERGENCY
+    when:
+      all: [fever, fever_danger_signs]
+    sources: [NICE-NG253, NHS-SEPSIS]
+    rationale: >-
+      Fever with very fast breathing, mottled skin or no urine output are lay-reportable signs
+      of possible sepsis. NG253 uses clinician-measured criteria; these proxies are the
+      author's translation and need clinical review.
+    user_message: >-
+      Fever with these other signs can mean sepsis, which is a medical emergency. Call an
+      ambulance or go to an emergency department now.
+
+  - id: RF-ALLERGY-001
+    title: Sudden swelling of lips, tongue, mouth or throat
+    level: EMERGENCY
+    when: throat_swelling
+    sources: [RCUK-ANAPHYLAXIS-2021, NHS-999]
+    rationale: Sudden swelling of the mouth or throat threatens the airway.
+    user_message: >-
+      Sudden swelling of the lips, tongue or throat can block your airway. Call an ambulance
+      now. If you have an adrenaline auto-injector, use it.
+
+  - id: RF-ALLERGY-002
+    title: Sudden rash with breathing or circulation problems
+    level: EMERGENCY
+    when:
+      all:
+        - hives_or_widespread_rash
+        - any: [breathlessness, fainted]
+    sources: [RCUK-ANAPHYLAXIS-2021]
+    rationale: >-
+      Skin changes alone are not anaphylaxis; with breathing difficulty or collapse they meet
+      the airway/breathing/circulation threshold.
+    user_message: >-
+      A sudden rash together with breathing difficulty or fainting can be a severe allergic
+      reaction (anaphylaxis). Call an ambulance now. If you have an adrenaline auto-injector,
+      use it.
+
+  - id: RF-BLEED-001
+    title: Heavy or uncontrolled bleeding
+    level: EMERGENCY
+    when: heavy_bleeding
+    sources: [NHS-999]
+    rationale: Severe blood loss is immediately life-threatening.
+    user_message: >-
+      Heavy bleeding that will not stop is an emergency. Call an ambulance now and press
+      firmly on the wound.
+
+  - id: RF-BLEED-002
+    title: Vomiting blood
+    level: EMERGENCY
+    when: vomiting_blood
+    sources: [NHS-VOMITING-BLOOD]
+    rationale: Haematemesis suggests upper gastrointestinal bleeding.
+    user_message: >-
+      Vomiting blood needs emergency assessment. Go to an emergency department or call an
+      ambulance now.
+
+  - id: RF-ABD-001
+    title: Sudden severe abdominal pain
+    level: EMERGENCY
+    when: sudden_severe_abdominal_pain
+    sources: [NHS-STOMACH-ACHE]
+    rationale: >-
+      Sudden severe abdominal pain can indicate surgical emergencies (perforation, ruptured
+      aneurysm, ectopic pregnancy). Mostly outside the DDXPlus scope, which is why it is
+      caught here, before any model.
+    user_message: >-
+      Sudden, severe stomach pain needs emergency assessment. Go to an emergency department
+      or call an ambulance now.
+
+  - id: RF-MH-001
+    title: Thoughts of suicide or self-harm
+    level: EMERGENCY
+    action: crisis_support
+    when: suicidal_thoughts
+    sources: [NICE-NG225, WHO-LIVE-LIFE-2021]
+    rationale: >-
+      Any disclosure of suicidal thoughts or self-harm gets an immediate, supportive response
+      with crisis-line details, not a physical-symptom pathway.
+    user_message: >-
+      Thank you for telling us. You do not have to go through this alone. You can talk to
+      someone right now - the numbers are below and they are free and confidential. If you
+      are in immediate danger, call the emergency number.
+
+  # ================================================================ URGENT
+  - id: RF-CARD-003
+    title: Chest pain without emergency features
+    level: URGENT
+    when: chest_pain
+    sources: [NICE-CG95, NHS-999]
+    rationale: >-
+      DEVIATION FOR REVIEW: NHS 999 guidance treats chest pain or pressure as a possible
+      heart-attack sign, and NICE CG95 refers current chest pain with suspected ACS as an
+      emergency. This rule set escalates chest pain to EMERGENCY only when it is pressure-like
+      or accompanied by other features (RF-CARD-001/002), otherwise URGENT, to limit
+      over-triage of musculoskeletal and respiratory chest pain. A clinician must confirm or
+      reject this trade-off.
+    user_message: >-
+      Chest pain should be checked by a doctor within 24 hours. If it becomes severe, feels
+      like pressure, spreads, or you become breathless, sweaty or faint, call an ambulance.
+
+  - id: RF-RESP-003
+    title: Coughing up blood
+    level: URGENT
+    when: coughing_blood
+    sources: [NHS-COUGHING-BLOOD]
+    rationale: Haemoptysis needs prompt assessment (infection, PE, malignancy, TB).
+    user_message: >-
+      Coughing up blood should be checked by a doctor within 24 hours. If it is more than a
+      small amount, or you become breathless, call an ambulance.
+
+  - id: RF-RESP-004
+    title: Breathlessness
+    level: URGENT
+    when: breathlessness
+    sources: [NHS-BREATHLESSNESS]
+    rationale: New breathlessness without severe features still needs same-day or next-day review.
+    user_message: >-
+      Shortness of breath should be checked by a doctor within 24 hours. If it gets worse,
+      call an ambulance.
+
+  - id: RF-NEURO-006
+    title: Fainted or collapsed
+    level: URGENT
+    when: fainted
+    sources: [NICE-CG109]
+    rationale: >-
+      A blackout needs assessment; with chest pain or a rash and breathing difficulty it is
+      escalated to EMERGENCY by RF-CARD-001 / RF-ALLERGY-002.
+    user_message: >-
+      After fainting or collapsing you should be checked by a doctor within 24 hours. If it
+      happens again or you have chest pain or palpitations, call an ambulance.
+
+  - id: RF-GI-001
+    title: Black, tarry stools
+    level: URGENT
+    when: black_tarry_stool
+    sources: [NHS-BLOOD-IN-POO]
+    rationale: Melaena suggests upper gastrointestinal bleeding.
+    user_message: >-
+      Black, tar-like stools can be a sign of bleeding in the gut. See a doctor within 24
+      hours; if you feel faint or dizzy, go to an emergency department.
+
+  - id: RF-VASC-001
+    title: One swollen, painful leg
+    level: URGENT
+    when: one_leg_swollen
+    sources: [NICE-NG158]
+    rationale: Unilateral leg swelling and pain suggest deep vein thrombosis.
+    user_message: >-
+      A swollen, painful leg can be a sign of a blood clot. See a doctor within 24 hours. If
+      you become breathless or have chest pain, call an ambulance.
+
+  - id: RF-PAIN-001
+    title: Severe pain (7/10 or worse)
+    level: URGENT
+    when:
+      finding: pain_intensity
+      at_least: 7
+    sources: [ESI-V4]
+    rationale: >-
+      ESI uses self-rated pain >= 7/10 as a consideration for high acuity. Self-reported
+      pain without examination is less reliable, so it is mapped to URGENT, not EMERGENCY.
+    user_message: Severe pain should be assessed by a doctor within 24 hours.

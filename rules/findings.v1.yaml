@@ -1,0 +1,169 @@
+# Red-flag finding vocabulary: every question the red-flag screening can ask.
+#
+# STATUS: draft, not clinically reviewed. Wording is plain English for lay adults.
+#
+# Order matters:
+#   * checklist items are shown together on one screen; unticked = "no";
+#   * follow-ups are asked in the order below, and only when their `ask_if` gate is open and
+#     the answer could still change a rule. A gate may only refer to findings defined above it.
+#   * If a gate is closed, the follow-up is not asked and its answer is taken as "no".
+#     The loader proves that no rule can be hidden by this (src/triage/redflags/soundness.py).
+#
+# Every finding must be used by at least one rule in red_flags.v1.yaml (no dead questions).
+
+version: "1.0.0"
+findings:
+  # ------------------------------------------------------------------ checklist: right now
+  - id: chest_pain
+    stage: checklist
+    tier: emergency
+    group: heart_and_breathing
+    text: Chest pain or chest discomfort
+  - id: breathlessness
+    stage: checklist
+    tier: emergency
+    group: heart_and_breathing
+    text: Difficulty breathing or shortness of breath
+  - id: blue_lips_or_skin
+    stage: checklist
+    tier: emergency
+    group: heart_and_breathing
+    text: Lips, tongue or skin turning blue or grey
+  - id: face_arm_weakness
+    stage: checklist
+    tier: emergency
+    group: brain_and_nerves
+    text: Face drooping on one side, or sudden weakness or numbness in an arm or leg
+  - id: speech_difficulty
+    stage: checklist
+    tier: emergency
+    group: brain_and_nerves
+    text: Sudden slurred speech, or sudden difficulty speaking or understanding others
+  - id: sudden_vision_problem
+    stage: checklist
+    tier: emergency
+    group: brain_and_nerves
+    text: Sudden loss of vision, or sudden double vision
+  - id: sudden_balance_loss
+    stage: checklist
+    tier: emergency
+    group: brain_and_nerves
+    text: Sudden loss of balance or coordination, or sudden difficulty walking
+  - id: thunderclap_headache
+    stage: checklist
+    tier: emergency
+    group: brain_and_nerves
+    text: A sudden, severe headache - the worst you have ever had
+  - id: seizure
+    stage: checklist
+    tier: emergency
+    group: brain_and_nerves
+    text: A seizure (fit) today
+  - id: fainted
+    stage: checklist
+    tier: emergency
+    group: brain_and_nerves
+    text: Fainted, passed out or collapsed today
+  - id: new_confusion
+    stage: checklist
+    tier: emergency
+    group: brain_and_nerves
+    text: New confusion, or feeling much more drowsy than usual
+  - id: throat_swelling
+    stage: checklist
+    tier: emergency
+    group: allergy_and_bleeding
+    text: Sudden swelling of the lips, tongue, mouth or throat
+  - id: heavy_bleeding
+    stage: checklist
+    tier: emergency
+    group: allergy_and_bleeding
+    text: Bleeding that is heavy or will not stop
+  - id: vomiting_blood
+    stage: checklist
+    tier: emergency
+    group: allergy_and_bleeding
+    text: Vomiting blood, or vomit that looks like coffee grounds
+  - id: non_blanching_rash
+    stage: checklist
+    tier: emergency
+    group: allergy_and_bleeding
+    text: A rash that does not fade when you press the side of a glass against it
+  - id: sudden_severe_abdominal_pain
+    stage: checklist
+    tier: emergency
+    group: other
+    text: Sudden, severe pain in your stomach area (abdomen)
+  - id: suicidal_thoughts
+    stage: checklist
+    tier: emergency
+    group: mental_health
+    text: Thoughts of ending your life or of harming yourself
+
+  # ------------------------------------------------------------------ checklist: recent
+  - id: coughing_blood
+    stage: checklist
+    tier: urgent
+    group: other
+    text: Coughing up blood
+  - id: black_tarry_stool
+    stage: checklist
+    tier: urgent
+    group: other
+    text: Black, sticky, tar-like stools (poo)
+  - id: one_leg_swollen
+    stage: checklist
+    tier: urgent
+    group: other
+    text: One leg (especially the calf) swollen, painful or warm
+
+  # ------------------------------------------------------------------ follow-ups
+  - id: chest_pain_spreading
+    stage: followup
+    ask_if: chest_pain
+    text: Does the chest pain spread to your arm, jaw, neck, back or stomach?
+  - id: chest_pain_pressure_like
+    stage: followup
+    ask_if: chest_pain
+    text: Does the chest pain feel heavy, tight, squeezing, or like pressure on your chest?
+  - id: cold_sweat
+    stage: followup
+    ask_if: chest_pain
+    text: Are you sweating, or feeling cold and clammy?
+  - id: nausea_or_vomiting
+    stage: followup
+    ask_if: chest_pain
+    text: Do you feel sick (nauseous), or have you been vomiting?
+  - id: lightheaded
+    stage: followup
+    ask_if: chest_pain
+    text: Do you feel light-headed or dizzy?
+  - id: cannot_speak_full_sentences
+    stage: followup
+    ask_if: breathlessness
+    text: Are you so breathless that you cannot finish a sentence?
+  - id: hives_or_widespread_rash
+    stage: followup
+    ask_if:
+      any: [breathlessness, fainted]
+    text: Did an itchy, raised rash (hives) or a widespread rash appear suddenly?
+  - id: fever
+    stage: followup
+    text: Do you have a fever (a temperature of 38°C or above, or feeling hot and shivery)?
+  - id: stiff_neck
+    stage: followup
+    ask_if: fever
+    text: Is your neck stiff, so that bending your head forward is painful?
+  - id: fever_danger_signs
+    stage: followup
+    ask_if: fever
+    text: >-
+      Along with the fever, do you have any of these: very fast breathing, skin that looks
+      mottled or blotchy, or no urine (pee) for about a day?
+  - id: pain_intensity
+    stage: followup
+    kind: scale
+    min: 0
+    max: 10
+    text: If you have pain anywhere, how bad is it right now?
+    help: 0 means no pain, 10 means the worst pain you can imagine.

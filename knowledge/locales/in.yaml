@@ -1,0 +1,23 @@
+# India. Numbers checked by web search on 2026-11-03; re-check before any demo.
+code: IN
+country: India
+emergency:
+  - label: All emergencies (ERSS)
+    number: "112"
+    verification: confirmed
+    checked_on: 2026-11-03
+    source: https://112.gov.in/about
+  - label: Ambulance
+    number: "108"
+    note: Available in most states; being integrated into 112.
+    verification: confirmed
+    checked_on: 2026-11-03
+    source: https://factly.in/explainer-what-is-emergency-response-support-system-erss-or-112
+crisis:
+  - label: Tele-MANAS (national mental health helpline, free, many languages)
+    number: "14416"
+    note: Also reachable on 1-800-891-4416.
+    verification: confirmed
+    checked_on: 2026-11-03
+    source: https://pib.gov.in/PressReleasePage.aspx?PRID=1919200
+non_emergency: []

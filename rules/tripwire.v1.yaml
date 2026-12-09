@@ -1,0 +1,103 @@
+# Free-text trip-wire: words that MAY describe a red flag.
+#
+# A hit only moves the matching question to the front as an explicit confirmation. It never
+# sets an answer and a miss never clears anything; the checklist always runs.
+#
+# Terms are lowercase word PREFIXES ("breath" matches breath, breathe, breathing, breathless).
+# Apostrophes are removed before matching ("can't" -> "cant").
+#   phrase: consecutive words
+#   near:   one word from each group, all within `window` words, any order
+#           (a pattern may set its own `window`, max 10)
+#
+# Known limitations: no negation ("no chest pain" still triggers a confirmation question),
+# English only, no spelling correction. See tests/redflags/test_tripwire.py.
+#
+# YAML pitfall: quote words YAML reads as booleans ("no", "off", "on", "yes").
+
+version: "1.0.0"
+window: 4
+patterns:
+  chest_pain:
+    - near: [[chest], [pain, ache, aching, hurt, tight, pressur, heav, discomfort, squeez, crush, burn]]
+    - phrase: [heart, attack]
+    - near: [[pain, ache, tight, pressur], [heart]]
+  breathlessness:
+    - near: [[short, out], [breath]]
+    - near: [[cant, cannot, difficult, trouble, hard, struggl, unable, problem], [breath]]
+    - phrase: [breathless]
+    - phrase: [gasping]
+    - phrase: [wheez]
+  blue_lips_or_skin:
+    - near: [[blue, grey, gray, purple], [lip, skin, face, tongue, finger]]
+  face_arm_weakness:
+    - near: [[face, mouth, smile], [droop, drop, fallen, numb, crooked, lopsided, paraly]]
+    - near: [[weak, numb, paraly, cant, cannot], [arm, leg, hand, side]]
+    - phrase: [one, side]
+  speech_difficulty:
+    - phrase: [slurr]
+    - near: [[cant, cannot, trouble, difficult, hard, unable], [speak, talk, words, understand]]
+    - near: [[speech], [strange, weird, slurr, garbl, difficult, problem, lost]]
+  sudden_vision_problem:
+    - near: [[lost, loss, losing, lose, sudden], [vision, sight, eyesight]]
+    - phrase: [double, vision]
+    - phrase: [seeing, double]
+    - near: [[cant, cannot], [see]]
+    - phrase: [blind]
+  sudden_balance_loss:
+    - near: [[lost, loss, losing, lose, "off"], [balance]]
+    - near: [[cant, cannot, trouble, difficult], [walk, stand]]
+    - phrase: [unsteady]
+  thunderclap_headache:
+    - near: [[worst, sudden, thunderclap, explosive, exploding, severe], [headache, head]]
+  seizure:
+    - phrase: [seizure]
+    - phrase: [convuls]
+    - phrase: [epilep]
+    - phrase: [having, a, fit]
+    - phrase: [had, a, fit]
+  fainted:
+    - phrase: [faint]
+    - near: [[pass, passed], [out]]
+    - phrase: [collaps]
+    - phrase: [unconscious]
+    - near: [[black, blacked], [out]]
+  new_confusion:
+    - phrase: [confus]
+    - phrase: [disorient]
+    - near: [[cant, cannot, hard], [wake, awake]]
+  throat_swelling:
+    - near: [[throat, tongue, lip, mouth, face], [swell, swollen, closing, tight]]
+    - near: [[cant, cannot, difficult, trouble], [swallow]]
+  heavy_bleeding:
+    - near: [[bleed, blood], [heav, lot, lots, stop, profuse, pour, gush, everywhere]]
+    - phrase: [haemorrhag]
+    - phrase: [hemorrhag]
+  vomiting_blood:
+    - near: [[vomit, throw, threw, puk, sick], [blood, bloody]]
+    - phrase: [coffee, ground]
+  non_blanching_rash:
+    - near: [[rash, spots], [glass, fade, blanch, purple]]
+  sudden_severe_abdominal_pain:
+    - near: [[severe, sudden, unbearable, worst, terrible, excruciating], [stomach, abdom, belly, tummy]]
+  suicidal_thoughts:
+    - phrase: [suicid]
+    - near: [[kill], [myself]]
+    - phrase: [end, my, life]
+    - phrase: [end, it, all]
+    - phrase: [take, my, own, life]
+    - phrase: [take, my, life]
+    - near: [[dont, not], [want], [live, living, alive, exist]]
+    - phrase: ["no", reason, to, live]
+    - near: [[harm, harming, cutting], [myself]]
+    - phrase: [self, harm]
+    - near: [[better], [dead, without]]
+      window: 6
+    - near: [[want, wish], [die, dead]]
+  coughing_blood:
+    - near: [[cough], [blood, bloody]]
+    - phrase: [haemoptysis]
+    - phrase: [hemoptysis]
+  black_tarry_stool:
+    - near: [[black, tarry, tar], [stool, poo, poop, motion, motions, faeces, feces]]
+  one_leg_swollen:
+    - near: [[swollen, swell, puffy], [calf, leg, ankle]]
