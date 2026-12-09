@@ -1,0 +1,111 @@
+# Map from DDXPlus answers to red-flag findings (rules/findings.v1.yaml).
+#
+# STATUS: draft, author's mapping, not clinically reviewed.
+#
+# Used to (a) re-run the red-flag rules after every questionnaire answer in the app, and
+# (b) let simulated DDXPlus patients answer the red-flag screening from their record, which is
+# what makes the "with vs without red-flag layer" ablation possible.
+#
+# Grammar (resolved and validated against release_evidences.json at load time):
+#   {evidence: E_x}                         binary question answered "yes"
+#   {evidence: E_x, any_of: [<English>]}    categorical / multi-choice answer is one of these
+#                                           values, written as their English meaning
+#   {evidence: E_x, at_least: N}            ordinal answer (0-10 scale) >= N
+#   {all: [...]} / {any: [...]}
+# A scale finding uses {scale_from: E_x}.
+#
+# Every finding must appear exactly once: under `mapped` or under `unmapped` with a reason.
+# A finding with no DDXPlus equivalent cannot be derived from a DDXPlus record; simulated
+# patients answer it "no" (DDXPlus patients were not generated with these features).
+
+version: "1.0.0"
+release: DDXPlus English (figshare 22687585)
+review_status: draft
+
+mapped:
+  chest_pain:
+    evidence: E_55   # "Do you feel pain somewhere?"
+    any_of: ["upper chest", "lower chest", "side of the chest(L)", "side of the chest(R)",
+             "breast(L)", "breast(R)"]
+  chest_pain_spreading:
+    evidence: E_57   # "Does the pain radiate to another location?"
+    any_of: ["biceps(L)", "biceps(R)", "triceps(L)", "triceps(R)", "forearm(L)", "forearm(R)",
+             "shoulder(L)", "shoulder(R)", "jaw", "under the jaw", "chin",
+             "side of the neck(L)", "side of the neck(R)", "back of the neck",
+             "scapula(L)", "scapula(R)", "thoracic spine", "posterior chest wall(L)",
+             "posterior chest wall(R)", "trapezius(L)", "trapezius(R)", "epigastric"]
+  chest_pain_pressure_like:
+    evidence: E_54   # "Characterize your pain" - "heavy" is "une lourdeur ou serrement"
+    any_of: ["heavy"] # (heaviness or tightness) in the French original
+  cold_sweat:
+    evidence: E_50   # significantly increased sweating
+  nausea_or_vomiting:
+    any:
+      - evidence: E_148  # nauseous / feel like vomiting
+      - evidence: E_211  # vomited several times
+  lightheaded:
+    any:
+      - evidence: E_76   # slightly dizzy or lightheaded
+      - evidence: E_82   # lightheaded and dizzy or about to faint
+  fainted:
+    evidence: E_159  # "Did you lose consciousness?"
+  breathlessness:
+    any:
+      - evidence: E_66   # shortness of breath or difficulty breathing in a significant way
+      - evidence: E_64   # out of breath with minimal physical effort
+  coughing_blood:
+    evidence: E_45
+  vomiting_blood:
+    evidence: E_210  # thrown up blood or something resembling coffee beans
+  black_tarry_stool:
+    evidence: E_140
+  new_confusion:
+    evidence: E_39   # "felt confused or disorientated lately" (not necessarily new/sudden)
+  face_arm_weakness:
+    evidence: E_156  # weakness or paralysis on one side of the face
+  speech_difficulty:
+    evidence: E_63   # difficulty articulating words (not necessarily sudden)
+  sudden_vision_problem:
+    evidence: E_52   # double vision (not necessarily sudden)
+  seizure:
+    evidence: E_43   # loss of consciousness with sustained muscle contractions, or absence
+  fever:
+    evidence: E_91
+  throat_swelling:
+    evidence: E_152  # "Where is the swelling located?" (child of E_151)
+    any_of: ["mouth", "above the tongue", "under the tongue", "pharynx", "uvula", "palace",
+             "upper lip(R)", "bottom lip(R)", "vermilion(L)", "vermilion(R)",
+             "commissure(L)", "commissure(R)", "tonsil(L)", "tonsil(R)", "trachea",
+             "thyroid cartilage"]   # "palace" is the release's translation of "palais" (palate)
+  hives_or_widespread_rash:
+    evidence: E_129  # skin lesions/redness related to the reason for consulting
+  one_leg_swollen:
+    evidence: E_152
+    any_of: ["calf(L)", "calf(R)", "tibia(L)", "tibia(R)", "ankle(L)", "ankle(R)",
+             "popliteal fossa(L)", "popliteal fossa(R)"]   # cannot tell one leg from both
+  thunderclap_headache:
+    all:
+      - evidence: E_55
+        any_of: ["forehead", "temple(L)", "temple(R)", "top of the head", "back of head",
+                 "occiput"]
+      - {evidence: E_59, at_least: 9}   # "How fast did the pain appear?" (0-10)
+      - {evidence: E_56, at_least: 8}   # intensity
+  sudden_severe_abdominal_pain:
+    all:
+      - evidence: E_55
+        any_of: ["belly", "epigastric", "hypochondrium(L)", "hypochondrium(R)",
+                 "iliac fossa(L)", "iliac fossa(R)", "flank(L)", "flank(R)"]
+      - {evidence: E_59, at_least: 9}
+      - {evidence: E_56, at_least: 8}
+  pain_intensity:
+    scale_from: E_56
+
+unmapped:
+  blue_lips_or_skin: No DDXPlus question about cyanosis (E_154 is pallor).
+  cannot_speak_full_sentences: No equivalent; E_128 describes brief laryngospasm episodes.
+  sudden_balance_loss: No DDXPlus question about balance or gait.
+  heavy_bleeding: No equivalent; E_178 asks about unusual bleeding or bruising, not severity.
+  non_blanching_rash: No DDXPlus question about blanching.
+  suicidal_thoughts: No DDXPlus question about suicidal thoughts or self-harm.
+  stiff_neck: No equivalent; E_192 describes neck muscle spasms (torticollis), not meningism.
+  fever_danger_signs: No DDXPlus question about breathing rate, mottled skin or urine output.
