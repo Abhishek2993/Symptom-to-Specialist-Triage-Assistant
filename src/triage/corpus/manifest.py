@@ -34,6 +34,7 @@ ALLOWED_PMC_LICENCES = frozenset(
         "CC-BY-NC-SA",
         "CC-BY-NC-SA-3.0",
         "CC-BY-NC-SA-4.0",
+        "public-domain",  # e.g. US-government journals such as Emerging Infectious Diseases
     }
 )
 

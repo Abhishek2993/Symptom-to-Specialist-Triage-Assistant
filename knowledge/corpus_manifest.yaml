@@ -9,7 +9,7 @@
 #   Topics that are only loosely related (they do not name the condition) are NOT listed: an
 #   explanation built on them would not be grounded in a source about that condition.
 # Tier 2 - review articles from the PubMed Central open-access subset, selected with the PubMed
-#   connector (docs/data/PUBMED_LICENCE_REVIEW.md). Only CC BY and CC BY-NC(-SA) licences;
+#   connector (docs/data/PUBMED_LICENCE_REVIEW.md). Only CC BY, CC BY-NC(-SA) and public-domain;
 #   no-derivatives (ND), all-rights-reserved and unstated licences are excluded. The licence is
 #   re-verified from each downloaded full text at build time; a mismatch drops the article.
 #   `relevance`: core = patient-relevant overview / guideline / diagnosis review;
@@ -17,7 +17,7 @@
 # A condition with no listed source gets no explanation: the system says
 # "insufficient information - see a general physician".
 
-version: "0.1.0"
+version: "0.1.1"
 review_status: draft
 medlineplus_snapshot: "2026-12-09"
 sources:
@@ -201,7 +201,7 @@ conditions:
         title: "Chagas Disease, an Endemic Disease in the United States."
         journal: "Emerg Infect Dis"
         year: 2025
-        licence: CC-BY-4.0
+        licence: public-domain  # corrected: PubMed metadata said CC BY 4.0; full text says public domain (US government)
         relevance: partial
   - name: "Chronic rhinosinusitis"
     medlineplus:

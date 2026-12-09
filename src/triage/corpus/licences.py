@@ -18,7 +18,22 @@ _CC_URL = re.compile(
 _CC_TEXT = re.compile(
     r"\bCC[\s-]?(BY(?:[\s-]NC)?(?:[\s-](?:SA|ND))?)\b(?:\s*(\d\.\d))?", re.IGNORECASE
 )
+# Licences written out in words, e.g. "the Creative Commons Attribution License".
+_CC_WORDS = re.compile(
+    r"Creative\s+Commons\s+Attribution"
+    r"(?P<nc>[\s-]+Non-?Commercial)?"
+    r"(?P<sa>[\s-]+Share-?Alike)?"
+    r"(?P<nd>[\s-]+No-?Deriv\w*)?"
+    r"(?:[\s-]+(?:License|Licence))?"
+    r"(?:\s*\(?CC[\s-]BY[\w\s-]*\)?)?"
+    r"(?:[\s,]+(?:version\s+)?(?P<version>\d\.\d))?",
+    re.IGNORECASE,
+)
+_PUBLIC_DOMAIN = re.compile(r"\b(?<!not )(?:is|are) in the public domain\b", re.IGNORECASE)
 _XLINK_HREF = "{http://www.w3.org/1999/xlink}href"
+
+
+PUBLIC_DOMAIN = "public-domain"
 
 
 @dataclass(frozen=True)
@@ -44,12 +59,23 @@ def licence_from_jats(root: ET.Element) -> LicenceCheck:
             if match:
                 found = normalise(match.group(1), match.group(2))
                 return LicenceCheck(found, f"licence URL {match.group(0)}", "-ND" not in found)
-        text = " ".join(licence.itertext())
+        text = " ".join(" ".join(licence.itertext()).split())
         match = _CC_TEXT.search(text)
         if match:
             found = normalise(match.group(1), match.group(2))
             return LicenceCheck(found, f"licence text {match.group(0)!r}", "-ND" not in found)
-    return LicenceCheck(None, "no Creative Commons licence in <permissions>", False)
+        words = _CC_WORDS.search(text)
+        if words:
+            kind = "BY" + "".join(
+                f"-{tag.upper()}" for tag in ("nc", "sa", "nd") if words.group(tag)
+            )
+            found = normalise(kind, words.group("version"))
+            return LicenceCheck(found, f"licence text {words.group(0)!r}", "-ND" not in found)
+        if _PUBLIC_DOMAIN.search(text):
+            return LicenceCheck(PUBLIC_DOMAIN, "licence text states public domain", True)
+    return LicenceCheck(
+        None, "no Creative Commons or public-domain licence in <permissions>", False
+    )
 
 
 def agrees(manifest_licence: str, found: str) -> bool:

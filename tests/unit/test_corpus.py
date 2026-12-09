@@ -157,6 +157,36 @@ def test_manifest_indexes() -> None:
             True,
         ),
         ("<license><license-p>All rights reserved.</license-p></license>", None, False),
+        (
+            "<license><license-p>This is an Open Access article distributed under the terms of "
+            "the Creative\nCommons Attribution License, which permits unrestricted use."
+            "</license-p></license>",
+            "CC-BY",
+            True,
+        ),
+        (
+            "<license><license-p>Licensed under the Creative Commons Attribution-NonCommercial-"
+            "NoDerivatives 4.0 International License.</license-p></license>",
+            "CC-BY-NC-ND-4.0",
+            False,
+        ),
+        (
+            "<license><license-p>Creative Commons Attribution-NonCommercial-ShareAlike License "
+            "4.0</license-p></license>",
+            "CC-BY-NC-SA-4.0",
+            True,
+        ),
+        (
+            "<license><license-p>This publication is in the public domain and is therefore "
+            "without copyright.</license-p></license>",
+            "public-domain",
+            True,
+        ),
+        (
+            "<license><license-p>This work is not in the public domain.</license-p></license>",
+            None,
+            False,
+        ),
         ("", None, False),
     ],
 )
@@ -218,7 +248,7 @@ def test_pmc_parse_and_verify() -> None:
     nc = pmc.parse_article("PMC1", jats(CC_BY.replace("/by/", "/by-nc/")))
     assert "differs from manifest" in str(pmc.verify(article, nc))
     none = pmc.parse_article("PMC1", jats(""))
-    assert "no Creative Commons" in str(pmc.verify(article, none))
+    assert "no Creative Commons or public-domain" in str(pmc.verify(article, none))
 
 
 # ---------------------------------------------------------------------- build
