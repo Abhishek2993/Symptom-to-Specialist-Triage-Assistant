@@ -1,0 +1,802 @@
+{
+ "A001": {
+  "patient": 0,
+  "sentence_index": 1,
+  "entailment": 0.9884327054023743,
+  "contradiction": 0.9363684058189392,
+  "kept": true,
+  "reason": null
+ },
+ "A002": {
+  "patient": 1,
+  "sentence_index": 0,
+  "entailment": 0.7403706312179565,
+  "contradiction": 0.0064210291020572186,
+  "kept": true,
+  "reason": null
+ },
+ "A003": {
+  "patient": 1,
+  "sentence_index": 1,
+  "entailment": 0.993065595626831,
+  "contradiction": 0.11678589135408401,
+  "kept": true,
+  "reason": null
+ },
+ "A004": {
+  "patient": 2,
+  "sentence_index": 1,
+  "entailment": 0.9955807328224182,
+  "contradiction": 0.0012149371905252337,
+  "kept": true,
+  "reason": null
+ },
+ "A005": {
+  "patient": 4,
+  "sentence_index": 1,
+  "entailment": 0.0007379125454463065,
+  "contradiction": 0.0038351023104041815,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A006": {
+  "patient": 5,
+  "sentence_index": 0,
+  "entailment": 0.986519455909729,
+  "contradiction": 0.9578402638435364,
+  "kept": true,
+  "reason": null
+ },
+ "A007": {
+  "patient": 7,
+  "sentence_index": 0,
+  "entailment": 0.9972027540206909,
+  "contradiction": 0.00029393305885605514,
+  "kept": true,
+  "reason": null
+ },
+ "A008": {
+  "patient": 12,
+  "sentence_index": 0,
+  "entailment": 0.6012999415397644,
+  "contradiction": 0.9899564981460571,
+  "kept": true,
+  "reason": null
+ },
+ "A009": {
+  "patient": 14,
+  "sentence_index": 1,
+  "entailment": 0.99603670835495,
+  "contradiction": 0.0011791711440309882,
+  "kept": true,
+  "reason": null
+ },
+ "A010": {
+  "patient": 17,
+  "sentence_index": 1,
+  "entailment": 0.0016534983878955245,
+  "contradiction": 0.008239124901592731,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A011": {
+  "patient": 22,
+  "sentence_index": 0,
+  "entailment": 0.9967682361602783,
+  "contradiction": 0.0074386801570653915,
+  "kept": true,
+  "reason": null
+ },
+ "A012": {
+  "patient": 25,
+  "sentence_index": 2,
+  "entailment": 0.9957473874092102,
+  "contradiction": 0.0031079284381121397,
+  "kept": true,
+  "reason": null
+ },
+ "A013": {
+  "patient": 26,
+  "sentence_index": 0,
+  "entailment": 0.0014066878939047456,
+  "contradiction": 0.0791098102927208,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A014": {
+  "patient": 28,
+  "sentence_index": 1,
+  "entailment": 0.9973235726356506,
+  "contradiction": 0.0037207631394267082,
+  "kept": true,
+  "reason": null
+ },
+ "A015": {
+  "patient": 29,
+  "sentence_index": 0,
+  "entailment": 0.0007256431854330003,
+  "contradiction": 0.0012854584492743015,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A016": {
+  "patient": 30,
+  "sentence_index": 1,
+  "entailment": 0.0028415326960384846,
+  "contradiction": 0.003811401315033436,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A017": {
+  "patient": 33,
+  "sentence_index": 0,
+  "entailment": 0.9958369731903076,
+  "contradiction": 0.0008824257529340684,
+  "kept": true,
+  "reason": null
+ },
+ "A018": {
+  "patient": 37,
+  "sentence_index": 0,
+  "entailment": 0.010784129612147808,
+  "contradiction": 0.010402260348200798,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A019": {
+  "patient": 37,
+  "sentence_index": 2,
+  "entailment": 0.9956835508346558,
+  "contradiction": 0.008981131948530674,
+  "kept": true,
+  "reason": null
+ },
+ "A020": {
+  "patient": 39,
+  "sentence_index": 0,
+  "entailment": 0.8563593626022339,
+  "contradiction": 0.00038826544187031686,
+  "kept": true,
+  "reason": null
+ },
+ "A021": {
+  "patient": 46,
+  "sentence_index": 0,
+  "entailment": 0.9958486557006836,
+  "contradiction": 0.35812050104141235,
+  "kept": true,
+  "reason": null
+ },
+ "A022": {
+  "patient": 48,
+  "sentence_index": 1,
+  "entailment": 0.993144154548645,
+  "contradiction": 0.0070970505475997925,
+  "kept": true,
+  "reason": null
+ },
+ "A023": {
+  "patient": 51,
+  "sentence_index": 1,
+  "entailment": 0.0012071392266079783,
+  "contradiction": 0.0007194106001406908,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A024": {
+  "patient": 51,
+  "sentence_index": 2,
+  "entailment": 0.0011110224295407534,
+  "contradiction": 0.0007808331865817308,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A025": {
+  "patient": 73,
+  "sentence_index": 0,
+  "entailment": 0.10829097032546997,
+  "contradiction": 0.010988304391503334,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A026": {
+  "patient": 73,
+  "sentence_index": 1,
+  "entailment": 0.9775606393814087,
+  "contradiction": 0.8791003823280334,
+  "kept": true,
+  "reason": null
+ },
+ "A027": {
+  "patient": 75,
+  "sentence_index": 1,
+  "entailment": 0.014786687679588795,
+  "contradiction": 0.016974620521068573,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A028": {
+  "patient": 79,
+  "sentence_index": 1,
+  "entailment": 0.9973356127738953,
+  "contradiction": 0.002714244881644845,
+  "kept": true,
+  "reason": null
+ },
+ "A029": {
+  "patient": 83,
+  "sentence_index": 0,
+  "entailment": 0.9372643828392029,
+  "contradiction": 0.07974344491958618,
+  "kept": true,
+  "reason": null
+ },
+ "A030": {
+  "patient": 86,
+  "sentence_index": 0,
+  "entailment": 0.9372643828392029,
+  "contradiction": 0.07974344491958618,
+  "kept": true,
+  "reason": null
+ },
+ "A031": {
+  "patient": 89,
+  "sentence_index": 1,
+  "entailment": 0.9967750906944275,
+  "contradiction": 0.0011457096552476287,
+  "kept": true,
+  "reason": null
+ },
+ "A032": {
+  "patient": 92,
+  "sentence_index": 0,
+  "entailment": 0.0012055999832227826,
+  "contradiction": 0.0791098102927208,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A033": {
+  "patient": 93,
+  "sentence_index": 1,
+  "entailment": 0.08681806921958923,
+  "contradiction": 0.9798822999000549,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A034": {
+  "patient": 94,
+  "sentence_index": 1,
+  "entailment": 0.972868800163269,
+  "contradiction": 0.003115713130682707,
+  "kept": true,
+  "reason": null
+ },
+ "A035": {
+  "patient": 94,
+  "sentence_index": 2,
+  "entailment": 0.9886395931243896,
+  "contradiction": 0.021652894094586372,
+  "kept": true,
+  "reason": null
+ },
+ "A036": {
+  "patient": 103,
+  "sentence_index": 0,
+  "entailment": 0.9964196681976318,
+  "contradiction": 0.0008381853112950921,
+  "kept": true,
+  "reason": null
+ },
+ "A037": {
+  "patient": 107,
+  "sentence_index": 1,
+  "entailment": 0.9977357387542725,
+  "contradiction": 0.0002718050964176655,
+  "kept": true,
+  "reason": null
+ },
+ "A038": {
+  "patient": 108,
+  "sentence_index": 2,
+  "entailment": 0.9953041076660156,
+  "contradiction": 0.0012069883523508906,
+  "kept": true,
+  "reason": null
+ },
+ "A039": {
+  "patient": 110,
+  "sentence_index": 1,
+  "entailment": 0.9906129837036133,
+  "contradiction": 0.003356135915964842,
+  "kept": true,
+  "reason": null
+ },
+ "A040": {
+  "patient": 114,
+  "sentence_index": 0,
+  "entailment": 0.012186191976070404,
+  "contradiction": 0.0012133450945839286,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A041": {
+  "patient": 115,
+  "sentence_index": 0,
+  "entailment": 0.995387852191925,
+  "contradiction": 0.0006896779523231089,
+  "kept": true,
+  "reason": null
+ },
+ "A042": {
+  "patient": 115,
+  "sentence_index": 1,
+  "entailment": 0.9975047707557678,
+  "contradiction": 0.07101121544837952,
+  "kept": true,
+  "reason": null
+ },
+ "A043": {
+  "patient": 129,
+  "sentence_index": 2,
+  "entailment": 0.16303686797618866,
+  "contradiction": 0.0038074415642768145,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A044": {
+  "patient": 133,
+  "sentence_index": 0,
+  "entailment": 0.0004725682665593922,
+  "contradiction": 0.00674314284697175,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A045": {
+  "patient": 133,
+  "sentence_index": 1,
+  "entailment": 0.0015235587488859892,
+  "contradiction": 0.0024791457690298557,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A046": {
+  "patient": 137,
+  "sentence_index": 0,
+  "entailment": 0.9241812825202942,
+  "contradiction": 0.0015647513791918755,
+  "kept": true,
+  "reason": null
+ },
+ "A047": {
+  "patient": 141,
+  "sentence_index": 1,
+  "entailment": 0.9964883327484131,
+  "contradiction": 0.002720128744840622,
+  "kept": true,
+  "reason": null
+ },
+ "A048": {
+  "patient": 144,
+  "sentence_index": 0,
+  "entailment": 0.0035228708293288946,
+  "contradiction": 0.010402260348200798,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A049": {
+  "patient": 144,
+  "sentence_index": 2,
+  "entailment": 0.9965232610702515,
+  "contradiction": 0.010297879576683044,
+  "kept": true,
+  "reason": null
+ },
+ "A050": {
+  "patient": 148,
+  "sentence_index": 0,
+  "entailment": 0.9958486557006836,
+  "contradiction": 0.35812050104141235,
+  "kept": true,
+  "reason": null
+ },
+ "A051": {
+  "patient": 150,
+  "sentence_index": 0,
+  "entailment": 0.8113850951194763,
+  "contradiction": 0.994448184967041,
+  "kept": true,
+  "reason": null
+ },
+ "A052": {
+  "patient": 150,
+  "sentence_index": 1,
+  "entailment": 0.9933978319168091,
+  "contradiction": 0.11425549536943436,
+  "kept": true,
+  "reason": null
+ },
+ "A053": {
+  "patient": 151,
+  "sentence_index": 1,
+  "entailment": 0.9967750906944275,
+  "contradiction": 0.0011457096552476287,
+  "kept": true,
+  "reason": null
+ },
+ "A054": {
+  "patient": 153,
+  "sentence_index": 1,
+  "entailment": 0.892402172088623,
+  "contradiction": 0.9975795149803162,
+  "kept": true,
+  "reason": null
+ },
+ "A055": {
+  "patient": 156,
+  "sentence_index": 0,
+  "entailment": 0.10712352395057678,
+  "contradiction": 0.0036861759144812822,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A056": {
+  "patient": 157,
+  "sentence_index": 0,
+  "entailment": 0.9372643828392029,
+  "contradiction": 0.07974344491958618,
+  "kept": true,
+  "reason": null
+ },
+ "A057": {
+  "patient": 157,
+  "sentence_index": 1,
+  "entailment": 0.9963597655296326,
+  "contradiction": 0.9980981945991516,
+  "kept": true,
+  "reason": null
+ },
+ "A058": {
+  "patient": 161,
+  "sentence_index": 1,
+  "entailment": 0.002116044517606497,
+  "contradiction": 0.002025582594797015,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A059": {
+  "patient": 164,
+  "sentence_index": 2,
+  "entailment": 0.9840834736824036,
+  "contradiction": 0.0024822826962918043,
+  "kept": true,
+  "reason": null
+ },
+ "A060": {
+  "patient": 165,
+  "sentence_index": 1,
+  "entailment": 0.0023083302658051252,
+  "contradiction": 0.0009810237679630518,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A061": {
+  "patient": 167,
+  "sentence_index": 0,
+  "entailment": 0.0022632742766290903,
+  "contradiction": 0.004491574130952358,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A062": {
+  "patient": 168,
+  "sentence_index": 0,
+  "entailment": 0.9958486557006836,
+  "contradiction": 0.35812050104141235,
+  "kept": true,
+  "reason": null
+ },
+ "A063": {
+  "patient": 172,
+  "sentence_index": 1,
+  "entailment": 0.0028415326960384846,
+  "contradiction": 0.003811401315033436,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A064": {
+  "patient": 176,
+  "sentence_index": 0,
+  "entailment": 0.9743415117263794,
+  "contradiction": 0.000764422002248466,
+  "kept": true,
+  "reason": null
+ },
+ "A065": {
+  "patient": 177,
+  "sentence_index": 0,
+  "entailment": 0.9372643828392029,
+  "contradiction": 0.07974344491958618,
+  "kept": true,
+  "reason": null
+ },
+ "A066": {
+  "patient": 180,
+  "sentence_index": 1,
+  "entailment": 0.08830302208662033,
+  "contradiction": 0.05860752612352371,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A067": {
+  "patient": 183,
+  "sentence_index": 1,
+  "entailment": 0.002384445397183299,
+  "contradiction": 0.0037093828432261944,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A068": {
+  "patient": 186,
+  "sentence_index": 1,
+  "entailment": 0.9923228025436401,
+  "contradiction": 0.002710411325097084,
+  "kept": true,
+  "reason": null
+ },
+ "A069": {
+  "patient": 189,
+  "sentence_index": 0,
+  "entailment": 0.8483738899230957,
+  "contradiction": 0.006039971485733986,
+  "kept": true,
+  "reason": null
+ },
+ "A070": {
+  "patient": 190,
+  "sentence_index": 1,
+  "entailment": 0.9904776811599731,
+  "contradiction": 0.0073955184780061245,
+  "kept": true,
+  "reason": null
+ },
+ "A071": {
+  "patient": 193,
+  "sentence_index": 0,
+  "entailment": 0.9980915188789368,
+  "contradiction": 0.00037202416569925845,
+  "kept": true,
+  "reason": null
+ },
+ "A072": {
+  "patient": 194,
+  "sentence_index": 0,
+  "entailment": 0.0021645294036716223,
+  "contradiction": 0.0791098102927208,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A073": {
+  "patient": 203,
+  "sentence_index": 2,
+  "entailment": 0.015659600496292114,
+  "contradiction": 0.012034080922603607,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A074": {
+  "patient": 208,
+  "sentence_index": 0,
+  "entailment": 0.9972027540206909,
+  "contradiction": 0.00029393305885605514,
+  "kept": true,
+  "reason": null
+ },
+ "A075": {
+  "patient": 216,
+  "sentence_index": 0,
+  "entailment": 0.27739572525024414,
+  "contradiction": 0.003688716795295477,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A076": {
+  "patient": 220,
+  "sentence_index": 1,
+  "entailment": 0.9884327054023743,
+  "contradiction": 0.9363684058189392,
+  "kept": true,
+  "reason": null
+ },
+ "A077": {
+  "patient": 222,
+  "sentence_index": 1,
+  "entailment": 0.00330898305401206,
+  "contradiction": 0.0029479016084223986,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A078": {
+  "patient": 225,
+  "sentence_index": 0,
+  "entailment": 0.9958369731903076,
+  "contradiction": 0.0008824257529340684,
+  "kept": true,
+  "reason": null
+ },
+ "A079": {
+  "patient": 229,
+  "sentence_index": 2,
+  "entailment": 0.9920754432678223,
+  "contradiction": 0.0031188414432108402,
+  "kept": true,
+  "reason": null
+ },
+ "A080": {
+  "patient": 235,
+  "sentence_index": 0,
+  "entailment": 0.9159663915634155,
+  "contradiction": 0.002255050465464592,
+  "kept": true,
+  "reason": null
+ },
+ "A081": {
+  "patient": 244,
+  "sentence_index": 1,
+  "entailment": 0.013773304410278797,
+  "contradiction": 0.9785063862800598,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A082": {
+  "patient": 245,
+  "sentence_index": 0,
+  "entailment": 0.27739572525024414,
+  "contradiction": 0.003688716795295477,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A083": {
+  "patient": 245,
+  "sentence_index": 1,
+  "entailment": 0.9973235726356506,
+  "contradiction": 0.0037207631394267082,
+  "kept": true,
+  "reason": null
+ },
+ "A084": {
+  "patient": 250,
+  "sentence_index": 0,
+  "entailment": 0.004441593308001757,
+  "contradiction": 0.0008260051254183054,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A085": {
+  "patient": 253,
+  "sentence_index": 1,
+  "entailment": 0.9855778813362122,
+  "contradiction": 0.8544048070907593,
+  "kept": true,
+  "reason": null
+ },
+ "A086": {
+  "patient": 260,
+  "sentence_index": 1,
+  "entailment": 0.9904776811599731,
+  "contradiction": 0.0073955184780061245,
+  "kept": true,
+  "reason": null
+ },
+ "A087": {
+  "patient": 260,
+  "sentence_index": 2,
+  "entailment": 0.020595306530594826,
+  "contradiction": 0.026060545817017555,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A088": {
+  "patient": 261,
+  "sentence_index": 0,
+  "entailment": 0.9970281720161438,
+  "contradiction": 0.0014444170519709587,
+  "kept": true,
+  "reason": null
+ },
+ "A089": {
+  "patient": 262,
+  "sentence_index": 0,
+  "entailment": 0.8927125930786133,
+  "contradiction": 0.0026692943647503853,
+  "kept": true,
+  "reason": null
+ },
+ "A090": {
+  "patient": 268,
+  "sentence_index": 1,
+  "entailment": 0.9949547648429871,
+  "contradiction": 0.01141362451016903,
+  "kept": true,
+  "reason": null
+ },
+ "A091": {
+  "patient": 272,
+  "sentence_index": 1,
+  "entailment": 0.892402172088623,
+  "contradiction": 0.9975795149803162,
+  "kept": true,
+  "reason": null
+ },
+ "A092": {
+  "patient": 274,
+  "sentence_index": 0,
+  "entailment": 0.926487922668457,
+  "contradiction": 0.005807552486658096,
+  "kept": true,
+  "reason": null
+ },
+ "A093": {
+  "patient": 274,
+  "sentence_index": 1,
+  "entailment": 0.9837961196899414,
+  "contradiction": 0.0055087716318666935,
+  "kept": true,
+  "reason": null
+ },
+ "A094": {
+  "patient": 276,
+  "sentence_index": 1,
+  "entailment": 0.9922009110450745,
+  "contradiction": 0.001317497924901545,
+  "kept": true,
+  "reason": null
+ },
+ "A095": {
+  "patient": 279,
+  "sentence_index": 1,
+  "entailment": 0.9964883327484131,
+  "contradiction": 0.001216232543811202,
+  "kept": true,
+  "reason": null
+ },
+ "A096": {
+  "patient": 280,
+  "sentence_index": 0,
+  "entailment": 0.0014856888446956873,
+  "contradiction": 0.0014288827078416944,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A097": {
+  "patient": 287,
+  "sentence_index": 1,
+  "entailment": 0.909881591796875,
+  "contradiction": 0.986592710018158,
+  "kept": true,
+  "reason": null
+ },
+ "A098": {
+  "patient": 290,
+  "sentence_index": 1,
+  "entailment": 0.08457436412572861,
+  "contradiction": 0.9887198805809021,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A099": {
+  "patient": 291,
+  "sentence_index": 0,
+  "entailment": 0.017041124403476715,
+  "contradiction": 0.0022698130924254656,
+  "kept": false,
+  "reason": "not_entailed"
+ },
+ "A100": {
+  "patient": 293,
+  "sentence_index": 0,
+  "entailment": 0.9971320629119873,
+  "contradiction": 0.9888578653335571,
+  "kept": true,
+  "reason": null
+ }
+}
