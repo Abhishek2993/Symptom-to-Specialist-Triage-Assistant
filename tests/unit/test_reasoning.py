@@ -283,6 +283,17 @@ def test_annotation_scoring(tmp_path: Path) -> None:
     assert result.agreement == pytest.approx(2 / 3)
     assert cohen_kappa([True, False], [True, False]) == 1.0
     assert cohen_kappa([], []) is None
+    other = tmp_path / "other_key.json"
+    other.write_text(json.dumps({f"A{i}": {"entailment": 0.9} for i in range(4)}))
+    rescored = score(tmp_path, key_path=other)
+    assert rescored.nli_supported == 1.0 and rescored.agreement == pytest.approx(1 / 3)
+
+
+def test_checker_v2_config_differs_only_in_name_and_output() -> None:
+    base = yaml.safe_load((REPO_ROOT / "configs" / "phase5.yaml").read_text())
+    v2 = yaml.safe_load((REPO_ROOT / "configs" / "phase5_checker_v2.yaml").read_text())
+    changed = {k for k in base.keys() | v2.keys() if base.get(k) != v2.get(k)}
+    assert changed == {"name", "report_dir"}
 
 
 def test_shipped_phase5_config() -> None:

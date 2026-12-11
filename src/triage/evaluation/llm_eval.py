@@ -50,7 +50,7 @@ from triage.evaluation import metrics as m
 from triage.evaluation.interactive import NO_FLAG, _screen
 from triage.evaluation.run import load_models
 from triage.explain.explainer import Explainer, ExplainerSettings, Explanation
-from triage.explain.nli import DEFAULT_REPO, DEFAULT_REVISION, OnnxNLI
+from triage.explain.nli import DEFAULT_REPO, DEFAULT_REVISION, PREMISES_VERSION, OnnxNLI
 from triage.explain.prompts import EXPLAIN_PROMPT_VERSION
 from triage.features.encoding import FeatureSpace
 from triage.knowledge.conditions import load_condition_map
@@ -380,7 +380,11 @@ def evaluate_llm(config: Phase5Config, *, dev: int | None = None, log: bool = Tr
         "explanations": summarise_explanations(explanations, config.entailment_threshold),
         "llm": asdict(info),
         "model_source": config.model_source,
-        "nli": {"repo": config.nli_repo, "revision": config.nli_revision},
+        "nli": {
+            "repo": config.nli_repo,
+            "revision": config.nli_revision,
+            "premises": PREMISES_VERSION,
+        },
         "prompts": {"explain": EXPLAIN_PROMPT_VERSION, "llm_only": LLM_ONLY_PROMPT_VERSION},
         "settings": {
             "retrieval_method": config.retrieval_method,

@@ -158,6 +158,7 @@ def render(payload: Mapping[str, Any], records: Sequence[Mapping[str, Any]]) -> 
         f"(sha256 `{payload['model_source'].get('sha256', '?')[:16]}...`, "
         f"{payload['model_source'].get('licence', '?')}). Temperature 0, fixed seed.",
         f"- Faithfulness check: `{payload['nli']['repo']}` @ `{payload['nli']['revision'][:7]}`, "
+        f"premises `{payload['nli'].get('premises', 'premises-v1')}`, "
         f"entailment threshold {payload['settings']['entailment_threshold']}.",
         f"- Prompts: `{payload['prompts']['explain']}`, `{payload['prompts']['llm_only']}`. "
         f"Cache: {payload['cache']['hits']} hits, {payload['cache']['new_calls']} new calls.",

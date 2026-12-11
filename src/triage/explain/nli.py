@@ -4,10 +4,15 @@ Model: ``cross-encoder/nli-deberta-v3-small`` (Apache 2.0, SNLI + MultiNLI), run
 Runtime on the CPU, pinned to a Hugging Face revision. Downloaded once into
 ``data/cache/nli/``; no network access afterwards.
 
-A sentence is compared with the whole passage and with every window of three consecutive
-passage sentences, and the highest entailment probability counts (in the spirit of SummaC,
-Laban et al. 2022). Passages can exceed the model's 512-token input, and the supporting fact
-is often in one place.
+A sentence is compared with the whole passage and with every window of one, two or three
+consecutive passage sentences, and the highest entailment probability counts (in the spirit of
+SummaC, Laban et al. 2022). Passages can exceed the model's 512-token input, and the supporting
+fact is often in one place.
+
+``PREMISES_VERSION`` "premises-v2" added the one- and two-sentence windows after the Phase 5
+test run: the small NLI model scores a sentence copied word for word at 0.99 against itself but
+can drop to 0.001 once two neighbouring sentences surround it, so "premises-v1" (three-sentence
+windows only) rejected verbatim quotes. See docs/progress/PHASE_5.md.
 """
 
 from __future__ import annotations
@@ -29,7 +34,8 @@ DEFAULT_REPO = "cross-encoder/nli-deberta-v3-small"
 DEFAULT_REVISION = "fa2804872c3b4bd748f38c0185cc85775361e735"
 FILES = ("onnx/model.onnx", "tokenizer.json", "config.json")
 MAX_TOKENS = 512
-WINDOW = 3
+WINDOW = 3  # largest window; every size from 1 to WINDOW is used
+PREMISES_VERSION = "premises-v2"
 
 FloatArray = npt.NDArray[np.float64]
 _SENTENCE = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9(])")
@@ -58,7 +64,7 @@ def premises_of(passage: str, heading: str = "") -> list[str]:
     """Premises for one passage, each led by the passage's heading.
 
     * the whole passage;
-    * every window of 3 consecutive sentences (lines and list items count as boundaries);
+    * every window of 1 to 3 consecutive sentences (lines and list items count as boundaries);
     * every list item together with the line that introduces it ("Symptoms include:").
 
     The heading (document title and section) is part of the source: "Heart Attack. What are
@@ -84,7 +90,9 @@ def premises_of(passage: str, heading: str = "") -> list[str]:
         else:
             intro, intro_at = "", -1 - at
     windows = [
-        " ".join(sentences[i : i + WINDOW]) for i in range(max(1, len(sentences) - WINDOW + 1))
+        " ".join(sentences[i : i + size])
+        for size in range(1, WINDOW + 1)
+        for i in range(max(1, len(sentences) - size + 1))
     ]
     blocks = [
         " ".join([lines_intro, "; ".join(entries)]).strip()

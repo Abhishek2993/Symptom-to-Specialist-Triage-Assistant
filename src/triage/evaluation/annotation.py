@@ -3,6 +3,11 @@
 Usage::
 
     python -m triage.evaluation.annotation eval/reports/phase5/annotation
+    python -m triage.evaluation.annotation eval/reports/phase5/annotation \
+        --key eval/reports/phase5/checker_v2/annotation/key.json
+
+The second form scores the same labels against another checker's scores (the sheet lists the
+same sentences in the same order for every run of the same LLM outputs).
 """
 
 from __future__ import annotations
@@ -38,8 +43,8 @@ def cohen_kappa(a: Sequence[bool], b: Sequence[bool]) -> float | None:
     return None if expected == 1 else (observed - expected) / (1 - expected)
 
 
-def score(directory: Path, threshold: float = 0.5) -> AnnotationScore:
-    key = json.loads((directory / "key.json").read_text(encoding="utf-8"))
+def score(directory: Path, threshold: float = 0.5, key_path: Path | None = None) -> AnnotationScore:
+    key = json.loads((key_path or directory / "key.json").read_text(encoding="utf-8"))
     human: list[str] = []
     nli: list[bool] = []
     with (directory / "sheet.csv").open(encoding="utf-8") as handle:
@@ -69,8 +74,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("directory", type=Path)
     parser.add_argument("--threshold", type=float, default=0.5)
+    parser.add_argument("--key", type=Path, default=None, help="key.json of another run")
     args = parser.parse_args(argv)
-    result = score(args.directory, args.threshold)
+    result = score(args.directory, args.threshold, args.key)
     kappa = "n/a" if result.kappa is None else f"{result.kappa:.2f}"
     print(f"{result.n} labelled sentences: {result.counts}")
     print(

@@ -111,6 +111,19 @@ def test_premises_cover_windows_items_and_whole_lists() -> None:
     assert split_sentences("One. Two? (Three) four.") == ["One.", "Two?", "(Three) four."]
 
 
+def test_premises_include_single_sentences() -> None:
+    """premises-v2: a sentence must be checkable on its own, not only inside a 3-sentence window.
+
+    The real NLI model scores a verbatim sentence 0.99 alone but ~0.001 with two neighbours.
+    """
+    passage = "First fact here. Second fact here. Third fact here. Fourth fact here."
+    premises = premises_of(passage, "Topic. Overview.")
+    for sentence in split_sentences(passage):
+        assert f"Topic. Overview. {sentence}" in premises
+    assert "Topic. Overview. Second fact here. Third fact here." in premises
+    assert premises_of("Only one sentence.") == ["Only one sentence."]
+
+
 class KeywordNLI:
     """Entailed when every word of the hypothesis occurs in the premise."""
 
