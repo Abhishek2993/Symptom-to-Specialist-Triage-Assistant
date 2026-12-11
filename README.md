@@ -42,8 +42,8 @@ The goal is to shorten the path to the right doctor. The system does not diagnos
 | 1 | Red-flag rules engine + tests | ✅ done ([notes](docs/progress/PHASE_1.md), [rules](rules/README.md)) |
 | 2 | DDXPlus baseline model + evaluation harness | ✅ done ([notes](docs/progress/PHASE_2.md), [report](eval/reports/phase2/report.md)) |
 | 3 | Adaptive questionnaire + interactive evaluation | ✅ done ([notes](docs/progress/PHASE_3.md), [report](eval/reports/phase3/report.md)) |
-| 4 | Open-licence RAG corpus + retrieval evaluation | next |
-| 5 | LLM explanations + hybrid + faithfulness evaluation | planned |
+| 4 | Open-licence RAG corpus + retrieval evaluation | ✅ done ([notes](docs/progress/PHASE_4.md), [report](eval/reports/phase4/report.md)) |
+| 5 | LLM explanations + hybrid + faithfulness evaluation | next |
 | 6 | Facility finder (OpenStreetMap) | planned |
 | 7 | Web UI | planned |
 | 8 | Full evaluation, vignette comparison, final docs | planned |
@@ -84,6 +84,14 @@ make eval-interactive  # simulated patients + adaptive questionnaire -> eval/rep
 make smoke        # pipeline check on SYNTHETIC data; its report is stamped "NOT results"
 ```
 
+Build the open-licence corpus and evaluate retrieval (needs MedlinePlus, Europe PMC and, the first
+time, Hugging Face for the embedding model):
+
+```bash
+make corpus          # download, verify every licence against the article itself, chunk; check the lock
+make eval-retrieval  # -> eval/reports/phase4/report.md
+```
+
 ## Results (DDXPlus, simulated patients)
 
 Protocol fixed in advance: [docs/EVALUATION.md](docs/EVALUATION.md). 3,000 random test adults
@@ -107,6 +115,20 @@ Information gain reaches 93.2% top-1 after only **4** questions (fixed order 89.
 3. Under-triage is measured against the author's draft reference urgency. Against DDXPlus's own
    severity labels it is about 29%, because the two references disagree on 17 of 49 conditions.
    Clinician review of the reference standard is the most important open item.
+
+### Retrieval (Phase 4)
+
+The corpus has 2,249 passages from MedlinePlus (public domain) and 43 PMC reviews whose CC BY /
+public-domain licence was checked against each article's own XML. StatPearls is excluded
+because its licence forbids derivatives. On 3,000 test patients, hybrid BM25 + dense search
+puts a passage about the true condition in the top 3 for 55.3% [53.5, 57.1].
+
+The grounding gate lets the true condition be explained for **80.5%** of patients. It also lets a
+plausible *wrong* condition through 48% of the time. So it checks that sources match the
+symptoms; the ranking of candidates still comes from the classifier. 7 of 49 conditions are
+never supported, because of corpus gaps (no source, or sources that don't fit the symptoms); for
+these the app says "insufficient information - see a general physician".
+[Phase 4 notes](docs/progress/PHASE_4.md).
 
 ## Repository layout
 

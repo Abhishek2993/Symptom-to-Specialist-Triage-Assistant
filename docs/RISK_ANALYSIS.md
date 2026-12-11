@@ -1,6 +1,6 @@
 # Risk analysis
 
-**Version 0.5 (draft, Phase 4).** Written in the spirit of ISO 14971 (hazard → cause →
+**Version 0.6 (draft, Phase 4).** Written in the spirit of ISO 14971 (hazard → cause →
 control → residual risk). This is a lightweight, lifecycle document: it was started before
 any model was built and is updated at the end of each phase, with residual-risk estimates
 replaced by measured values as the evaluation produces them.
@@ -30,7 +30,7 @@ judgement until replaced by evaluation results.
 | H17 | Red flag missed in the app because a questionnaire answer was not linked to a finding | Gap or error in the DDXPlus → finding map | 5 | 2 | Versioned map with every finding mapped or explicitly unmapped with a reason; values resolved by name against the release at load; merge can only escalate (P3 ✅) | Map unit tests, real-release resolution test (P3 ✅) | Medium until clinician review of the map |
 | H18 | Questionnaire performance over-estimated | Simulated patients answer truthfully, consistently, from the same generator the model learned | 3 | 5 | Stated as an upper bound in every interactive report; external vignettes (P8) | Vignette evaluation (P8) | High until P8; inherent to synthetic evaluation |
 | H19 | Explanation quotes a source whose licence does not allow the use | Licence misread in metadata; "free to read" mistaken for open licence; licence changed | 2 | 3 | Manifest allow-list (no ND, no unstated licence) enforced at load; licence re-read from each downloaded full text and must agree with the manifest, else the article is dropped; licence and attribution stored in every passage; MedlinePlus: only public-domain summaries, A.D.A.M. excluded (P4 ✅) | Unit tests on licence parsing and the shipped manifest; build report lists dropped articles (P4 ✅) | Low |
-| H20 | Explanation built from a page about something else | Condition has no specific source; retrieval returns the nearest page | 3 | 3 | Manifest lists only topics that are about the condition or name it; conditions without one get no explanation; support rule abstains when sources do not match the symptoms (P4 ✅) | Per-condition support table in the retrieval report (P4 ✅) | Medium: 2 conditions have no source and several only broad ones |
+| H20 | Explanation built from a page about something else | Condition has no specific source; retrieval returns the nearest page | 3 | 3 | Manifest lists only topics that are about the condition or name it; conditions without one get no explanation; support rule abstains when sources do not match the symptoms (P4 ✅) | Per-condition support table in the retrieval report (P4 ✅) | Medium: measured on 3,000 test patients, the true condition is explained for 80.5% and abstained for 19.5%; 7 conditions are never explained (2 with no source, 5 with mismatched sources). A plausible wrong condition also passes the gate 48% of the time, so the gate must not be used to rank candidates |
 
 ## Change log
 
@@ -39,3 +39,4 @@ judgement until replaced by evaluation results.
 - 0.3 (Phase 2): H1 model-side controls implemented; H15 and H16 added.
 - 0.4 (Phase 3): H3 complaint gate; H17 and H18 added.
 - 0.5 (Phase 4): H4 support rule; H19 (corpus licences) and H20 (off-topic sources) added.
+- 0.6 (Phase 4 results): H20 residual risk updated with measured support rates.

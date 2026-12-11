@@ -1,0 +1,1096 @@
+{
+  "name": "phase4",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "corpus": {
+    "n_chunks": 2249,
+    "chunks_by_source": {
+      "medlineplus": 193,
+      "pmc": 2056
+    },
+    "conditions_with_chunks": 47,
+    "conditions_without_chunks": [
+      "Myocarditis",
+      "PSVT"
+    ],
+    "dropped_articles": {},
+    "medlineplus_snapshot": "2026-12-09"
+  },
+  "n_validation": 1500,
+  "n_test": 3000,
+  "n_test_covered": 2928,
+  "chosen": {
+    "method": "hybrid",
+    "max_rank": 10
+  },
+  "validation": {
+    "mrr": {
+      "bm25": 0.4125894246503051,
+      "dense": 0.37786420125703585,
+      "hybrid": 0.44396512670701177
+    },
+    "max_rank_grid": [
+      {
+        "max_rank": 1,
+        "true_support": 0.21666666666666667,
+        "wrong_support": 0.10533333333333333,
+        "youden": 0.11133333333333334
+      },
+      {
+        "max_rank": 2,
+        "true_support": 0.38333333333333336,
+        "wrong_support": 0.17666666666666667,
+        "youden": 0.2066666666666667
+      },
+      {
+        "max_rank": 3,
+        "true_support": 0.48,
+        "wrong_support": 0.246,
+        "youden": 0.23399999999999999
+      },
+      {
+        "max_rank": 5,
+        "true_support": 0.676,
+        "wrong_support": 0.3526666666666667,
+        "youden": 0.32333333333333336
+      },
+      {
+        "max_rank": 8,
+        "true_support": 0.7706666666666667,
+        "wrong_support": 0.44333333333333336,
+        "youden": 0.32733333333333337
+      },
+      {
+        "max_rank": 10,
+        "true_support": 0.8126666666666666,
+        "wrong_support": 0.48333333333333334,
+        "youden": 0.3293333333333333
+      }
+    ]
+  },
+  "test": {
+    "search": {
+      "bm25": {
+        "hit@1": {
+          "value": 0.2708333333333333,
+          "low": 0.25443989071038253,
+          "high": 0.28825990437158466,
+          "n": 2928
+        },
+        "hit@3": {
+          "value": 0.4228142076502732,
+          "low": 0.40437158469945356,
+          "high": 0.44296448087431695,
+          "n": 2928
+        },
+        "hit@5": {
+          "value": 0.519808743169399,
+          "low": 0.5020491803278688,
+          "high": 0.5379183743169399,
+          "n": 2928
+        },
+        "hit@10": {
+          "value": 0.6721311475409836,
+          "low": 0.6553876366120218,
+          "high": 0.689566256830601,
+          "n": 2928
+        },
+        "mrr": {
+          "value": 0.3942940914536941,
+          "low": 0.3799777820034893,
+          "high": 0.4096997235286201,
+          "n": 2928
+        },
+        "condition@1": {
+          "value": 0.24795081967213115,
+          "low": 0.23189890710382513,
+          "high": 0.26470286885245903,
+          "n": 2928
+        },
+        "condition@3": {
+          "value": 0.4057377049180328,
+          "low": 0.3879696038251366,
+          "high": 0.4245303961748634,
+          "n": 2928
+        },
+        "condition@5": {
+          "value": 0.5512295081967213,
+          "low": 0.5341530054644809,
+          "high": 0.5693391393442623,
+          "n": 2928
+        }
+      },
+      "dense": {
+        "hit@1": {
+          "value": 0.2342896174863388,
+          "low": 0.2189122267759563,
+          "high": 0.2503415300546448,
+          "n": 2928
+        },
+        "hit@3": {
+          "value": 0.40710382513661203,
+          "low": 0.38900273224043713,
+          "high": 0.4248719262295082,
+          "n": 2928
+        },
+        "hit@5": {
+          "value": 0.524931693989071,
+          "low": 0.5075051229508196,
+          "high": 0.5440573770491803,
+          "n": 2928
+        },
+        "hit@10": {
+          "value": 0.7479508196721312,
+          "low": 0.7318989071038251,
+          "high": 0.7636612021857924,
+          "n": 2928
+        },
+        "mrr": {
+          "value": 0.3782732432952963,
+          "low": 0.3644454932236693,
+          "high": 0.3920271833398034,
+          "n": 2928
+        },
+        "condition@1": {
+          "value": 0.19364754098360656,
+          "low": 0.17862021857923496,
+          "high": 0.20935792349726776,
+          "n": 2928
+        },
+        "condition@3": {
+          "value": 0.3756830601092896,
+          "low": 0.3579149590163935,
+          "high": 0.39310963114754094,
+          "n": 2928
+        },
+        "condition@5": {
+          "value": 0.537568306010929,
+          "low": 0.5191256830601093,
+          "high": 0.557035519125683,
+          "n": 2928
+        }
+      },
+      "hybrid": {
+        "hit@1": {
+          "value": 0.25443989071038253,
+          "low": 0.2383879781420765,
+          "high": 0.27117486338797814,
+          "n": 2928
+        },
+        "hit@3": {
+          "value": 0.5529371584699454,
+          "low": 0.5351775956284153,
+          "high": 0.5710382513661202,
+          "n": 2928
+        },
+        "hit@5": {
+          "value": 0.6693989071038251,
+          "low": 0.6526468579234973,
+          "high": 0.6864754098360656,
+          "n": 2928
+        },
+        "hit@10": {
+          "value": 0.8084016393442623,
+          "low": 0.7947318989071038,
+          "high": 0.821729849726776,
+          "n": 2928
+        },
+        "mrr": {
+          "value": 0.43849551837462347,
+          "low": 0.42515669215222024,
+          "high": 0.4519279944741886,
+          "n": 2928
+        },
+        "condition@1": {
+          "value": 0.21789617486338797,
+          "low": 0.2028688524590164,
+          "high": 0.23326502732240437,
+          "n": 2928
+        },
+        "condition@3": {
+          "value": 0.48668032786885246,
+          "low": 0.46959528688524593,
+          "high": 0.5058060109289617,
+          "n": 2928
+        },
+        "condition@5": {
+          "value": 0.6796448087431693,
+          "low": 0.6639344262295082,
+          "high": 0.6963883196721312,
+          "n": 2928
+        }
+      }
+    },
+    "support": {
+      "bm25": {
+        "true_support": {
+          "value": 0.6883333333333334,
+          "low": 0.6716583333333334,
+          "high": 0.7053416666666666,
+          "n": 3000
+        },
+        "wrong_support": {
+          "value": 0.47433333333333333,
+          "low": 0.45665833333333333,
+          "high": 0.49233333333333335,
+          "n": 3000
+        }
+      },
+      "dense": {
+        "true_support": {
+          "value": 0.7773333333333333,
+          "low": 0.7623333333333333,
+          "high": 0.7926666666666666,
+          "n": 3000
+        },
+        "wrong_support": {
+          "value": 0.433,
+          "low": 0.4146666666666667,
+          "high": 0.45,
+          "n": 3000
+        }
+      },
+      "hybrid": {
+        "true_support": {
+          "value": 0.805,
+          "low": 0.7913333333333333,
+          "high": 0.8196833333333333,
+          "n": 3000
+        },
+        "wrong_support": {
+          "value": 0.4816666666666667,
+          "low": 0.46366666666666667,
+          "high": 0.49800833333333333,
+          "n": 3000
+        }
+      }
+    },
+    "max_rank_grid": [
+      {
+        "max_rank": 1,
+        "true_support": 0.21266666666666667,
+        "wrong_support": 0.10833333333333334,
+        "youden": 0.10433333333333333
+      },
+      {
+        "max_rank": 2,
+        "true_support": 0.38066666666666665,
+        "wrong_support": 0.177,
+        "youden": 0.20366666666666666
+      },
+      {
+        "max_rank": 3,
+        "true_support": 0.475,
+        "wrong_support": 0.248,
+        "youden": 0.22699999999999998
+      },
+      {
+        "max_rank": 5,
+        "true_support": 0.6633333333333333,
+        "wrong_support": 0.36966666666666664,
+        "youden": 0.2936666666666667
+      },
+      {
+        "max_rank": 8,
+        "true_support": 0.7606666666666667,
+        "wrong_support": 0.44133333333333336,
+        "youden": 0.31933333333333336
+      },
+      {
+        "max_rank": 10,
+        "true_support": 0.805,
+        "wrong_support": 0.4816666666666667,
+        "youden": 0.32333333333333336
+      }
+    ],
+    "true_condition_outcome": {
+      "supported": 0.805,
+      "weak": 0.171,
+      "no_source": 0.024
+    },
+    "tier_share_top3": {
+      "medlineplus": 0.6239782016348774,
+      "pmc": 0.3760217983651226
+    }
+  },
+  "per_condition": {
+    "Acute COPD exacerbation / infection": {
+      "medlineplus_topics": [
+        "COPD (specific)"
+      ],
+      "pmc_articles": 1,
+      "chunks": {
+        "medlineplus": 10,
+        "pmc": 28
+      },
+      "n_test": 61,
+      "true_support": 1.0,
+      "median_rank": 1.0,
+      "n_as_wrong": 40,
+      "wrong_support": 0.875
+    },
+    "Acute dystonic reactions": {
+      "medlineplus_topics": [],
+      "pmc_articles": 2,
+      "chunks": {
+        "pmc": 65
+      },
+      "n_test": 80,
+      "true_support": 0.8125,
+      "median_rank": 6.0,
+      "n_as_wrong": 30,
+      "wrong_support": 0.5666666666666667
+    },
+    "Acute laryngitis": {
+      "medlineplus_topics": [
+        "Throat Disorders (mentions)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 1
+      },
+      "n_test": 72,
+      "true_support": 0.8611111111111112,
+      "median_rank": 1.5,
+      "n_as_wrong": 12,
+      "wrong_support": 0.5833333333333334
+    },
+    "Acute otitis media": {
+      "medlineplus_topics": [
+        "Ear Infections (specific)"
+      ],
+      "pmc_articles": 2,
+      "chunks": {
+        "medlineplus": 2,
+        "pmc": 57
+      },
+      "n_test": 74,
+      "true_support": 1.0,
+      "median_rank": 4.0,
+      "n_as_wrong": 6,
+      "wrong_support": 0.0
+    },
+    "Acute pulmonary edema": {
+      "medlineplus_topics": [],
+      "pmc_articles": 1,
+      "chunks": {
+        "pmc": 47
+      },
+      "n_test": 67,
+      "true_support": 0.0,
+      "median_rank": 19.0,
+      "n_as_wrong": 47,
+      "wrong_support": 0.0
+    },
+    "Acute rhinosinusitis": {
+      "medlineplus_topics": [
+        "Sinusitis (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 2
+      },
+      "n_test": 33,
+      "true_support": 1.0,
+      "median_rank": 1.0,
+      "n_as_wrong": 24,
+      "wrong_support": 0.9166666666666666
+    },
+    "Allergic sinusitis": {
+      "medlineplus_topics": [
+        "Hay Fever (specific)",
+        "Sinusitis (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 3
+      },
+      "n_test": 49,
+      "true_support": 1.0,
+      "median_rank": 2.0,
+      "n_as_wrong": 5,
+      "wrong_support": 0.2
+    },
+    "Anaphylaxis": {
+      "medlineplus_topics": [
+        "Anaphylaxis (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 1
+      },
+      "n_test": 77,
+      "true_support": 0.961038961038961,
+      "median_rank": 1.0,
+      "n_as_wrong": 81,
+      "wrong_support": 0.2962962962962963
+    },
+    "Anemia": {
+      "medlineplus_topics": [
+        "Anemia (specific)"
+      ],
+      "pmc_articles": 2,
+      "chunks": {
+        "medlineplus": 2,
+        "pmc": 93
+      },
+      "n_test": 138,
+      "true_support": 0.9637681159420289,
+      "median_rank": 4.0,
+      "n_as_wrong": 79,
+      "wrong_support": 0.20253164556962025
+    },
+    "Atrial fibrillation": {
+      "medlineplus_topics": [
+        "Atrial Fibrillation (specific)"
+      ],
+      "pmc_articles": 1,
+      "chunks": {
+        "medlineplus": 9,
+        "pmc": 31
+      },
+      "n_test": 58,
+      "true_support": 1.0,
+      "median_rank": 1.5,
+      "n_as_wrong": 76,
+      "wrong_support": 0.2631578947368421
+    },
+    "Boerhaave": {
+      "medlineplus_topics": [],
+      "pmc_articles": 2,
+      "chunks": {
+        "pmc": 97
+      },
+      "n_test": 43,
+      "true_support": 1.0,
+      "median_rank": 2.0,
+      "n_as_wrong": 24,
+      "wrong_support": 0.875
+    },
+    "Bronchiectasis": {
+      "medlineplus_topics": [
+        "Bronchial Disorders (mentions)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 1
+      },
+      "n_test": 63,
+      "true_support": 0.0,
+      "median_rank": 16.0,
+      "n_as_wrong": 8,
+      "wrong_support": 0.0
+    },
+    "Bronchiolitis": {
+      "medlineplus_topics": [
+        "Respiratory Syncytial Virus Infections (mentions)",
+        "Bronchial Disorders (mentions)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 10
+      },
+      "n_test": 0,
+      "true_support": null,
+      "median_rank": null,
+      "n_as_wrong": 3,
+      "wrong_support": 0.3333333333333333
+    },
+    "Bronchitis": {
+      "medlineplus_topics": [
+        "Acute Bronchitis (specific)",
+        "Chronic Bronchitis (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 11
+      },
+      "n_test": 75,
+      "true_support": 0.8266666666666667,
+      "median_rank": 4.0,
+      "n_as_wrong": 723,
+      "wrong_support": 0.334716459197787
+    },
+    "Bronchospasm / acute asthma exacerbation": {
+      "medlineplus_topics": [
+        "Asthma (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 7
+      },
+      "n_test": 45,
+      "true_support": 1.0,
+      "median_rank": 2.0,
+      "n_as_wrong": 21,
+      "wrong_support": 0.5714285714285714
+    },
+    "Chagas": {
+      "medlineplus_topics": [
+        "Chagas Disease (specific)"
+      ],
+      "pmc_articles": 2,
+      "chunks": {
+        "medlineplus": 7,
+        "pmc": 617
+      },
+      "n_test": 30,
+      "true_support": 0.0,
+      "median_rank": 27.0,
+      "n_as_wrong": 145,
+      "wrong_support": 0.0
+    },
+    "Chronic rhinosinusitis": {
+      "medlineplus_topics": [
+        "Sinusitis (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 2
+      },
+      "n_test": 59,
+      "true_support": 1.0,
+      "median_rank": 3.0,
+      "n_as_wrong": 13,
+      "wrong_support": 0.8461538461538461
+    },
+    "Cluster headache": {
+      "medlineplus_topics": [
+        "Headache (mentions)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 2
+      },
+      "n_test": 76,
+      "true_support": 1.0,
+      "median_rank": 4.0,
+      "n_as_wrong": 55,
+      "wrong_support": 0.9272727272727272
+    },
+    "Croup": {
+      "medlineplus_topics": [
+        "Croup (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 1
+      },
+      "n_test": 0,
+      "true_support": null,
+      "median_rank": null,
+      "n_as_wrong": 3,
+      "wrong_support": 0.3333333333333333
+    },
+    "Ebola": {
+      "medlineplus_topics": [
+        "Ebola (specific)"
+      ],
+      "pmc_articles": 1,
+      "chunks": {
+        "medlineplus": 6,
+        "pmc": 30
+      },
+      "n_test": 1,
+      "true_support": 0.0,
+      "median_rank": 15.0,
+      "n_as_wrong": 12,
+      "wrong_support": 0.0
+    },
+    "Epiglottitis": {
+      "medlineplus_topics": [],
+      "pmc_articles": 1,
+      "chunks": {
+        "pmc": 28
+      },
+      "n_test": 44,
+      "true_support": 0.6590909090909091,
+      "median_rank": 9.0,
+      "n_as_wrong": 3,
+      "wrong_support": 0.0
+    },
+    "GERD": {
+      "medlineplus_topics": [
+        "GERD (specific)",
+        "Heartburn (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 7
+      },
+      "n_test": 88,
+      "true_support": 1.0,
+      "median_rank": 1.0,
+      "n_as_wrong": 31,
+      "wrong_support": 0.3870967741935484
+    },
+    "Guillain-Barr\u00e9 syndrome": {
+      "medlineplus_topics": [
+        "Guillain-Barre Syndrome (specific)"
+      ],
+      "pmc_articles": 1,
+      "chunks": {
+        "medlineplus": 1,
+        "pmc": 44
+      },
+      "n_test": 49,
+      "true_support": 1.0,
+      "median_rank": 2.0,
+      "n_as_wrong": 57,
+      "wrong_support": 0.543859649122807
+    },
+    "HIV (initial infection)": {
+      "medlineplus_topics": [
+        "HIV (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 8
+      },
+      "n_test": 87,
+      "true_support": 0.8275862068965517,
+      "median_rank": 3.0,
+      "n_as_wrong": 52,
+      "wrong_support": 0.17307692307692307
+    },
+    "Influenza": {
+      "medlineplus_topics": [
+        "Flu (specific)"
+      ],
+      "pmc_articles": 1,
+      "chunks": {
+        "medlineplus": 7,
+        "pmc": 13
+      },
+      "n_test": 69,
+      "true_support": 0.5362318840579711,
+      "median_rank": 10.0,
+      "n_as_wrong": 94,
+      "wrong_support": 0.7446808510638298
+    },
+    "Inguinal hernia": {
+      "medlineplus_topics": [
+        "Hernia (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 1
+      },
+      "n_test": 59,
+      "true_support": 1.0,
+      "median_rank": 2.0,
+      "n_as_wrong": 2,
+      "wrong_support": 0.0
+    },
+    "Larygospasm": {
+      "medlineplus_topics": [],
+      "pmc_articles": 1,
+      "chunks": {
+        "pmc": 4
+      },
+      "n_test": 17,
+      "true_support": 0.0,
+      "median_rank": 20.0,
+      "n_as_wrong": 8,
+      "wrong_support": 0.0
+    },
+    "Localized edema": {
+      "medlineplus_topics": [
+        "Edema (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 1
+      },
+      "n_test": 76,
+      "true_support": 1.0,
+      "median_rank": 1.0,
+      "n_as_wrong": 38,
+      "wrong_support": 0.42105263157894735
+    },
+    "Myasthenia gravis": {
+      "medlineplus_topics": [
+        "Myasthenia Gravis (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 8
+      },
+      "n_test": 48,
+      "true_support": 1.0,
+      "median_rank": 1.0,
+      "n_as_wrong": 55,
+      "wrong_support": 0.8727272727272727
+    },
+    "Myocarditis": {
+      "medlineplus_topics": [],
+      "pmc_articles": 0,
+      "chunks": {},
+      "n_test": 29,
+      "true_support": 0.0,
+      "median_rank": Infinity,
+      "n_as_wrong": 21,
+      "wrong_support": 0.0
+    },
+    "PSVT": {
+      "medlineplus_topics": [],
+      "pmc_articles": 0,
+      "chunks": {},
+      "n_test": 43,
+      "true_support": 0.0,
+      "median_rank": Infinity,
+      "n_as_wrong": 102,
+      "wrong_support": 0.0
+    },
+    "Pancreatic neoplasm": {
+      "medlineplus_topics": [
+        "Pancreatic Cancer (specific)"
+      ],
+      "pmc_articles": 2,
+      "chunks": {
+        "medlineplus": 2,
+        "pmc": 112
+      },
+      "n_test": 82,
+      "true_support": 0.5,
+      "median_rank": 10.5,
+      "n_as_wrong": 20,
+      "wrong_support": 0.1
+    },
+    "Panic attack": {
+      "medlineplus_topics": [
+        "Panic Disorder (specific)"
+      ],
+      "pmc_articles": 2,
+      "chunks": {
+        "medlineplus": 7,
+        "pmc": 77
+      },
+      "n_test": 78,
+      "true_support": 0.9743589743589743,
+      "median_rank": 2.5,
+      "n_as_wrong": 60,
+      "wrong_support": 0.4166666666666667
+    },
+    "Pericarditis": {
+      "medlineplus_topics": [
+        "Pericardial Disorders (specific)"
+      ],
+      "pmc_articles": 1,
+      "chunks": {
+        "medlineplus": 1,
+        "pmc": 13
+      },
+      "n_test": 84,
+      "true_support": 0.8452380952380952,
+      "median_rank": 5.0,
+      "n_as_wrong": 22,
+      "wrong_support": 0.36363636363636365
+    },
+    "Pneumonia": {
+      "medlineplus_topics": [
+        "Pneumonia (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 10
+      },
+      "n_test": 79,
+      "true_support": 0.6329113924050633,
+      "median_rank": 8.0,
+      "n_as_wrong": 41,
+      "wrong_support": 0.4878048780487805
+    },
+    "Possible NSTEMI / STEMI": {
+      "medlineplus_topics": [
+        "Heart Attack (specific)"
+      ],
+      "pmc_articles": 2,
+      "chunks": {
+        "medlineplus": 8,
+        "pmc": 65
+      },
+      "n_test": 80,
+      "true_support": 1.0,
+      "median_rank": 1.0,
+      "n_as_wrong": 400,
+      "wrong_support": 0.66
+    },
+    "Pulmonary embolism": {
+      "medlineplus_topics": [
+        "Pulmonary Embolism (specific)"
+      ],
+      "pmc_articles": 2,
+      "chunks": {
+        "medlineplus": 8,
+        "pmc": 62
+      },
+      "n_test": 65,
+      "true_support": 0.9692307692307692,
+      "median_rank": 2.0,
+      "n_as_wrong": 144,
+      "wrong_support": 0.8819444444444444
+    },
+    "Pulmonary neoplasm": {
+      "medlineplus_topics": [
+        "Lung Cancer (specific)"
+      ],
+      "pmc_articles": 2,
+      "chunks": {
+        "medlineplus": 8,
+        "pmc": 91
+      },
+      "n_test": 63,
+      "true_support": 1.0,
+      "median_rank": 2.0,
+      "n_as_wrong": 45,
+      "wrong_support": 0.7555555555555555
+    },
+    "SLE": {
+      "medlineplus_topics": [
+        "Lupus (specific)"
+      ],
+      "pmc_articles": 2,
+      "chunks": {
+        "medlineplus": 10,
+        "pmc": 66
+      },
+      "n_test": 34,
+      "true_support": 0.7647058823529411,
+      "median_rank": 6.0,
+      "n_as_wrong": 20,
+      "wrong_support": 0.15
+    },
+    "Sarcoidosis": {
+      "medlineplus_topics": [
+        "Sarcoidosis (specific)"
+      ],
+      "pmc_articles": 2,
+      "chunks": {
+        "medlineplus": 8,
+        "pmc": 151
+      },
+      "n_test": 77,
+      "true_support": 0.7012987012987013,
+      "median_rank": 3.0,
+      "n_as_wrong": 3,
+      "wrong_support": 0.6666666666666666
+    },
+    "Scombroid food poisoning": {
+      "medlineplus_topics": [],
+      "pmc_articles": 3,
+      "chunks": {
+        "pmc": 70
+      },
+      "n_test": 51,
+      "true_support": 0.45098039215686275,
+      "median_rank": 11.0,
+      "n_as_wrong": 13,
+      "wrong_support": 0.23076923076923078
+    },
+    "Spontaneous pneumothorax": {
+      "medlineplus_topics": [
+        "Collapsed Lung (specific)"
+      ],
+      "pmc_articles": 2,
+      "chunks": {
+        "medlineplus": 1,
+        "pmc": 39
+      },
+      "n_test": 30,
+      "true_support": 0.6666666666666666,
+      "median_rank": 8.0,
+      "n_as_wrong": 48,
+      "wrong_support": 0.75
+    },
+    "Spontaneous rib fracture": {
+      "medlineplus_topics": [],
+      "pmc_articles": 1,
+      "chunks": {
+        "pmc": 26
+      },
+      "n_test": 26,
+      "true_support": 0.6923076923076923,
+      "median_rank": 5.0,
+      "n_as_wrong": 5,
+      "wrong_support": 0.0
+    },
+    "Stable angina": {
+      "medlineplus_topics": [
+        "Angina (specific)"
+      ],
+      "pmc_articles": 2,
+      "chunks": {
+        "medlineplus": 2,
+        "pmc": 65
+      },
+      "n_test": 50,
+      "true_support": 0.98,
+      "median_rank": 2.0,
+      "n_as_wrong": 8,
+      "wrong_support": 0.875
+    },
+    "Tuberculosis": {
+      "medlineplus_topics": [
+        "Tuberculosis (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 9
+      },
+      "n_test": 30,
+      "true_support": 0.8,
+      "median_rank": 6.0,
+      "n_as_wrong": 34,
+      "wrong_support": 0.7941176470588235
+    },
+    "URTI": {
+      "medlineplus_topics": [
+        "Common Cold (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 6
+      },
+      "n_test": 172,
+      "true_support": 0.9186046511627907,
+      "median_rank": 5.0,
+      "n_as_wrong": 117,
+      "wrong_support": 0.8632478632478633
+    },
+    "Unstable angina": {
+      "medlineplus_topics": [
+        "Angina (specific)"
+      ],
+      "pmc_articles": 2,
+      "chunks": {
+        "medlineplus": 2,
+        "pmc": 65
+      },
+      "n_test": 71,
+      "true_support": 0.9859154929577465,
+      "median_rank": 3.0,
+      "n_as_wrong": 122,
+      "wrong_support": 0.9426229508196722
+    },
+    "Viral pharyngitis": {
+      "medlineplus_topics": [
+        "Sore Throat (specific)"
+      ],
+      "pmc_articles": 0,
+      "chunks": {
+        "medlineplus": 1
+      },
+      "n_test": 203,
+      "true_support": 0.7980295566502463,
+      "median_rank": 5.0,
+      "n_as_wrong": 25,
+      "wrong_support": 0.12
+    },
+    "Whooping cough": {
+      "medlineplus_topics": [
+        "Whooping Cough (specific)"
+      ],
+      "pmc_articles": 2,
+      "chunks": {
+        "medlineplus": 7,
+        "pmc": 65
+      },
+      "n_test": 15,
+      "true_support": 1.0,
+      "median_rank": 1.0,
+      "n_as_wrong": 3,
+      "wrong_support": 0.3333333333333333
+    }
+  },
+  "examples": [
+    {
+      "condition": "Atrial fibrillation",
+      "query": "experiencing shortness of breath or difficulty breathing in a significant way; feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations; feel your heart is beating very irregularly or in a disorganized pattern; symptoms that are increased with physical exertion but alleviated with rest",
+      "status": "supported",
+      "rank": 1,
+      "passages": [
+        {
+          "source": "medlineplus",
+          "title": "Atrial Fibrillation",
+          "section": "What are the symptoms of atrial fibrillation (AFib)?",
+          "excerpt": "Some people who have AFib don't have any symptoms and don't know they have it. If you do have symptoms, you may only notice them once in a while. Or you may have symptoms that are more frequent. And in some cases, the symptoms might ...",
+          "attribution": "Source: MedlinePlus, National Library of Medicine."
+        },
+        {
+          "source": "medlineplus",
+          "title": "Atrial Fibrillation",
+          "section": "What is atrial fibrillation (AFib)?",
+          "excerpt": "Atrial fibrillation, also known as AFib or AF, is one of the most common types of arrhythmias . Arrhythmias are problems with the rate or rhythm of your heartbeat. They can cause your heart to beat too slowly, too fast, or in an irregular way. ...",
+          "attribution": "Source: MedlinePlus, National Library of Medicine."
+        }
+      ]
+    },
+    {
+      "condition": "Acute otitis media",
+      "query": "pain somewhere, related to your reason for consulting; more irritable or has your mood been very unstable recently; nasal congestion or a clear runny nose; a cough; characterize your pain:: sensitive, sharp; feel pain somewhere: ear(R), ear(L)",
+      "status": "supported",
+      "rank": 5,
+      "passages": [
+        {
+          "source": "medlineplus",
+          "title": "Ear Infections",
+          "section": "Overview",
+          "excerpt": "Ear infections are the most common reason parents bring their child to a doctor. Three out of four children will have at least one ear infection by their third birthday. Adults can also get ear infections, but they are less common. The infection usually affects ...",
+          "attribution": "Source: MedlinePlus, National Library of Medicine."
+        },
+        {
+          "source": "medlineplus",
+          "title": "Ear Infections",
+          "section": "Overview",
+          "excerpt": "Children who get infections often may need surgery to place small tubes inside their ears. The tubes relieve pressure in the ears so that the child can hear again. NIH: National Institute on Deafness and Other Communication Disorders ...",
+          "attribution": "Source: MedlinePlus, National Library of Medicine."
+        }
+      ]
+    },
+    {
+      "condition": "Allergic sinusitis",
+      "query": "nose or the back of your throat itchy; severe itching in one or both eyes; nasal congestion or a clear runny nose; a cough",
+      "status": "supported",
+      "rank": 2,
+      "passages": [
+        {
+          "source": "medlineplus",
+          "title": "Sinusitis",
+          "section": "Overview",
+          "excerpt": "Symptoms of sinusitis can include fever, weakness, fatigue, cough, and congestion. There may also be mucus drainage in the back of the throat, called postnasal drip. Your health care professional diagnoses sinusitis based on your symptoms and an examination of your nose and face. You ...",
+          "attribution": "Source: MedlinePlus, National Library of Medicine."
+        },
+        {
+          "source": "medlineplus",
+          "title": "Hay Fever",
+          "section": "Overview",
+          "excerpt": "Each spring, summer, and fall, trees, weeds, and grasses release tiny pollen grains into the air. Some of the pollen ends up in your nose and throat. This can trigger a type of allergy called hay fever. Symptoms can include: - Sneezing, often with a ...",
+          "attribution": "Source: MedlinePlus, National Library of Medicine."
+        }
+      ]
+    },
+    {
+      "condition": "PSVT",
+      "query": "pain somewhere, related to your reason for consulting; feel slightly dizzy or lightheaded; feel lightheaded and dizzy or do you feel like you are about to faint; feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations; characterize your pain:: haunting, burning; feel pain somewhere: temple(R)",
+      "status": "no_source",
+      "rank": null,
+      "passages": []
+    }
+  ],
+  "evaluation_provenance": {
+    "git": {
+      "commit": "f6fb9b4a89a3a48a1cfb32bbd89316606f48b1ad",
+      "dirty": false
+    },
+    "config_sha256": "d02859011d298ff304e54ffa35c72723e319b8727fb127ce0611d5e4761e195a",
+    "data_lock_sha256": "6ba86d73cf9f355b8e4b9c61bbce8b280b22cb079a19caa8cb95f6350ad89b7b",
+    "synthetic_data": false,
+    "python": "3.13.18",
+    "packages": {
+      "numpy": "2.5.5",
+      "lightgbm": "4.7.0",
+      "pydantic": "2.14.4",
+      "matplotlib": "3.11.2"
+    }
+  }
+}

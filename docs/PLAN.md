@@ -61,8 +61,10 @@ Living document. Each phase ends with working code, tests and a note in `docs/pr
 - Clinician review of `knowledge/conditions.yaml` and `rules/` (strongly recommended before
   any result is called "safe").
 - Hardware for local LLM (decides model size in Phase 5).
-- Corpus gaps: myocarditis and PSVT have no admitted source, several conditions only broad
-  MedlinePlus pages. More CC BY reviews (or WHO material) could close them (Phase 4).
+- Corpus gaps (measured in Phase 4): 7 conditions are never supported: myocarditis and PSVT
+  (no source), acute pulmonary edema, laryngospasm, bronchiectasis, Ebola, and Chagas (only a
+  guideline on *chronic* cardiomyopathy, while DDXPlus patients have acute symptoms). More CC BY
+  or public-domain sources (e.g. WHO, CDC) could close them; they are re-checked by `make corpus`.
 - ~~Verify India crisis-line numbers~~ Done in Phase 1 (112, 108, Tele-MANAS 14416).
 - Check the 11 `unverified` rule sources in `rules/red_flags.v1.yaml` (nhs.uk / NICE were not
   reachable from the build environment).
