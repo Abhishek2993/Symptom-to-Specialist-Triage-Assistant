@@ -1,0 +1,35 @@
+# Phase 5 evaluation (make eval-llm). Needs `make data`, `make train`, `make corpus` and a local
+# Ollama server with the model below (see docs/progress/PHASE_5.md, "Reproducing").
+# Protocol: docs/EVALUATION.md section 3c. Fixed before the test run.
+name: phase5
+seed: 20261211
+pipeline_config: configs/phase2.yaml   # models, data, red flags, questionnaire (Phase 3 sample)
+corpus_dir: data/corpus
+report_dir: eval/reports/phase5
+cache_dir: data/cache/llm             # evaluation only: synthetic patients, never app traffic
+classifier: lightgbm
+embedding_model: BAAI/bge-small-en-v1.5
+retrieval_method: hybrid               # chosen on validation in Phase 4
+max_rank: 10                           # chosen on validation in Phase 4
+passages: 3
+llm:
+  provider: ollama
+  model: triage-qwen3-4b
+  endpoint: http://127.0.0.1:11434
+  num_ctx: 4096
+  think: false
+  seed: 0
+  timeout_seconds: 600
+model_source:                          # documents the weights behind the Ollama model name
+  gguf: Qwen/Qwen3-4B-GGUF/Qwen3-4B-Q4_K_M.gguf
+  sha256: 7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5
+  licence: Apache-2.0
+nli_repo: cross-encoder/nli-deberta-v3-small
+nli_revision: fa2804872c3b4bd748f38c0185cc85775361e735
+entailment_threshold: 0.5
+n_patients: 300                        # seeded subsample of the 3,000 Phase 3 test patients
+max_questions: 12
+max_candidates: 4
+min_probability: 0.05
+annotation_sentences: 100
+bootstrap_resamples: 1000

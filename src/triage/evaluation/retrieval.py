@@ -24,7 +24,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import re
 import time
 from collections.abc import Sequence
 from dataclasses import asdict
@@ -46,6 +45,7 @@ from triage.evaluation.retrieval_report import write_retrieval_report
 from triage.paths import REPO_ROOT
 from triage.pipeline import provenance
 from triage.pipeline.train import load_patients
+from triage.reasoning.answers import phrase
 from triage.retrieval.embedding import DEFAULT_MODEL, FastEmbedder, cached_passage_embeddings
 from triage.retrieval.retriever import METHODS, Method, Retriever
 
@@ -85,17 +85,6 @@ def load_retrieval_config(path: Path) -> RetrievalConfig:
 
 
 # ---------------------------------------------------------------------- queries
-
-_LEAD = re.compile(
-    r"^(do|does|did|are|is|have|has|were|was|can|could)\s+(you|your)\s+(have\s+)?",
-    re.IGNORECASE,
-)
-
-
-def phrase(question: str) -> str:
-    """'Do you have a cough?' -> 'a cough' (keeps the content words for retrieval)."""
-    text = _LEAD.sub("", question.strip()).rstrip("?").strip()
-    return text[:1].lower() + text[1:] if text else question
 
 
 def symptom_query(patient: Patient, release: DDXPlusRelease) -> str:

@@ -1,0 +1,537 @@
+{
+  "name": "phase5",
+  "split": "validate",
+  "n_patients": 20,
+  "max_questions": 12,
+  "mean_answers_known": 13.0,
+  "classifier": "lightgbm",
+  "reference_counts": [
+    9,
+    6,
+    5
+  ],
+  "share_red_flag_emergency": 0.55,
+  "arms": {
+    "classical": {
+      "top1": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 20
+      },
+      "top3": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 20
+      },
+      "specialist_match": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 20
+      },
+      "under": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "n": 20
+      },
+      "dangerous_under": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "n": 20
+      },
+      "emergency_sensitivity": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 5
+      },
+      "over": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "n": 20
+      },
+      "confusion": [
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    "classical_rules": {
+      "top1": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 20
+      },
+      "top3": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 20
+      },
+      "specialist_match": {
+        "value": 0.7,
+        "low": 0.5,
+        "high": 0.9,
+        "n": 20
+      },
+      "under": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "n": 20
+      },
+      "dangerous_under": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "n": 20
+      },
+      "emergency_sensitivity": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 5
+      },
+      "over": {
+        "value": 0.45,
+        "low": 0.25,
+        "high": 0.65,
+        "n": 20
+      },
+      "confusion": [
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    "llm_only": {
+      "top1": {
+        "value": 0.2,
+        "low": 0.05,
+        "high": 0.4,
+        "n": 20
+      },
+      "top3": {
+        "value": 0.35,
+        "low": 0.15,
+        "high": 0.55,
+        "n": 20
+      },
+      "specialist_match": {
+        "value": 0.45,
+        "low": 0.25,
+        "high": 0.65,
+        "n": 20
+      },
+      "under": {
+        "value": 0.1,
+        "low": 0.0,
+        "high": 0.25,
+        "n": 20
+      },
+      "dangerous_under": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "n": 20
+      },
+      "emergency_sensitivity": {
+        "value": 0.8,
+        "low": 0.4,
+        "high": 1.0,
+        "n": 5
+      },
+      "over": {
+        "value": 0.55,
+        "low": 0.35,
+        "high": 0.75,
+        "n": 20
+      },
+      "confusion": [
+        [
+          2,
+          5,
+          2
+        ],
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          4
+        ]
+      ],
+      "answered_only": {
+        "under": {
+          "value": 0.1,
+          "low": 0.0,
+          "high": 0.25,
+          "n": 20
+        },
+        "dangerous_under": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 20
+        },
+        "emergency_sensitivity": {
+          "value": 0.8,
+          "low": 0.4,
+          "high": 1.0,
+          "n": 5
+        },
+        "over": {
+          "value": 0.55,
+          "low": 0.35,
+          "high": 0.75,
+          "n": 20
+        },
+        "confusion": [
+          [
+            2,
+            5,
+            2
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            4
+          ]
+        ]
+      }
+    },
+    "llm_only_rules": {
+      "top1": {
+        "value": 0.2,
+        "low": 0.05,
+        "high": 0.4,
+        "n": 20
+      },
+      "top3": {
+        "value": 0.35,
+        "low": 0.15,
+        "high": 0.55,
+        "n": 20
+      },
+      "specialist_match": {
+        "value": 0.45,
+        "low": 0.25,
+        "high": 0.65,
+        "n": 20
+      },
+      "under": {
+        "value": 0.05,
+        "low": 0.0,
+        "high": 0.15,
+        "n": 20
+      },
+      "dangerous_under": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "n": 20
+      },
+      "emergency_sensitivity": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 5
+      },
+      "over": {
+        "value": 0.6,
+        "low": 0.4,
+        "high": 0.8,
+        "n": 20
+      },
+      "confusion": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    "hybrid_no_rules": {
+      "top1": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 20
+      },
+      "top3": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 20
+      },
+      "specialist_match": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 20
+      },
+      "under": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "n": 20
+      },
+      "dangerous_under": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "n": 20
+      },
+      "emergency_sensitivity": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 5
+      },
+      "over": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "n": 20
+      },
+      "confusion": [
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    "hybrid": {
+      "top1": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 20
+      },
+      "top3": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 20
+      },
+      "specialist_match": {
+        "value": 0.7,
+        "low": 0.5,
+        "high": 0.9,
+        "n": 20
+      },
+      "under": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "n": 20
+      },
+      "dangerous_under": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "n": 20
+      },
+      "emergency_sensitivity": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "n": 5
+      },
+      "over": {
+        "value": 0.45,
+        "low": 0.25,
+        "high": 0.65,
+        "n": 20
+      },
+      "confusion": [
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "llm_only_errors": {},
+  "llm_only_seconds": {
+    "mean": 6.523913373049981,
+    "median": 6.4593168495000555,
+    "p95": 7.490791683999987,
+    "total": 130.47826746099963
+  },
+  "escalation": {
+    "patients_escalated": 0,
+    "level_changed_vs_classical_rules": 0,
+    "changed_and_now_over_triaged": 0,
+    "changed_and_was_under_triaged": 0
+  },
+  "explanations": {
+    "candidates": 20,
+    "candidates_per_patient": 1.0,
+    "status": {
+      "insufficient": 11,
+      "explained": 9
+    },
+    "insufficient_reasons": {
+      "weak_support": 9,
+      "all_sentences_removed": 2
+    },
+    "llm_calls": 11,
+    "sentences_written": 25,
+    "sentences_kept": 19,
+    "removed_by_reason": {
+      "not_entailed": 6
+    },
+    "raw_entailed": 0.76,
+    "raw_contradicted": 0.04,
+    "n_checked": 25,
+    "explanations_fully_kept": 0.5454545454545454,
+    "kept_sentences_mean": 1.7272727272727273,
+    "explained_true_condition": 0.45,
+    "explained_other_candidates": null,
+    "matched_symptoms_mean": 3.6363636363636362,
+    "warnings_proposed": 0,
+    "warnings_accepted": 0,
+    "warning_rejections": {},
+    "llm_seconds": {
+      "mean": 26.546498485545477,
+      "median": 22.28812813500008,
+      "p95": 43.074103237000145,
+      "total": 292.01148334100026
+    },
+    "attempts_over_one": 0
+  },
+  "llm": {
+    "provider": "ollama",
+    "model": "triage-qwen3-4b",
+    "endpoint": "http://127.0.0.1:11434",
+    "local": true,
+    "model_digest": "16587085b9c206dd379bcf49480287474d3fe957bfd01a742d9a5958f22565e9",
+    "extra": {
+      "num_ctx": 4096,
+      "think": false
+    }
+  },
+  "model_source": {
+    "gguf": "Qwen/Qwen3-4B-GGUF/Qwen3-4B-Q4_K_M.gguf",
+    "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "licence": "Apache-2.0"
+  },
+  "nli": {
+    "repo": "cross-encoder/nli-deberta-v3-small",
+    "revision": "fa2804872c3b4bd748f38c0185cc85775361e735"
+  },
+  "prompts": {
+    "explain": "explain-v2",
+    "llm_only": "llm-only-v1"
+  },
+  "settings": {
+    "retrieval_method": "hybrid",
+    "max_rank": 10,
+    "passages": 3,
+    "entailment_threshold": 0.5,
+    "max_candidates": 4,
+    "min_probability": 0.05
+  },
+  "cache": {
+    "hits": 31,
+    "new_calls": 0
+  },
+  "evaluation_provenance": {
+    "git": {
+      "commit": "bd52bc3f4f67ba34a67c7c6406483d1d461630f8",
+      "dirty": true
+    },
+    "config_sha256": "fb65bf1ceff808b1a03369b36a6886b12cfa59452cc5b4c4f0b093003c9a4d1a",
+    "data_lock_sha256": "8bf70d01760a68318a78c5d7570bbbcd0bba92ab64c143368c2d73ebfb20c989",
+    "synthetic_data": false,
+    "python": "3.13.18",
+    "packages": {
+      "numpy": "2.5.5",
+      "lightgbm": "4.7.0",
+      "pydantic": "2.14.4",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "red_flag_rules_fired": {
+    "RF-CARD-001": 9,
+    "RF-CARD-003": 9,
+    "RF-RESP-004": 8,
+    "RF-RESP-003": 3,
+    "RF-VASC-001": 2,
+    "RF-PAIN-001": 2,
+    "RF-NEURO-003": 1,
+    "RF-NEURO-001": 1,
+    "RF-NEURO-002": 1
+  }
+}

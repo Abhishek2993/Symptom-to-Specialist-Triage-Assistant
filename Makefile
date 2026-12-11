@@ -2,7 +2,7 @@
 DATA_DIR ?= data/raw/ddxplus
 LOCK     ?= manifests/ddxplus_en.lock.json
 
-.PHONY: help setup lint format typecheck test check data data-lock data-report train eval eval-interactive corpus corpus-lock eval-retrieval smoke
+.PHONY: help setup lint format typecheck test check data data-lock data-report train eval eval-interactive corpus corpus-lock eval-retrieval eval-llm smoke
 
 help:  ## Show available targets
 	@grep -E '^[a-zA-Z_-]+:.*?## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-16s %s\n", $$1, $$2}'
@@ -52,6 +52,9 @@ corpus-lock:  ## Rebuild the corpus and rewrite manifests/corpus.lock.json (comm
 
 eval-retrieval:  ## Phase 4: retrieval and grounding-support evaluation -> eval/reports/phase4/
 	uv run python -m triage.evaluation.retrieval --config configs/phase4.yaml
+
+eval-llm:  ## Phase 5: LLM explanations, faithfulness, ablation -> eval/reports/phase5/ (needs Ollama)
+	uv run python -m triage.evaluation.llm_eval --config configs/phase5.yaml
 
 smoke:  ## End-to-end pipeline check on SYNTHETIC data -> data/smoke/ (not results)
 	uv run python -m triage.data.synthetic --out data/smoke/ddxplus --patients 4000

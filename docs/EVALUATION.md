@@ -1,6 +1,6 @@
 # Evaluation protocol
 
-**Version 0.2 (Phase 3).** This document fixes, in advance, how every reported number is
+**Version 0.4 (Phase 5).** This document fixes, in advance, how every reported number is
 produced, so that results cannot be shaped after seeing them. Changes are logged at the end.
 
 ## 1. Data splits and what touches them
@@ -107,6 +107,65 @@ config `configs/phase4.yaml`, `make eval-retrieval`.
 
 Not measured here: whether an explanation is faithful to its passages (Phase 5).
 
+## 3c. LLM explanations, faithfulness and the classical / LLM / hybrid ablation (Phase 5)
+
+Fixed before the test run, and committed before it. Implementation:
+`triage.evaluation.llm_eval`, config `configs/phase5.yaml`, `make eval-llm`. Design: ADR 0008.
+
+1. **Patients:** 300 test adults, a seeded subsample of the 3,000 Phase 3 patients. Each goes
+   through red-flag screening and the 12-question information-gain questionnaire with the
+   Phase 3 seeds, so the answers are identical to Phase 3's. The sample is small because every
+   patient costs about 35 s of local-LLM time on a CPU; the CIs show it.
+2. **Arms**, all on the same patients and the same answers:
+   - *classical*: LightGBM differential, risk-weighted urgency (Phase 2/3);
+   - *LLM only*: the LLM gets age, sex and the answers in DDXPlus's wording, and returns 3
+     conditions from the 49 and an urgency. An unusable answer counts as ROUTINE (the system
+     would give no urgency); results on usable answers only are reported as well;
+   - *hybrid*: classical differential and urgency, red flags, retrieval-grounded explanations,
+     and at most one level of LLM escalation, only from a warning sign quoted word for word
+     from a cited passage and confirmed by rule;
+   - each arm with and without the red-flag rules.
+   Metrics as in §4. Specialist for *LLM only*: emergency medicine at EMERGENCY, else the
+   primary specialist of the LLM's first condition.
+3. **Explanations:** for every patient (also those a red flag sends to the emergency
+   department, so that every condition is covered), the classifier's candidates with
+   probability ≥ 0.05, at most 4. Retrieval method and support cut-off are Phase 4's
+   validation choices (hybrid, top 10), applied unchanged; the query is the patient's
+   positive symptom answers known after 12 questions.
+4. **Faithfulness**, per sentence the LLM wrote:
+   - *automatic:* `cross-encoder/nli-deberta-v3-small` (pinned revision). A sentence is
+     *entailed* if P(entailment) ≥ 0.5 against some premise from its cited passages (the
+     passage, 3-sentence windows, list items with their intro, whole lists; each led by the
+     passage heading). A multi-sentence claim needs every sentence entailed, each checked
+     with the sentence before it as context. *Raw faithfulness* = share of sentences with a
+     valid citation that are entailed, before any sentence is removed.
+   - *human:* a blind random sample of 100 such sentences is exported to
+     `eval/reports/phase5/annotation/` (sentence + cited passages; the automatic verdict is in
+     a separate key file). Labels: supported / partial / unsupported. Reported when
+     annotated, with agreement (Cohen's kappa) against the automatic check. Until then the
+     report says it is pending.
+5. **Also reported:** what happened to every candidate (explained, insufficient because
+   sources do not match, insufficient because every sentence was removed, no source, LLM
+   failure); sentences removed per reason; verified warning signs and their effect on
+   triage; time per call; the model digest, weights checksum, prompt versions and cache use.
+6. **Model:** Qwen3-4B (Apache 2.0), Q4_K_M GGUF, via Ollama on the CPU, temperature 0, fixed
+   seed, thinking off. Chosen because it runs on an ordinary laptop; the user's own hardware
+   is unknown. Every call is cached by model digest and request, so the run is reproducible.
+
+**Disclosure (development on validation patients).** Prompts, guards and the NLI premise
+construction were developed on validation patients only (`--dev`, reports in
+`eval/reports/phase5/dev/`). Changes made in response:
+- prompt v1 → v2, after v1 copied the patient's own symptoms into statements about the
+  condition (raw faithfulness 27% on 10 validation patients);
+- the medicine filter narrowed to medicines named with an action ("take", "use"), so that
+  causes ("caused by certain drugs") are not removed;
+- NLI premises gained passage headings, list items with their intro, and whole lists;
+  multi-sentence claims are checked sentence by sentence, with context; "contradicted"
+  counts only sentences that are also not entailed.
+On 20 validation patients the final version had 76% raw faithfulness. No test patient was
+used before this section was committed. The entailment threshold (0.5) was fixed in advance
+and not tuned.
+
 ## 4. Metrics
 
 | Metric | Definition |
@@ -175,3 +234,5 @@ draft. Every report says so.
 - 0.2 (Phase 3): interactive evaluation (§3a) added before the official run.
 - 0.3 (Phase 4): retrieval evaluation (§3b) added before the official run; Semigran citation
   verified, comparison figures and the no-vignette-text rule added to §6.
+- 0.4 (Phase 5): LLM explanations, faithfulness and ablation (§3c) added before the test run,
+  with a disclosure of the development done on validation patients.
