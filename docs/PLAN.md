@@ -51,7 +51,7 @@ Living document. Each phase ends with working code, tests and a note in `docs/pr
 | 2 ✅ | Tri-state encoding + masking; naive Bayes and LightGBM; calibration; urgency policy; metrics with bootstrap CIs; Semigran vignettes encoded and frozen | `make eval` → report v0: top-1/3/5, ECE, urgency confusion, under/over-triage |
 | 3 ✅ | Expected-information-gain question selection; DDXPlus question dependencies; stopping rule; simulated patients | Accuracy & under-triage vs. #questions, against random and fixed-order baselines |
 | 4 ✅ | Licence verification → CORPUS_SOURCES.md; MedlinePlus Health Topics + licence-checked PMC reviews (StatPearls excluded: ND licence); condition-tagged chunks; in-memory index (no vector DB, ADR 0007); BM25 vs BGE-small vs hybrid; rank-based grounding-support rule | Hit@k / MRR and true- vs wrong-condition support on DDXPlus symptom queries, per condition (EVALUATION.md §3b) |
-| 5 | LLM provider interface; cited explanations with a post-hoc citation validator; escalate-only reranker; pinned model digests, temperature 0, cached outputs | Ablations (classical / LLM / hybrid; ± rules); faithfulness via NLI + manual annotation of 50–100 explanations |
+| 5 ✅ | LLM provider interface (Ollama default, OpenAI-compatible optional); cited explanations with citation and content guards and an NLI faithfulness check; escalate-only by one level via verified warning signs (the planned LLM *reranker* was dropped: Phase 4 showed retrieval cannot tell right from wrong candidates, ADR 0008); pinned model digests, temperature 0, cached outputs | Ablations (classical / LLM / hybrid; ± rules); faithfulness via NLI (EVALUATION.md §3c) + blind annotation sheet of 100 sentences (pending) |
 | 6 | Overpass provider; opening_hours parsing; "hours unknown" shown; timeouts | Fixture-based tests; emergency output never blocked on this |
 | 7 | Web UI; fixed disclaimer; cloud-mode banner; printable summary; no telemetry | Mobile check; privacy checklist |
 | 8 | Vignette run on the frozen system; plots; final docs | One command regenerates every number in the README |
@@ -60,7 +60,11 @@ Living document. Each phase ends with working code, tests and a note in `docs/pr
 
 - Clinician review of `knowledge/conditions.yaml` and `rules/` (strongly recommended before
   any result is called "safe").
-- Hardware for local LLM (decides model size in Phase 5).
+- Hardware for local LLM. Phase 5 used Qwen3-4B (4-bit) on a CPU so anyone can reproduce it;
+  a larger model may write better explanations. The evaluation reruns unchanged with another
+  model name in `configs/phase5.yaml`.
+- Blind annotation of the 100 sentences in `eval/reports/phase5/annotation/` (by the author;
+  better also by a clinician), to measure how far the automatic faithfulness check can be trusted.
 - Corpus gaps (measured in Phase 4): 7 conditions are never supported: myocarditis and PSVT
   (no source), acute pulmonary edema, laryngospasm, bronchiectasis, Ebola, and Chagas (only a
   guideline on *chronic* cardiomyopathy, while DDXPlus patients have acute symptoms). More CC BY

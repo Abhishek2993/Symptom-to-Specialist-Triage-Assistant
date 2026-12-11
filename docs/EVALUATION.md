@@ -1,6 +1,6 @@
 # Evaluation protocol
 
-**Version 0.4 (Phase 5).** This document fixes, in advance, how every reported number is
+**Version 0.5 (Phase 5 results).** This document fixes, in advance, how every reported number is
 produced, so that results cannot be shaped after seeing them. Changes are logged at the end.
 
 ## 1. Data splits and what touches them
@@ -166,6 +166,17 @@ On 20 validation patients the final version had 76% raw faithfulness. No test pa
 used before this section was committed. The entailment threshold (0.5) was fixed in advance
 and not tuned.
 
+**Post-hoc correction (after the test run; added in version 0.5).** The test report showed
+sentences copied word for word from their source scored as unsupported. The NLI model scores a
+sentence 0.99 alone but about 0.001 with two neighbouring sentences around it, and the
+premises above never include a sentence on its own. The checker was corrected
+(`premises-v2`: windows of 1, 2 and 3 sentences) and the *same* cached LLM outputs re-scored,
+validation first, into `eval/reports/phase5/checker_v2/`. Nothing else changed: same prompts,
+threshold, patients and outputs; the triage results are identical. The pre-registered
+`premises-v1` result (`eval/reports/phase5/report.md`) remains the primary result; the v2
+numbers are reported next to it and labelled post hoc. Details:
+`docs/progress/PHASE_5.md`, Finding 3.
+
 ## 4. Metrics
 
 | Metric | Definition |
@@ -236,3 +247,5 @@ draft. Every report says so.
   verified, comparison figures and the no-vignette-text rule added to §6.
 - 0.4 (Phase 5): LLM explanations, faithfulness and ablation (§3c) added before the test run,
   with a disclosure of the development done on validation patients.
+- 0.5 (Phase 5 results): post-hoc correction of the faithfulness premises (§3c), disclosed;
+  the pre-registered result stays primary.

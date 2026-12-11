@@ -1,0 +1,740 @@
+id,condition,sentence,cited_passages,label,notes
+A001,Stable angina,"Angina may feel like pressure or a squeezing pain in your chest. It may feel like indigestation. You may also feel pain in your shoulders, arms, neck, jaw, or back.","[S2] Angina / Overview: Angina is chest pain or discomfort you feel when there is not enough blood flow to your heart muscle. Your heart muscle needs the oxygen that the blood carries. Angina may feel like pressure or a squeezing pain in your chest. It may feel like indigestion. You may also feel pain in your shoulders, arms, neck, jaw, or back.
+Angina is a symptom of coronary artery disease (CAD), the most common heart disease . CAD happens when a sticky substance called plaque builds up in the arteries that supply blood to the heart, reducing blood flow.
+There are three types of angina:
+- Stable angina is the most common type. It happens when the heart is working harder than usual. Stable angina has a regular pattern. Rest and medicines usually help.
+- Unstable angina is the most dangerous. It does not follow a pattern and can happen without physical exertion. It does not go away with rest or medicine. It is a sign that you could have a heart attack soon.",,
+A002,Acute dystonic reactions,"Acute dystonic reactions are a type of movement disorder characterized by involuntary muscle contractions, causing abnormal movements or postures, and can affect any muscle group in the body, including the mouth and jaw.","[S1] The epidemiology and phenomenology of non-antipsychotic-induced dystonia: a hybrid systematic-narrative review. / Introduction: Dystonia is “a movement disorder (MD) characterized by involuntary sustained or intermittent muscle contractions, causing abnormal, often repetitive, movements, postures, or both”. It is the third most common MD after essential tremor and Parkinson’s disease [, , ] and can affect any muscle group in the body (see ) [, , , ]. Focal dystonias are the most common forms seen in clinical practice, involving the neck (cervical dystonia), the eyes (oculogyric crisis), the larynx (laryngeal dystonia), the mouth and jaw (oromandibular dystonia), or the limb (limb dystonia). Prevalence rates seem to be higher in female individuals for most types of dystonia.",,
+A003,Acute dystonic reactions,"Acute laryngeal dystonia can cause sudden difficulty in breathing, laryngeal stridor, and extreme distress, and in exceptional cases can lead to life-threatening upper airway obstruction.","[S3] The epidemiology and phenomenology of non-antipsychotic-induced dystonia: a hybrid systematic-narrative review. / Discussion: There are several reasons why MID might be underreported. Firstly, only few individual studies or systematic reviews/meta-analyses on medication-induced EPS mention dystonia as a separate category because of the smaller numbers of this MD, compared to these for other MD, such as dyskinesia, akathisia, or parkinsonism. Secondly, although it is generally well-known to GPs that dystonia is commonly associated with the use of DRBAs such as high-potency antipsychotics, they do not expect it to be an adverse drug reaction (ADR) associated with medications widely used in general clinical practice, such as antidepressants, antibiotics, antivirals, antiallergics, and antitussives. Moreover, many GPs are not familiar with the clinical presentation of acute dystonia. This leads to a higher likelihood of misdiagnosis. Finally, the severity spectrum of dystonia can be extremely large. Dystonia might be a subtle finding, rather than a complaint, without a serious consequence for the patient. Under these circumstances, GPs may interpret this ADR as not important. However, in exceptional cases (i.e. laryngeal dystonia) MID can be life-threatening [, , , , –]. The patient can develop acute respiratory distress through upper airway obstruction showing signs, such as cyanosis, stridor, gasping, and an inability to manage secretions [, , , ]. Acute laryngeal dystonia can easily be misdiagnosed as anaphylaxis, epiglottitis, hysteria, panic attack, or acute anxiety [, –]. Prompt recognition therefore can save lives. The sudden onset of symptoms with rapid progression in the presence of a dystonia risk profile should caution the health professional. Characteristic symptoms of laryngeal dystonia are dyspnea, laryngeal stridor, and extreme distress. Laryngeal dystonia may also be accompanied by dystonia in other parts of the body.",,
+A004,Acute otitis media,"Ear infections can lead to symptoms such as pain in the ears, difficulty sleeping, and hearing problems.","[S1] Ear Infections / Overview: Ear infections are the most common reason parents bring their child to a doctor. Three out of four children will have at least one ear infection by their third birthday. Adults can also get ear infections, but they are less common.
+The infection usually affects the middle ear and is called otitis media. The tubes inside the ears become clogged with fluid and mucus. This can affect hearing, because sound cannot get through all that fluid.
+If your child isn't old enough to say ""My ear hurts,"" here are a few things to look for:
+- Tugging at ears
+- Crying more than usual
+- Fluid draining from the ear
+- Trouble sleeping
+- Balance difficulties
+- Hearing problems
+Your health care provider will diagnose an ear infection by looking inside the ear with an instrument called an otoscope.
+Often, ear infections go away on their own. Your health care provider may recommend pain relievers. Severe infections and infections in young babies may require antibiotics.",,
+A005,Guillain-Barré syndrome,The first symptom is usually weakness or a tingling feeling in your legs.,"[S1] Guillain-Barre Syndrome / Overview: Guillain-Barre syndrome is a rare disorder that causes your immune system to attack your peripheral nervous system (PNS). The PNS nerves connect your brain and spinal cord with the rest of your body. Damage to these nerves makes it hard for them to transmit signals. As a result, your muscles have trouble responding to your brain. No one knows what causes the syndrome. Sometimes it is triggered by an infection, surgery, or a vaccination.
+The first symptom is usually weakness or a tingling feeling in your legs. The feeling can spread to your upper body. In severe cases, you become almost paralyzed. This is life-threatening. You might need a respirator to breathe. Symptoms usually worsen over a period of weeks and then stabilize.
+Guillain-Barre can be hard to diagnose. Possible tests include nerve tests and a spinal tap. Most people recover. Recovery can take a few weeks to a few years. Treatment can help symptoms, and may include medicines or a procedure called plasma exchange.
+NIH: National Institute of Neurological Disorders and Stroke",,
+A006,Boerhaave,"Boerhaave syndrome is a condition characterized by the rupture of the esophageal wall, which can cause epigastric pain, chest pain, and vomiting.","[S1] Laparoscopic Management of Boerhaave Syndrome: Case Series and Narrative Review. / 3. Cases Presentations / 3.2. Case 2 / 3.2.1. Presentation: A 38-year-old man, previously in good health, presented to our emergency department with complaints of vomiting, hematemesis, heartburn, intense chest pain, and epigastric discomfort. He had consumed large amounts of alcohol for approximately eight hours before admission. About four hours prior to arrival, he began experiencing epigastric pain and nausea, which were soon followed by repeated retching. Roughly two and a half hours before presentation, heartburn and intermittent retrosternal pain developed, culminating in an episode of hematemesis. On admission, the patient was alert and hemodynamically stable, with a blood pressure of 122/64 mmHg, pulse of 96 bpm, temperature of 37.9 °C, respiratory rate of 22/min, and oxygen saturation of 96%. His height and weight were 184 cm and 75 kg, respectively. Physical examination revealed epigastric tenderness and retrosternal pain exacerbated by deep inspiration.
+
+[S2] Boerhaave Syndrome-Narrative Review. / 7. Diagnosis: The specific clinical picture is considered to be the so-called Mackler’s triad, which involves vomiting, chest pain, and cervical subcutaneous emphysema. However, the appearance is usually sequential: it begins with vomiting, followed by the onset of chest pain, and, subsequently, the appearance of cervical emphysema. These elements are clearly secondary to the rupture of the esophageal wall, with digestive and gaseous leakage into the mediastinum, and the spread of this leakage along mediastinal anatomical structures both caudally and cranially, reaching the cervical region.
+On the other hand, these clinical elements, either individually or together, are not specific to esophageal rupture, as they are also encountered in a wide range of pathological entities from the digestive, cardiovascular, ENT, among others. Thus, the differential diagnosis includes perforated gastric or duodenal ulcer, acute myocardial infarction, pericarditis, pneumothorax, pulmonary embolism, diaphragmatic hernia, dissecting aortic aneurysm, acute pancreatitis, and perforative ENT pathologies.
+
+[S3] Laparoscopic Management of Boerhaave Syndrome: Case Series and Narrative Review. / 3. Cases Presentations / 3.1. Case 1 / 3.1.1. Presentation: We present the case of a 54-year-old male patient, residing in an urban environment, with a history of hypertension and habitual drinking, who presented in our emergency room with acute onset from 6 h till presentation of unbearable epigastric and retrosternal pain after severe emesis, followed by hematemesis and forceful retching. At presentation, we found 125/87 a blood pressure, a regular heart rate of 87 beats per minute, a body temperature of 36.7 °C, a respiratory rate of 23 breaths per minute, and an oxygen saturation level of 92%. His height and weight were 173 cm and 73.1 kg, respectively. Physical examination at presentation revealed a conscious, anxious patient with altered general status, pale skin, sweating, retrosternal pain associated with unbearable epigastric pain, and cold extremities.",,
+A007,Tuberculosis,Tuberculosis can cause a cough that lasts longer than 3 weeks.,"[S1] Tuberculosis / What are the symptoms of tuberculosis (TB)?: - Symptoms from TB disease in your lungs may include: A cough that lasts longer than 3 weeks
+- Coughing up blood or sputum (a thick mucus from the lungs)
+- Chest pain",,
+A008,Inguinal hernia,"Hernia (inguinal) occurs when part of an internal organ or tissue bulges through a weak area of muscle, most commonly in the groin.","[S1] Hernia / Overview: A hernia happens when part of an internal organ or tissue bulges through a weak area of muscle. Most hernias are in the abdomen.
+There are several types of hernias, including:
+- Inguinal, in the groin. This is the the most common type.
+- Umbilical, around the belly button
+- Incisional, through a scar
+- Hiatal , a small opening in the diaphragm that allows the upper part of the stomach to move up into the chest.
+- Congenital diaphragmatic, a birth defect that needs surgery
+Hernias are common. They can affect men, women, and children. A combination of muscle weakness and straining, such as with heavy lifting, might contribute. Some people are born with weak abdominal muscles and may be more likely to get a hernia.
+Treatment is usually surgery to repair the opening in the muscle wall. Untreated hernias can cause pain and health problems.",,
+A009,Atrial fibrillation,"Atrial fibrillation can lead to extreme fatigue, which is the most common symptom, and may also cause trouble breathing, chest pain, and low blood pressure.","[S1] Atrial Fibrillation / What are the symptoms of atrial fibrillation (AFib)?: Some people who have AFib don't have any symptoms and don't know they have it. If you do have symptoms, you may only notice them once in a while. Or you may have symptoms that are more frequent. And in some cases, the symptoms might be severe. If you have heart disease, you are more likely to notice your symptoms. And those symptoms could get worse if your heart disease gets worse.
+The symptoms of AFib can include:
+- Extreme fatigue, which is the most common symptom
+- Heart palpitations (the feeling that your heart is skipping a beat, fluttering, pounding, or beating too hard or too fast)
+- Trouble breathing , especially when lying down or when exercising
+- Chest pain
+- Dizziness or fainting
+- Low blood pressure
+
+[S2] Atrial Fibrillation / What is atrial fibrillation (AFib)?: Atrial fibrillation, also known as AFib or AF, is one of the most common types of arrhythmias . Arrhythmias are problems with the rate or rhythm of your heartbeat. They can cause your heart to beat too slowly, too fast, or in an irregular way.
+If you have AFib, your heart beats irregularly and sometimes much faster than normal. Also, your heart's upper and lower chambers do not work together as they should. When this happens, the lower chambers do not fill completely or pump enough blood to your lungs and body. This can cause symptoms such as dizziness , fatigue , and a pounding heartbeat.
+AFib may happen in brief episodes, or it may be a permanent condition. It's very important to treat it, since AFib can put you at risk for stroke and other heart conditions .",,
+A010,Acute laryngitis,"Laryngitis can cause burning pain in the throat, which is located in the pharynx, trachea, tonsils, or thyroid cartilage.","[S1] Throat Disorders / Overview: Your throat is a tube that carries food to your esophagus and air to your windpipe and larynx. The technical name for your throat is the pharynx.
+Throat problems are common. You've probably had a sore throat . The cause is usually a viral infection, but other causes include allergies, infection with strep bacteria or the leaking of stomach acids back up into the esophagus, called GERD .
+Other problems that affect the throat include:
+- Tonsillitis - inflammation of the tonsils
+- Cancer
+- Croup - inflammation, usually in small children, which causes a barking cough
+- Laryngitis - swelling of the voice box, which can cause a hoarse voice or loss of voice
+Most throat problems are minor and go away on their own. Treatments, when needed, depend on the problem.",,
+A011,Pulmonary embolism,Pulmonary embolism can cause shortness of breath and rapid breathing.,"[S1] Pulmonary Embolism / What are the symptoms of a pulmonary embolism (PE)?: Symptoms of PE include:
+- Shortness of breath
+- Rapid breathing
+- Chest pain or discomfort, which usually gets worse when you cough or take a deep breath
+- Increased heart rate
+- Coughing up blood
+- Very low blood pressure, lightheadedness, or fainting
+Sometimes people with PE don't have any symptoms until they have serious complications, such as pulmonary hypertension (high blood pressure in the arteries to your lungs).",,
+A012,Pulmonary neoplasm,"Lung cancer can cause feeling very tired, which is a symptom that may be present in some patients.","[S1] Lung Cancer / What are the symptoms of lung cancer?: Lung cancer may not cause any signs or symptoms until the cancer is advanced. Sometimes the cancer is found during a chest x-ray done for another condition.
+The symptoms of lung cancer may include:
+- Chest pain or discomfort
+- A cough that doesn't go away or gets worse over time
+- Coughing up blood
+- Trouble breathing
+- Wheezing
+- Hoarseness
+- Loss of appetite
+- Weight loss for no known reason
+- Feeling very tired
+- Trouble swallowing
+- Swelling in the face and/or veins in the neck
+
+[S3] Lung Cancer in Nonsmoking Individuals: A Review. / Methods / Familial and Genetic Risk / Clinical Presentation: Among individuals diagnosed with lung cancer, non-smokers have a similar clinical presentation as individuals with a history of tobacco consumption. In a registry of 9876 patients diagnosed with lung cancer in Spain ,1177 (11.9%) were non smokers. Among non smokers, the most common symptoms at diagnosis were cough (34%), dyspnea (29%), pain (28%) and weight loss (19%). The percentage who were asymptomatic (31.5% of all patients) did not differ when stratified by smoking status. In a retrospective series of 539 patients who underwent surgical resection for primary lung cancer at the University of California, Los Angeles, 345 (64%) were asymptomatic and had their tumors discovered incidentally on CT imaging and 143 (41%) were never-smokers.",,
+A013,Acute rhinosinusitis,"Sinusitis is an inflammation of the sinuses, which are hollow air spaces within the bones surrounding the nose. It can cause symptoms such as fever, pain in the face, and greenish or yellowish nasal discharge.","[S1] Sinusitis / Overview: Sinusitis means your sinuses are inflamed. The cause can be an infection or another problem. Your sinuses are hollow air spaces within the bones surrounding the nose. They produce mucus, which drains into the nose. If your nose is swollen, this can block the sinuses and cause pain.
+There are several types of sinusitis, including:
+- Acute, which lasts up to 4 weeks
+- Subacute, which lasts 4 to 12 weeks
+- Chronic, which lasts more than 12 weeks and can continue for months or even years
+- Recurrent, with several attacks within a year
+Acute sinusitis often starts as a cold, which then turns into a bacterial infection. Allergies, nasal problems, and certain diseases can also cause acute and chronic sinusitis.
+
+[S2] Sinusitis / Overview: Symptoms of sinusitis can include fever, weakness, fatigue, cough, and congestion. There may also be mucus drainage in the back of the throat, called postnasal drip. Your health care professional diagnoses sinusitis based on your symptoms and an examination of your nose and face. You may also need imaging tests. Treatments include antibiotics, decongestants, and pain relievers. Using heat pads on the inflamed area, saline nasal sprays, and vaporizers can also help.",,
+A014,Acute COPD exacerbation / infection,"COPD can cause shortness of breath, especially with physical activity.","[S1] COPD / What are the symptoms of COPD?: At first, you may have no symptoms or only mild symptoms. As the disease gets worse, your symptoms usually become more severe. They can include:
+- Frequent coughing or a cough that produces a lot of mucus
+- Wheezing or a whistling or squeaky sound when you breathe
+- Shortness of breath, especially with physical activity
+- Tightness in your chest
+- Fatigue
+Some people with COPD get frequent respiratory infections such as colds and the flu . In severe cases, COPD can cause weight loss, weakness in your lower muscles, and swelling in your ankles, feet, and legs.",,
+A015,Epiglottitis,Epiglottitis is a condition that can cause a high pitched sound when breathing in.,"[S1] Acute epiglottitis caused by COVID-19: A systematic review. / Results / Symptoms: Patients had a variety of multiple simultaneous symptoms, including hoarseness (n ═ 6, 54.5%), dysphagia (n ═ 5, 45.4%), odynophagia (n ═ 5, 45.4%), sore throat (n ═ 4, 36.3%), dyspnea (n ═ 4, 36.3%), stridor (n ═ 2, 18.1%), fever (n ═ 1, 9.0%), globus pharyngeus (n ═ 1, 9.0%), cephalalgia (n ═ 1, 9.0%), neck swelling (n ═ 1, 9.0%), supraclavicular and intercostal withdrawal (n ═ 1, 9.0%), and posterior oropharyngeal pain (n ═ 1, 9.0%). The distribution of characteristic symptoms in patients with COVID-19-related AE is presented in . As the figure shows, hoarseness was the most prevalent symptom of COVID-19-related AE.",,
+A016,URTI,"Common cold is a mild infection of the upper respiratory tract, which includes the nose and throat.","[S1] Common Cold / What are the symptoms of the common cold?: The symptoms of a common cold usually include:
+- Sneezing
+- Stuffy nose (congestion)
+- Runny nose
+- Sore throat
+- Coughing
+- Headache
+The symptoms usually start a few days after you become infected with the virus. Some symptoms can last for 10-14 days.",,
+A017,Atrial fibrillation,"Atrial fibrillation is a type of arrhythmia where the heart beats irregularly and sometimes much faster than normal, which can cause symptoms such as heart palpitations, dizziness, and fatigue.","[S1] Atrial Fibrillation / What are the symptoms of atrial fibrillation (AFib)?: Some people who have AFib don't have any symptoms and don't know they have it. If you do have symptoms, you may only notice them once in a while. Or you may have symptoms that are more frequent. And in some cases, the symptoms might be severe. If you have heart disease, you are more likely to notice your symptoms. And those symptoms could get worse if your heart disease gets worse.
+The symptoms of AFib can include:
+- Extreme fatigue, which is the most common symptom
+- Heart palpitations (the feeling that your heart is skipping a beat, fluttering, pounding, or beating too hard or too fast)
+- Trouble breathing , especially when lying down or when exercising
+- Chest pain
+- Dizziness or fainting
+- Low blood pressure
+
+[S2] Atrial Fibrillation / What is atrial fibrillation (AFib)?: Atrial fibrillation, also known as AFib or AF, is one of the most common types of arrhythmias . Arrhythmias are problems with the rate or rhythm of your heartbeat. They can cause your heart to beat too slowly, too fast, or in an irregular way.
+If you have AFib, your heart beats irregularly and sometimes much faster than normal. Also, your heart's upper and lower chambers do not work together as they should. When this happens, the lower chambers do not fill completely or pump enough blood to your lungs and body. This can cause symptoms such as dizziness , fatigue , and a pounding heartbeat.
+AFib may happen in brief episodes, or it may be a permanent condition. It's very important to treat it, since AFib can put you at risk for stroke and other heart conditions .",,
+A018,GERD,"Heartburn is a painful burning feeling in your chest or throat. It happens when stomach acid backs up into your esophagus, the tube that carries food from your mouth to your stomach.","[S1] Heartburn / Overview: Heartburn is a painful burning feeling in your chest or throat. It happens when stomach acid backs up into your esophagus, the tube that carries food from your mouth to your stomach.
+If you have heartburn more than twice a week, you may have GERD . But you can have GERD without having heartburn.
+Pregnancy, certain foods, alcohol, and some medications can bring on heartburn. Treating heartburn is important because over time reflux can damage the esophagus.
+Over-the-counter medicines may help. If the heartburn continues, you may need prescription medicines or surgery.
+If you have other symptoms such as crushing chest pain, it could be a heart attack . Get help immediately.
+
+[S3] GERD / What is GERD?: Sometimes, after eating a large meal or lying down too soon after eating, you might feel acid coming up into your throat. This is called gastroesophageal reflux (GER). It happens when the muscle at the end of your esophagus (the tube that carries food from your mouth to your stomach) doesn't close properly. Stomach contents can then move back up and irritate the esophagus.
+Having reflux occasionally is common. But if you have symptoms two or more times a week or if they cause damage to the lining of your esophagus, you may have gastroesophageal reflux disease (GERD). GERD is a chronic (long-lasting) condition that can cause discomfort and, over time, lead to other health problems.
+Anyone can have GERD, including infants and children .",,
+A019,GERD,"If you have chest pain with shortness of breath, it could be a heart problem. Get help immediately.","[S2] GERD / What are common symptoms of GERD?: The most common symptom of GERD is heartburn . This is a burning feeling in your chest or throat. You can also have GERD without having heartburn. Other symptoms may include:
+- Tasting acid or food in the back of your mouth
+- A dry cough or hoarse voice
+- Asthma -like symptoms
+- Trouble swallowing
+Get medical help right away if you have chest pain with shortness of breath , or pain in your jaw or arm. These can be signs of a heart problem.",,
+A020,Bronchospasm / acute asthma exacerbation,"Asthma is a chronic lung disease that affects the airways, causing symptoms like wheezing, which is a whistling sound when you breathe out.","[S1] Asthma / What are the symptoms of asthma?: The symptoms of asthma include:
+- Chest tightness
+- Coughing, especially at night or early morning
+- Shortness of breath
+- Wheezing, which causes a whistling sound when you breathe out
+These symptoms can range from mild to severe. You may have them every day or only once in a while.
+When you are having an asthma attack, your symptoms get much worse. The attacks may come on gradually or suddenly. Sometimes they can be life-threatening. They are more common in people who have severe asthma. If you are having asthma attacks, you may need a change in your treatment.
+
+[S2] Asthma / What is asthma?: Asthma is a chronic (long-term) lung disease. It affects your airways, the tubes that carry air in and out of your lungs. When you have asthma, your airways can become inflamed and narrowed. This can cause wheezing, coughing , and tightness in your chest. When these symptoms get worse than usual, it is called an asthma attack or flare-up.",,
+A021,Acute laryngitis,"Laryngitis is swelling of the voice box, which can cause a hoarse voice or loss of voice.","[S1] Throat Disorders / Overview: Your throat is a tube that carries food to your esophagus and air to your windpipe and larynx. The technical name for your throat is the pharynx.
+Throat problems are common. You've probably had a sore throat . The cause is usually a viral infection, but other causes include allergies, infection with strep bacteria or the leaking of stomach acids back up into the esophagus, called GERD .
+Other problems that affect the throat include:
+- Tonsillitis - inflammation of the tonsils
+- Cancer
+- Croup - inflammation, usually in small children, which causes a barking cough
+- Laryngitis - swelling of the voice box, which can cause a hoarse voice or loss of voice
+Most throat problems are minor and go away on their own. Treatments, when needed, depend on the problem.",,
+A022,HIV (initial infection),HIV can cause night sweats and muscle aches.,"[S1] HIV / What are the symptoms of HIV?: The first signs of HIV infection may be flu-like symptoms:
+- Fever
+- Chills
+- Rash
+- Night sweats (heavy sweating during sleep)
+- Muscle aches
+- Sore throat
+- Fatigue
+- Swollen lymph nodes
+- Mouth ulcers
+These symptoms may come and go within two to four weeks. This stage is called acute HIV infection.
+If the infection is not treated, it becomes chronic HIV infection. Often, there are no symptoms during this stage. If it is not treated, eventually the virus will weaken your body's immune system. Then the infection will progress to AIDS. This is the late stage of HIV infection. Because your immune system is badly damaged, your body cannot fight off other infections, called opportunistic infections (OIs). OIs are infections that happen more frequently or are more severe in people who have weakened immune systems.
+Some people may not feel sick during the earlier stages of HIV infection. So the only way to know for sure whether you have HIV is to get tested.",,
+A023,Epiglottitis,"Epiglottitis can cause pain in the tonsil, back of the neck, pharynx, under the jaw, or trachea, described as a knife stroke or sharp pain.","[S1] Acute epiglottitis caused by COVID-19: A systematic review. / Results / Symptoms: Patients had a variety of multiple simultaneous symptoms, including hoarseness (n ═ 6, 54.5%), dysphagia (n ═ 5, 45.4%), odynophagia (n ═ 5, 45.4%), sore throat (n ═ 4, 36.3%), dyspnea (n ═ 4, 36.3%), stridor (n ═ 2, 18.1%), fever (n ═ 1, 9.0%), globus pharyngeus (n ═ 1, 9.0%), cephalalgia (n ═ 1, 9.0%), neck swelling (n ═ 1, 9.0%), supraclavicular and intercostal withdrawal (n ═ 1, 9.0%), and posterior oropharyngeal pain (n ═ 1, 9.0%). The distribution of characteristic symptoms in patients with COVID-19-related AE is presented in . As the figure shows, hoarseness was the most prevalent symptom of COVID-19-related AE.",,
+A024,Epiglottitis,"Epiglottitis can cause a fever, which is either felt or measured with a thermometer.","[S1] Acute epiglottitis caused by COVID-19: A systematic review. / Results / Symptoms: Patients had a variety of multiple simultaneous symptoms, including hoarseness (n ═ 6, 54.5%), dysphagia (n ═ 5, 45.4%), odynophagia (n ═ 5, 45.4%), sore throat (n ═ 4, 36.3%), dyspnea (n ═ 4, 36.3%), stridor (n ═ 2, 18.1%), fever (n ═ 1, 9.0%), globus pharyngeus (n ═ 1, 9.0%), cephalalgia (n ═ 1, 9.0%), neck swelling (n ═ 1, 9.0%), supraclavicular and intercostal withdrawal (n ═ 1, 9.0%), and posterior oropharyngeal pain (n ═ 1, 9.0%). The distribution of characteristic symptoms in patients with COVID-19-related AE is presented in . As the figure shows, hoarseness was the most prevalent symptom of COVID-19-related AE.",,
+A025,Acute pulmonary edema,"Acute pulmonary edema is a condition characterized by excessive fluid accumulation in the interstitial and alveolar spaces of the lungs, which can lead to swelling in the legs, ankles, and other peripheral areas.","[S2] Cardiogenic Pulmonary Edema in Emergency Medicine. / 4. Clinical Manifestations and Diagnostic Process / 4.1. History and Physical Examination: Hepatomegaly, hepatojugular reflux, ascites, and peripheral edema may be found in patients with concomitant right ventricular failure. In patients with chronic heart failure, peripheral and pulmonary edema frequently coexist. Leg edema is frequently evident in both legs, particularly in the pretibial region and ankles in ambulatory patients. Sacral and upper thigh edema can be detected in patients who are bedridden.",,
+A026,Acute pulmonary edema,"Acute pulmonary edema is caused by an imbalance among the Starling forces, increased alveolar-capillary barrier permeability, or blockage of the draining lymphatic system, leading to fluid accumulation in the lungs.","[S3] Cardiogenic Pulmonary Edema in Emergency Medicine. / 2. Pathophysiology of Pulmonary Edema: Pulmonary edema refers to excessive fluid accumulation in the interstitial and alveolar spaces of the lungs due to an imbalance among the “Starling forces”, an increase of alveolar-capillary barrier permeability, or a blockage of the draining lymphatic system..
+Fluid balance between the interstitium and vascular bed in the lung, as in other microcirculations, is determined by the Starling relationship, which predicts the net flow of liquid across a membrane. This is represented in the following equation: Net filtration = Kf × (Δhydrostatic pressure − Δoncotic pressure), where Kf is the filtration coefficient.
+In normal circumstances, the pulmonary capillary hydrostatic pressure ranges from 6 to 13 mmHg. The oncotic pressure is determined by proteins in human plasma; the normal mean value is 21.1 mmHg in those younger than 50 years old and significantly lower at 19.7 mmHg in those between ages 70 and 89. The interstitium is generally kept “dry” by the balance of these forces. Moreover, an initial rise in the amount of fluid moving from the pulmonary capillaries to the interstitial spaces can be balanced by the lymphatic system.",,
+A027,Epiglottitis,"Epiglottitis can cause severe throat pain, described as a knife stroke, and is often associated with difficulty breathing.","[S3] Acute epiglottitis caused by COVID-19: A systematic review. / Abstract: The COVID-19 pandemic has caused substantial population infections worldwide. COVID-19 has been reported to cause acute epiglottitis (AE); nonetheless, COVID-19-related AE is poorly understood by healthcare workers because of the disease’s low occurrence. This systematic review aimed to improve knowledge of the clinical characteristics of COVID-19-related AE. We conducted a comprehensive search of the literature databases PubMed, Web of Science, Embase, and Scopus, using various keywords and descriptors, such as “COVID-19,” “SARS-CoV-2,” and “AE” in combination with the AND/OR operator. This review included 11 patients with COVID-19-related AE, all of whom were adults except for one 15-year-old girl. COVID-19-related AE was more prevalent in males, who accounted for 81.8% of patients. Patients with COVID-19-related AE experienced symptoms, such as hoarseness, dysphagia, odynophagia, sore throat, and dyspnea. Hoarseness may be one of the typical symptoms of COVID-19-related AE. Five patients with COVID-19-related AE had coexisting diseases, including hypertension, obesity, diabetes, obstructive sleep apnea, Wolff–Parkinson–White syndrome, and intracranial tumors. Antibiotics and steroids were commonly administered. Five patients with COVID-19-related AE underwent intubation and cricothyroidotomy airway management. Due to the low success rate of intubation, emergency tracheotomy is the recommended option for patients with COVID-19-related AE who present with more severe dyspnea. AE could be an uncommon manifestation of COVID-19, and SARS-CoV-2 infection should be considered as a possible cause of AE. Healthcare workers should be vigilant in recognizing COVID-19-related AE.",,
+A028,Possible NSTEMI / STEMI,"Heart Attack can cause shortness of breath, which may occur before or during chest discomfort.","[S1] Heart Attack / What are the symptoms of a heart attack?: Heart attack symptoms can vary from mild to severe. The symptoms one person has may not be the same as someone else's.
+The most common symptoms include:
+- Chest discomfort. It is often in the center or left side of the chest. It usually lasts more than a few minutes and may go away and come back. It can feel like pressure, squeezing, fullness, or pain . It also can feel like heartburn or indigestion.
+- Shortness of breath . Sometimes this is your only symptom. You may get it before or during the chest discomfort. It can happen when you are resting or doing a little bit of physical activity.
+- Discomfort in the upper body. You may feel pain or discomfort in one or both arms, the back, shoulders, neck, jaw, or upper part of the stomach.",,
+A029,Localized edema,"Edema means swelling caused by fluid in your body's tissues. It usually occurs in the feet, ankles and legs, but it can involve your entire body.","[S1] Edema / Overview: Edema means swelling caused by fluid in your body's tissues. It usually occurs in the feet, ankles and legs, but it can involve your entire body.
+Causes of edema include:
+- Eating too much salt
+- Sunburn
+- Heart failure
+- Kidney disease
+- Liver problems from cirrhosis
+- Pregnancy
+- Problems with lymph nodes , especially after mastectomy
+- Some medicines
+- Standing or walking a lot when the weather is warm
+To keep swelling down, your health care provider may recommend keeping your legs raised when sitting, wearing support stockings, limiting how much salt you eat, or taking a medicine called a diuretic - also called a water pill.",,
+A030,Localized edema,"Edema means swelling caused by fluid in your body's tissues. It usually occurs in the feet, ankles and legs, but it can involve your entire body.","[S1] Edema / Overview: Edema means swelling caused by fluid in your body's tissues. It usually occurs in the feet, ankles and legs, but it can involve your entire body.
+Causes of edema include:
+- Eating too much salt
+- Sunburn
+- Heart failure
+- Kidney disease
+- Liver problems from cirrhosis
+- Pregnancy
+- Problems with lymph nodes , especially after mastectomy
+- Some medicines
+- Standing or walking a lot when the weather is warm
+To keep swelling down, your health care provider may recommend keeping your legs raised when sitting, wearing support stockings, limiting how much salt you eat, or taking a medicine called a diuretic - also called a water pill.",,
+A031,Acute COPD exacerbation / infection,COPD can cause wheezing or a whistling or squeaky sound when you breathe.,"[S1] COPD / What are the symptoms of COPD?: At first, you may have no symptoms or only mild symptoms. As the disease gets worse, your symptoms usually become more severe. They can include:
+- Frequent coughing or a cough that produces a lot of mucus
+- Wheezing or a whistling or squeaky sound when you breathe
+- Shortness of breath, especially with physical activity
+- Tightness in your chest
+- Fatigue
+Some people with COPD get frequent respiratory infections such as colds and the flu . In severe cases, COPD can cause weight loss, weakness in your lower muscles, and swelling in your ankles, feet, and legs.",,
+A032,Acute rhinosinusitis,"Sinusitis is an inflammation of the sinuses, which are hollow air spaces within the bones surrounding the nose. It can cause symptoms such as greenish or yellowish nasal discharge, fever, and pain in areas like the forehead, nose, or eyes.","[S1] Sinusitis / Overview: Symptoms of sinusitis can include fever, weakness, fatigue, cough, and congestion. There may also be mucus drainage in the back of the throat, called postnasal drip. Your health care professional diagnoses sinusitis based on your symptoms and an examination of your nose and face. You may also need imaging tests. Treatments include antibiotics, decongestants, and pain relievers. Using heat pads on the inflamed area, saline nasal sprays, and vaporizers can also help.
+
+[S2] Sinusitis / Overview: Sinusitis means your sinuses are inflamed. The cause can be an infection or another problem. Your sinuses are hollow air spaces within the bones surrounding the nose. They produce mucus, which drains into the nose. If your nose is swollen, this can block the sinuses and cause pain.
+There are several types of sinusitis, including:
+- Acute, which lasts up to 4 weeks
+- Subacute, which lasts 4 to 12 weeks
+- Chronic, which lasts more than 12 weeks and can continue for months or even years
+- Recurrent, with several attacks within a year
+Acute sinusitis often starts as a cold, which then turns into a bacterial infection. Allergies, nasal problems, and certain diseases can also cause acute and chronic sinusitis.",,
+A033,Atrial fibrillation,"Atrial fibrillation is associated with increased symptom burden scores and symptom severity scores, which can be alleviated with rest and weight reduction.","[S1] Atrial Fibrillation: Pathogenesis, Predisposing Factors, and Genetics. / 5. Sedentary Lifestyle: The way that weight reduction affects AF incidence and symptoms was analyzed in a randomized observational trial of 248 patients. When compared to the control group, the intervention group lost significantly more weight (14.3 vs. 3.6 kg) and had significantly lower atrial fibrillation symptom burden scores, symptom severity scores, number of episodes (2.5 vs. no change), and cumulative duration (692-min decline and 419-min increase). As far as the benefits in cardiac remodeling are concerned, interventricular septal thickness (1.1 and 0.6 mm) and the left atrial area (3.5 and 1.9 cm) were reduced in the intervention and control groups, respectively. AF was associated with worse postoperative outcomes, in particularly in patients with carotid artery disease, revealing high stroke/death risk [,,]. Previous research discovered that increased self-reported sitting is related with increased levels of adipokines, C-reactive protein and low-grade inflammation, a result that was independent of physical activity levels. Increased reactive oxygen species (ROS) production inside the arterial wall may be responsible for vascular remodeling, promoting smooth muscle cell proliferation and generating endothelial dysfunction. The formation of ROS has been linked to sedentary lifestyle while being viewed as a significant component in the etiology of cardiovascular disease, notably due to the production of superoxide, which is related with endothelial function deficits and hypertension. These findings suggest that targeting ideal cardiovascular health and weight reduction may limit the incidence and the severity of AF.",,
+A034,Acute laryngitis,"Laryngitis can cause a hoarse voice, which is described as deeper, softer, or hoarse in the patient's symptoms.","[S1] Throat Disorders / Overview: Your throat is a tube that carries food to your esophagus and air to your windpipe and larynx. The technical name for your throat is the pharynx.
+Throat problems are common. You've probably had a sore throat . The cause is usually a viral infection, but other causes include allergies, infection with strep bacteria or the leaking of stomach acids back up into the esophagus, called GERD .
+Other problems that affect the throat include:
+- Tonsillitis - inflammation of the tonsils
+- Cancer
+- Croup - inflammation, usually in small children, which causes a barking cough
+- Laryngitis - swelling of the voice box, which can cause a hoarse voice or loss of voice
+Most throat problems are minor and go away on their own. Treatments, when needed, depend on the problem.",,
+A035,Acute laryngitis,"Laryngitis can cause a burning or sensitive sensation in the throat, which is described as sensitive, burning in the patient's symptoms.","[S1] Throat Disorders / Overview: Your throat is a tube that carries food to your esophagus and air to your windpipe and larynx. The technical name for your throat is the pharynx.
+Throat problems are common. You've probably had a sore throat . The cause is usually a viral infection, but other causes include allergies, infection with strep bacteria or the leaking of stomach acids back up into the esophagus, called GERD .
+Other problems that affect the throat include:
+- Tonsillitis - inflammation of the tonsils
+- Cancer
+- Croup - inflammation, usually in small children, which causes a barking cough
+- Laryngitis - swelling of the voice box, which can cause a hoarse voice or loss of voice
+Most throat problems are minor and go away on their own. Treatments, when needed, depend on the problem.",,
+A036,Pulmonary neoplasm,Lung cancer may cause a cough that doesn't go away or gets worse over time and coughing up blood.,"[S1] Lung Cancer / What are the symptoms of lung cancer?: Lung cancer may not cause any signs or symptoms until the cancer is advanced. Sometimes the cancer is found during a chest x-ray done for another condition.
+The symptoms of lung cancer may include:
+- Chest pain or discomfort
+- A cough that doesn't go away or gets worse over time
+- Coughing up blood
+- Trouble breathing
+- Wheezing
+- Hoarseness
+- Loss of appetite
+- Weight loss for no known reason
+- Feeling very tired
+- Trouble swallowing
+- Swelling in the face and/or veins in the neck",,
+A037,Pulmonary embolism,"Right heart failure, which can occur as a result of pulmonary embolism, is associated with symptoms such as breathlessness, peripheral edema, abdominal discomfort, fatigue, and heart palpitations.","[S2] Decoding Pulmonary Embolism: Pathophysiology, Diagnosis, and Treatment. / 7. From PE to Cardiovascular Dysfunction / 7.4. Right Heart Failure: Right heart failure is a critical condition frequently associated with acute PE. It develops when the right side of the heart is unable to effectively pump blood into the pulmonary arteries and subsequently into the lungs. This condition is primarily due to increased pressure within the pulmonary arteries, a common outcome of PE which can obstruct the pulmonary arteries, diminishing blood flow to the lungs for oxygenation. Consequently, the RV has to generate elevated pressure to overcome this obstruction, resulting in increased strain and potential damage to the right side of the heart. Common symptoms include breathlessness, peripheral edema, often observed as swelling in the legs and ankles, abdominal discomfort, fatigue, and heart palpitations. If not promptly treated, right heart failure can lead to severe complications such as cardiogenic shock.",,
+A038,Pulmonary embolism,"Pulmonary embolism can cause right heart failure, which is a critical condition associated with acute PE and can lead to symptoms such as breathlessness, peripheral edema, abdominal discomfort, fatigue, and heart palpitations.","[S2] Decoding Pulmonary Embolism: Pathophysiology, Diagnosis, and Treatment. / 7. From PE to Cardiovascular Dysfunction / 7.4. Right Heart Failure: Right heart failure is a critical condition frequently associated with acute PE. It develops when the right side of the heart is unable to effectively pump blood into the pulmonary arteries and subsequently into the lungs. This condition is primarily due to increased pressure within the pulmonary arteries, a common outcome of PE which can obstruct the pulmonary arteries, diminishing blood flow to the lungs for oxygenation. Consequently, the RV has to generate elevated pressure to overcome this obstruction, resulting in increased strain and potential damage to the right side of the heart. Common symptoms include breathlessness, peripheral edema, often observed as swelling in the legs and ankles, abdominal discomfort, fatigue, and heart palpitations. If not promptly treated, right heart failure can lead to severe complications such as cardiogenic shock.",,
+A039,Anemia,Anemia can also cause shortness of breath and headaches.,"[S3] Anemia / Overview: If you have anemia, your blood does not carry enough oxygen to the rest of your body. The most common cause of anemia is not having enough iron . Your body needs iron to make hemoglobin. Hemoglobin is an iron-rich protein that gives the red color to blood. It carries oxygen from the lungs to the rest of the body.
+Anemia has three main causes: blood loss, lack of red blood cell production, and high rates of red blood cell destruction.
+Conditions that may lead to anemia include:
+- Heavy periods
+- Pregnancy
+- Ulcers
+- Colon polyps or colon cancer
+- Inherited disorders
+- A diet that does not have enough iron, folic acid or vitamin B12
+- Blood disorders such as sickle cell anemia and thalassemia , or cancer
+- Aplastic anemia , a condition that can be inherited or acquired
+- G6PD deficiency , a metabolic disorder
+Anemia can make you feel tired, cold, dizzy, and irritable. You may be short of breath or have a headache.",,
+A040,Viral pharyngitis,"Viral pharyngitis can cause pain in the throat, including the tonsils, pharynx, and under the jaw.","[S1] Sore Throat / Overview: Your throat is a tube that carries food to your esophagus and air to your windpipe and larynx (also called the voice box). The technical name for the throat is pharynx.
+You can have a sore throat for many reasons. Often, colds and flu cause sore throats. Other causes can include:
+- Allergies
+- Mononucleosis
+- Smoking
+- Strep throat
+- Tonsillitis
+Treatment depends on the cause. Sucking on lozenges, drinking lots of liquids, and gargling may ease the pain. Over-the-counter pain relievers can also help, but children should not take aspirin.",,
+A041,Pulmonary neoplasm,Lung cancer may cause a cough that doesn't go away or gets worse over time and can lead to coughing up blood.,"[S1] Lung Cancer / What are the symptoms of lung cancer?: Lung cancer may not cause any signs or symptoms until the cancer is advanced. Sometimes the cancer is found during a chest x-ray done for another condition.
+The symptoms of lung cancer may include:
+- Chest pain or discomfort
+- A cough that doesn't go away or gets worse over time
+- Coughing up blood
+- Trouble breathing
+- Wheezing
+- Hoarseness
+- Loss of appetite
+- Weight loss for no known reason
+- Feeling very tired
+- Trouble swallowing
+- Swelling in the face and/or veins in the neck",,
+A042,Pulmonary neoplasm,Lung cancer can cause weight loss for no known reason and may result in chest pain or discomfort.,"[S1] Lung Cancer / What are the symptoms of lung cancer?: Lung cancer may not cause any signs or symptoms until the cancer is advanced. Sometimes the cancer is found during a chest x-ray done for another condition.
+The symptoms of lung cancer may include:
+- Chest pain or discomfort
+- A cough that doesn't go away or gets worse over time
+- Coughing up blood
+- Trouble breathing
+- Wheezing
+- Hoarseness
+- Loss of appetite
+- Weight loss for no known reason
+- Feeling very tired
+- Trouble swallowing
+- Swelling in the face and/or veins in the neck
+
+[S2] Lung Cancer in Nonsmoking Individuals: A Review. / Methods / Familial and Genetic Risk / Clinical Presentation: Among individuals diagnosed with lung cancer, non-smokers have a similar clinical presentation as individuals with a history of tobacco consumption. In a registry of 9876 patients diagnosed with lung cancer in Spain ,1177 (11.9%) were non smokers. Among non smokers, the most common symptoms at diagnosis were cough (34%), dyspnea (29%), pain (28%) and weight loss (19%). The percentage who were asymptomatic (31.5% of all patients) did not differ when stratified by smoking status. In a retrospective series of 539 patients who underwent surgical resection for primary lung cancer at the University of California, Los Angeles, 345 (64%) were asymptomatic and had their tumors discovered incidentally on CT imaging and 143 (41%) were never-smokers.",,
+A043,Possible NSTEMI / STEMI,"Heart attack can be associated with symptoms such as prolonged chest pain at rest, tachycardia, and hypotension, which are indicators of increased risk of an unfavorable outcome.","[S3] Acute management of unstable angina and non-ST segment elevation myocardial infarction. / EARLY STRATIFICATION OF THE DEATH/INFARCTION RISK: Several clinical markers are associated with the risk of an unfavorable outcome in patients with NSTEACS, such as advanced age, diabetes, kidney failure, prolonged chest pain at rest, hypotension, tachycardia, and heart failure. However, the quantitative assessment using death/infarction risk scores is also a useful tool for the decision-making process.,
+Some scores have been developed from different populations to estimate the ischemic (death, infarction, and recurrent ischemia) and bleeding risks. The Global Registry of Acute Coronary Events (GRACE), Thrombolysis in Myocardial Infarction (TIMI) and Braunwaldscores are those more frequently used worldwide. The first one is more complex and requires a software for the score calculation. Alternatively, the website http://www.outcomes.org/grace can be used for the estimate. It provides a good risk discrimination at hospital admission and discharge. The TIMI score is simpler to use, but its accuracy seems to be lower, possibly for not using hemodynamic data such as systolic pressure, heart rate and Killip classification.",,
+A044,Cluster headache,"Cluster headaches are a type of headache characterized by severe, intense pain that is often described as haunting, tugging, or violent.","[S1] Headache / Overview: Almost everyone has had a headache. Headache is the most common form of pain. It's a major reason people miss days at work or school or visit the doctor.
+The most common type of headache is a tension headache. Tension headaches are due to tight muscles in your shoulders, neck, scalp and jaw. They are often related to stress, depression or anxiety. You are more likely to get tension headaches if you work too much, don't get enough sleep, miss meals, or use alcohol.
+Other common types of headaches include migraines , cluster headaches, and sinus headaches. Most people can feel much better by making lifestyle changes, learning ways to relax and taking pain relievers .",,
+A045,Cluster headache,"Cluster headaches can cause pain that is localized to specific areas such as the forehead, cheek, or temple.","[S1] Headache / Overview: Almost everyone has had a headache. Headache is the most common form of pain. It's a major reason people miss days at work or school or visit the doctor.
+The most common type of headache is a tension headache. Tension headaches are due to tight muscles in your shoulders, neck, scalp and jaw. They are often related to stress, depression or anxiety. You are more likely to get tension headaches if you work too much, don't get enough sleep, miss meals, or use alcohol.
+Other common types of headaches include migraines , cluster headaches, and sinus headaches. Most people can feel much better by making lifestyle changes, learning ways to relax and taking pain relievers .",,
+A046,SLE,"Lupus (SLE) can cause a red rash, most often on the face, which is called the 'butterfly rash'.","[S1] Lupus / What are the symptoms of lupus?: Lupus can have many symptoms, and they differ from person to person. Some of the more common ones are:
+- Arthritis , causing painful and swollen joints and morning stiffness
+- Fever
+- Fatigue or feeling tired often
+- Red rash , most often on the face (also called the ""butterfly rash"")
+- Chest pain when taking a deep breath
+- Hair loss
+- Pale or purple fingers or toes, from cold and stress ( Raynaud phenomenon )
+- Sensitivity to the sun
+- Swelling in legs or around eyes
+- Mouth ulcers
+- Swollen glands
+- Headache and dizziness
+- Confusion and memory problems
+Symptoms may come and go. When you are having symptoms, it is called a flare. Flares can range from mild to severe. New symptoms may appear at any time.",,
+A047,Possible NSTEMI / STEMI,"Heart attack can cause shortness of breath, which may occur before or during chest discomfort and can happen when resting or doing physical activity.","[S1] Heart Attack / What are the symptoms of a heart attack?: Heart attack symptoms can vary from mild to severe. The symptoms one person has may not be the same as someone else's.
+The most common symptoms include:
+- Chest discomfort. It is often in the center or left side of the chest. It usually lasts more than a few minutes and may go away and come back. It can feel like pressure, squeezing, fullness, or pain . It also can feel like heartburn or indigestion.
+- Shortness of breath . Sometimes this is your only symptom. You may get it before or during the chest discomfort. It can happen when you are resting or doing a little bit of physical activity.
+- Discomfort in the upper body. You may feel pain or discomfort in one or both arms, the back, shoulders, neck, jaw, or upper part of the stomach.
+
+[S3] Heart Attack / What are the symptoms of a heart attack?: You may also have other symptoms, such as nausea, vomiting , dizziness , palpitations (racing or pounding heart), and lightheadedness. You may break out in a cold sweat. Sometimes women will have different symptoms then men. For example, they are more likely to feel tired for no reason.",,
+A048,GERD,"Heartburn is a painful burning feeling in your chest or throat. It happens when stomach acid backs up into your esophagus, the tube that carries food from your mouth to your stomach.","[S1] Heartburn / Overview: Heartburn is a painful burning feeling in your chest or throat. It happens when stomach acid backs up into your esophagus, the tube that carries food from your mouth to your stomach.
+If you have heartburn more than twice a week, you may have GERD . But you can have GERD without having heartburn.
+Pregnancy, certain foods, alcohol, and some medications can bring on heartburn. Treating heartburn is important because over time reflux can damage the esophagus.
+Over-the-counter medicines may help. If the heartburn continues, you may need prescription medicines or surgery.
+If you have other symptoms such as crushing chest pain, it could be a heart attack . Get help immediately.",,
+A049,GERD,"GERD can also cause symptoms such as a dry cough or hoarse voice, and trouble swallowing.","[S2] GERD / What are common symptoms of GERD?: The most common symptom of GERD is heartburn . This is a burning feeling in your chest or throat. You can also have GERD without having heartburn. Other symptoms may include:
+- Tasting acid or food in the back of your mouth
+- A dry cough or hoarse voice
+- Asthma -like symptoms
+- Trouble swallowing
+Get medical help right away if you have chest pain with shortness of breath , or pain in your jaw or arm. These can be signs of a heart problem.",,
+A050,Acute laryngitis,"Laryngitis is swelling of the voice box, which can cause a hoarse voice or loss of voice.","[S1] Throat Disorders / Overview: Your throat is a tube that carries food to your esophagus and air to your windpipe and larynx. The technical name for your throat is the pharynx.
+Throat problems are common. You've probably had a sore throat . The cause is usually a viral infection, but other causes include allergies, infection with strep bacteria or the leaking of stomach acids back up into the esophagus, called GERD .
+Other problems that affect the throat include:
+- Tonsillitis - inflammation of the tonsils
+- Cancer
+- Croup - inflammation, usually in small children, which causes a barking cough
+- Laryngitis - swelling of the voice box, which can cause a hoarse voice or loss of voice
+Most throat problems are minor and go away on their own. Treatments, when needed, depend on the problem.",,
+A051,Stable angina,"Stable angina is a type of angina that is a symptom of coronary artery disease (CAD), characterized by predictable chest pain or discomfort in the substernal and adjacent areas, which can be relieved by rest or medication.","[S1] Angina / Overview: Angina is chest pain or discomfort you feel when there is not enough blood flow to your heart muscle. Your heart muscle needs the oxygen that the blood carries. Angina may feel like pressure or a squeezing pain in your chest. It may feel like indigestion. You may also feel pain in your shoulders, arms, neck, jaw, or back.
+Angina is a symptom of coronary artery disease (CAD), the most common heart disease . CAD happens when a sticky substance called plaque builds up in the arteries that supply blood to the heart, reducing blood flow.
+There are three types of angina:
+- Stable angina is the most common type. It happens when the heart is working harder than usual. Stable angina has a regular pattern. Rest and medicines usually help.
+- Unstable angina is the most dangerous. It does not follow a pattern and can happen without physical exertion. It does not go away with rest or medicine. It is a sign that you could have a heart attack soon.
+
+[S2] Impact of self-management interventions on stable angina symptoms and health-related quality of life: a meta-analysis. / Background: Chronic stable angina (CSA) is a primary symptom of coronary artery disease (CAD) characterized by the predictable occurrence of pain or discomfort in the substernal and adjacent areas of the chest. Symptomatology can vary in terms of severity (Canadian Cardiovascular Society [CCS] class) and may include anginal equivalents such as nausea, breathlessness upon exertion, and/or fatigue. Classic presentation of CSA is featured by reversibility of symptoms and repetitiveness of angina episodes over time, typically months or years. As CAD survival rates increase, the global prevalence of CSA is also rising. Prevalence estimates suggest that CSA affects 3.8% of Americans aged 20 and over (6 million) and 1.9% of Canadians over the age of 12 (n = 483,000). In Scotland, CSA is prevalent in 2.6% of the general population, with 28 per 1000 men and 25 per 1000 women being affected, respectively.",,
+A052,Stable angina,"Stable angina can cause chest pain that is described as tedious or exhausting, and may be accompanied by shortness of breath, especially during physical exertion.","[S1] Angina / Overview: Angina is chest pain or discomfort you feel when there is not enough blood flow to your heart muscle. Your heart muscle needs the oxygen that the blood carries. Angina may feel like pressure or a squeezing pain in your chest. It may feel like indigestion. You may also feel pain in your shoulders, arms, neck, jaw, or back.
+Angina is a symptom of coronary artery disease (CAD), the most common heart disease . CAD happens when a sticky substance called plaque builds up in the arteries that supply blood to the heart, reducing blood flow.
+There are three types of angina:
+- Stable angina is the most common type. It happens when the heart is working harder than usual. Stable angina has a regular pattern. Rest and medicines usually help.
+- Unstable angina is the most dangerous. It does not follow a pattern and can happen without physical exertion. It does not go away with rest or medicine. It is a sign that you could have a heart attack soon.
+
+[S2] Impact of self-management interventions on stable angina symptoms and health-related quality of life: a meta-analysis. / Background: Chronic stable angina (CSA) is a primary symptom of coronary artery disease (CAD) characterized by the predictable occurrence of pain or discomfort in the substernal and adjacent areas of the chest. Symptomatology can vary in terms of severity (Canadian Cardiovascular Society [CCS] class) and may include anginal equivalents such as nausea, breathlessness upon exertion, and/or fatigue. Classic presentation of CSA is featured by reversibility of symptoms and repetitiveness of angina episodes over time, typically months or years. As CAD survival rates increase, the global prevalence of CSA is also rising. Prevalence estimates suggest that CSA affects 3.8% of Americans aged 20 and over (6 million) and 1.9% of Canadians over the age of 12 (n = 483,000). In Scotland, CSA is prevalent in 2.6% of the general population, with 28 per 1000 men and 25 per 1000 women being affected, respectively.",,
+A053,Acute COPD exacerbation / infection,COPD can cause wheezing or a whistling or squeaky sound when you breathe.,"[S1] COPD / What are the symptoms of COPD?: At first, you may have no symptoms or only mild symptoms. As the disease gets worse, your symptoms usually become more severe. They can include:
+- Frequent coughing or a cough that produces a lot of mucus
+- Wheezing or a whistling or squeaky sound when you breathe
+- Shortness of breath, especially with physical activity
+- Tightness in your chest
+- Fatigue
+Some people with COPD get frequent respiratory infections such as colds and the flu . In severe cases, COPD can cause weight loss, weakness in your lower muscles, and swelling in your ankles, feet, and legs.",,
+A054,Unstable angina,Unstable angina is a sign that you could have a heart attack soon.,"[S1] Angina / Overview: Angina is chest pain or discomfort you feel when there is not enough blood flow to your heart muscle. Your heart muscle needs the oxygen that the blood carries. Angina may feel like pressure or a squeezing pain in your chest. It may feel like indigestion. You may also feel pain in your shoulders, arms, neck, jaw, or back.
+Angina is a symptom of coronary artery disease (CAD), the most common heart disease . CAD happens when a sticky substance called plaque builds up in the arteries that supply blood to the heart, reducing blood flow.
+There are three types of angina:
+- Stable angina is the most common type. It happens when the heart is working harder than usual. Stable angina has a regular pattern. Rest and medicines usually help.
+- Unstable angina is the most dangerous. It does not follow a pattern and can happen without physical exertion. It does not go away with rest or medicine. It is a sign that you could have a heart attack soon.",,
+A055,GERD,"Gastroesophageal reflux disease (GERD) is a chronic condition where stomach contents can move back up and irritate the esophagus, causing symptoms like heartburn.","[S1] GERD / What is GERD?: Sometimes, after eating a large meal or lying down too soon after eating, you might feel acid coming up into your throat. This is called gastroesophageal reflux (GER). It happens when the muscle at the end of your esophagus (the tube that carries food from your mouth to your stomach) doesn't close properly. Stomach contents can then move back up and irritate the esophagus.
+Having reflux occasionally is common. But if you have symptoms two or more times a week or if they cause damage to the lining of your esophagus, you may have gastroesophageal reflux disease (GERD). GERD is a chronic (long-lasting) condition that can cause discomfort and, over time, lead to other health problems.
+Anyone can have GERD, including infants and children .
+
+[S3] GERD / What are common symptoms of GERD?: The most common symptom of GERD is heartburn . This is a burning feeling in your chest or throat. You can also have GERD without having heartburn. Other symptoms may include:
+- Tasting acid or food in the back of your mouth
+- A dry cough or hoarse voice
+- Asthma -like symptoms
+- Trouble swallowing
+Get medical help right away if you have chest pain with shortness of breath , or pain in your jaw or arm. These can be signs of a heart problem.",,
+A056,Localized edema,"Edema means swelling caused by fluid in your body's tissues. It usually occurs in the feet, ankles and legs, but it can involve your entire body.","[S1] Edema / Overview: Edema means swelling caused by fluid in your body's tissues. It usually occurs in the feet, ankles and legs, but it can involve your entire body.
+Causes of edema include:
+- Eating too much salt
+- Sunburn
+- Heart failure
+- Kidney disease
+- Liver problems from cirrhosis
+- Pregnancy
+- Problems with lymph nodes , especially after mastectomy
+- Some medicines
+- Standing or walking a lot when the weather is warm
+To keep swelling down, your health care provider may recommend keeping your legs raised when sitting, wearing support stockings, limiting how much salt you eat, or taking a medicine called a diuretic - also called a water pill.",,
+A057,Localized edema,Causes of edema include liver problems from cirrhosis.,"[S1] Edema / Overview: Edema means swelling caused by fluid in your body's tissues. It usually occurs in the feet, ankles and legs, but it can involve your entire body.
+Causes of edema include:
+- Eating too much salt
+- Sunburn
+- Heart failure
+- Kidney disease
+- Liver problems from cirrhosis
+- Pregnancy
+- Problems with lymph nodes , especially after mastectomy
+- Some medicines
+- Standing or walking a lot when the weather is warm
+To keep swelling down, your health care provider may recommend keeping your legs raised when sitting, wearing support stockings, limiting how much salt you eat, or taking a medicine called a diuretic - also called a water pill.",,
+A058,Sarcoidosis,"Sarcoidosis can cause swollen or painful lymph nodes, and it may lead to pain in various parts of the body, including the fingers, as described in the clinical manifestations.","[S2] Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis. / 2. Clinical Manifestations / 2.2. Lungs: This system was developed prior to computed tomography (CT) and is widely used for its prognostic value. Mediastinal lymphadenopathy, especially right paratracheal and aorto-pulmonary locations, are commonly observed on chest CT. Calcifications of lymph nodes may occur in sarcoidosis; they are usually chalky, focal and tend to be bilateral when present. Chest CT is much more sensitive than CXR for the detection of lung nodules and subtle fibrosis. Pulmonary nodules tend to be tiny, usually termed “micronodules” ranging from 2 to 5 mm, typically located along the bronchovascular bundles, interlobular septa, interlobar fissures and subpleural regions, which constitute the “perilymphatic distribution (A). Pulmonary fibrotic changes may be a dominant feature with typical features of architectural distortion, volume loss and bronchiectasis, which tend to predominate in the middle and upper lung zones (B). Recently, the “dark lymph node” or the “cluster of black pearls” sign (defined by tiny round nodules each measuring 1–2 mm which are seen uniformly distributed throughout all or part of the lymph node) has been described as relatively specific of sarcoidosis with negative and positive predictive values of 96 and 91%, respectively. The “galaxy” sign is also highly suggestive for sarcoidosis; it consists of a large nodule, usually with irregular boundaries, surrounded by a border of tiny satellite nodules. Alveolar, pseudo-alveolar consolidations, or diffuse ground glass are rarely the cause of sarcoidosis-associated radiological abnormalities.",,
+A059,Guillain-Barré syndrome,"Guillain-Barre syndrome can present with weakness and sensory signs, though these can be asymmetrical or predominantly proximal or distal.","[S1] Diagnosis and management of Guillain-Barré syndrome in ten steps. / Step 1: when to suspect GBS / Variants: Some patients have a distinct and persistent clinical variant of GBS that does not progress to the classic pattern of sensory loss and weakness. These variants include: weakness without sensory signs (pure motor variant); weakness limited to the cranial nerves (bilateral facial palsy with paraesthesias), upper limbs (pharyngeal–cervical–brachial weakness) or lower limbs (paraparetic variant); and the Miller Fisher syndrome (MFS), which in its full manifestation consists of ophthalmoplegia, areflexia and ataxia,, (Fig. and Table ). In general, GBS variants are rarely ‘pure’ and often overlap in part with the classic syndrome or show features that are typical of other variant forms.
+
+[S2] Diagnosis and management of Guillain-Barré syndrome in ten steps. / Step 1: when to suspect GBS / Atypical clinical presentation: GBS can also present in an atypical manner. Weakness and sensory signs, though always bilateral, can be asymmetrical or predominantly proximal or distal, and can start in the legs, the arms or simultaneously in all limbs,. Furthermore, severe and diffuse pain or isolated cranial nerve dysfunction can precede the onset of weakness. Young (<6 years old) children in particular can present with nonspecific or atypical clinical features, such as poorly localized pain, refusal to bear weight, irritability, meningism, or an unsteady gait,. Failure to recognize these signs as an early presentation of GBS might cause delay in diagnosis. In a minority of patients with atypical GBS, particularly those with only motor signs (pure motor variant) and an AMAN subtype on electrophysiological examination, normal or even exaggerated reflexes might be observed throughout the disease course.
+
+[S3] Guillain-Barre Syndrome / Overview: Guillain-Barre syndrome is a rare disorder that causes your immune system to attack your peripheral nervous system (PNS). The PNS nerves connect your brain and spinal cord with the rest of your body. Damage to these nerves makes it hard for them to transmit signals. As a result, your muscles have trouble responding to your brain. No one knows what causes the syndrome. Sometimes it is triggered by an infection, surgery, or a vaccination.
+The first symptom is usually weakness or a tingling feeling in your legs. The feeling can spread to your upper body. In severe cases, you become almost paralyzed. This is life-threatening. You might need a respirator to breathe. Symptoms usually worsen over a period of weeks and then stabilize.
+Guillain-Barre can be hard to diagnose. Possible tests include nerve tests and a spinal tap. Most people recover. Recovery can take a few weeks to a few years. Treatment can help symptoms, and may include medicines or a procedure called plasma exchange.
+NIH: National Institute of Neurological Disorders and Stroke",,
+A060,Stable angina,"Chronic stable angina is a symptom of coronary artery disease and is characterized by predictable chest pain or discomfort in the substernal area, which can be relieved by rest and may vary in severity.","[S2] Impact of self-management interventions on stable angina symptoms and health-related quality of life: a meta-analysis. / Background: Chronic stable angina (CSA) is a primary symptom of coronary artery disease (CAD) characterized by the predictable occurrence of pain or discomfort in the substernal and adjacent areas of the chest. Symptomatology can vary in terms of severity (Canadian Cardiovascular Society [CCS] class) and may include anginal equivalents such as nausea, breathlessness upon exertion, and/or fatigue. Classic presentation of CSA is featured by reversibility of symptoms and repetitiveness of angina episodes over time, typically months or years. As CAD survival rates increase, the global prevalence of CSA is also rising. Prevalence estimates suggest that CSA affects 3.8% of Americans aged 20 and over (6 million) and 1.9% of Canadians over the age of 12 (n = 483,000). In Scotland, CSA is prevalent in 2.6% of the general population, with 28 per 1000 men and 25 per 1000 women being affected, respectively.",,
+A061,Chronic rhinosinusitis,"Chronic rhinosinusitis is a condition where the sinuses are inflamed for more than 12 weeks, and it can cause nasal congestion or a clear runny nose, a cough, and other symptoms like fever, weakness, and fatigue.","[S1] Sinusitis / Overview: Symptoms of sinusitis can include fever, weakness, fatigue, cough, and congestion. There may also be mucus drainage in the back of the throat, called postnasal drip. Your health care professional diagnoses sinusitis based on your symptoms and an examination of your nose and face. You may also need imaging tests. Treatments include antibiotics, decongestants, and pain relievers. Using heat pads on the inflamed area, saline nasal sprays, and vaporizers can also help.
+
+[S2] Sinusitis / Overview: Sinusitis means your sinuses are inflamed. The cause can be an infection or another problem. Your sinuses are hollow air spaces within the bones surrounding the nose. They produce mucus, which drains into the nose. If your nose is swollen, this can block the sinuses and cause pain.
+There are several types of sinusitis, including:
+- Acute, which lasts up to 4 weeks
+- Subacute, which lasts 4 to 12 weeks
+- Chronic, which lasts more than 12 weeks and can continue for months or even years
+- Recurrent, with several attacks within a year
+Acute sinusitis often starts as a cold, which then turns into a bacterial infection. Allergies, nasal problems, and certain diseases can also cause acute and chronic sinusitis.",,
+A062,Acute laryngitis,"Laryngitis is swelling of the voice box, which can cause a hoarse voice or loss of voice.","[S1] Throat Disorders / Overview: Your throat is a tube that carries food to your esophagus and air to your windpipe and larynx. The technical name for your throat is the pharynx.
+Throat problems are common. You've probably had a sore throat . The cause is usually a viral infection, but other causes include allergies, infection with strep bacteria or the leaking of stomach acids back up into the esophagus, called GERD .
+Other problems that affect the throat include:
+- Tonsillitis - inflammation of the tonsils
+- Cancer
+- Croup - inflammation, usually in small children, which causes a barking cough
+- Laryngitis - swelling of the voice box, which can cause a hoarse voice or loss of voice
+Most throat problems are minor and go away on their own. Treatments, when needed, depend on the problem.",,
+A063,URTI,"Common cold is a mild infection of the upper respiratory tract, which includes the nose and throat.","[S1] Common Cold / What are the symptoms of the common cold?: The symptoms of a common cold usually include:
+- Sneezing
+- Stuffy nose (congestion)
+- Runny nose
+- Sore throat
+- Coughing
+- Headache
+The symptoms usually start a few days after you become infected with the virus. Some symptoms can last for 10-14 days.",,
+A064,Allergic sinusitis,"Hay Fever is an allergy triggered by pollen, which can cause itching in the eyes, nose, and throat.","[S1] Hay Fever / Overview: Each spring, summer, and fall, trees, weeds, and grasses release tiny pollen grains into the air. Some of the pollen ends up in your nose and throat. This can trigger a type of allergy called hay fever.
+Symptoms can include:
+- Sneezing, often with a runny or clogged nose
+- Coughing and postnasal drip
+- Itching eyes, nose and throat
+- Red and watery eyes
+- Dark circles under the eyes
+Your health care provider may diagnose hay fever based on a physical exam and your symptoms. Sometimes skin or blood tests are used. Taking medicines and using nasal sprays can relieve symptoms. You can also rinse out your nose, but be sure to use distilled or sterilized water with saline. Allergy shots can help make you less sensitive to pollen and provide long-term relief.",,
+A065,Localized edema,"Edema means swelling caused by fluid in your body's tissues. It usually occurs in the feet, ankles and legs, but it can involve your entire body.","[S1] Edema / Overview: Edema means swelling caused by fluid in your body's tissues. It usually occurs in the feet, ankles and legs, but it can involve your entire body.
+Causes of edema include:
+- Eating too much salt
+- Sunburn
+- Heart failure
+- Kidney disease
+- Liver problems from cirrhosis
+- Pregnancy
+- Problems with lymph nodes , especially after mastectomy
+- Some medicines
+- Standing or walking a lot when the weather is warm
+To keep swelling down, your health care provider may recommend keeping your legs raised when sitting, wearing support stockings, limiting how much salt you eat, or taking a medicine called a diuretic - also called a water pill.",,
+A066,Tuberculosis,"Tuberculosis can cause chills and fever, night sweats, losing weight without trying, loss of appetite, and weakness or fatigue when the disease is active in the lungs or throat.","[S3] Tuberculosis / What are the symptoms of tuberculosis (TB)?: Most people who have TB germs in their bodies don't get sick with TB disease. Instead, they have inactive TB infection. With an inactive TB infection, you:
+- Don't have symptoms
+- Can't spread TB to others
+- Could get sick with active TB disease in the future if your immune system becomes weak for another reason
+- Need to take medicine to prevent getting sick with active TB disease in the future
+If you have TB disease , the TB germs are active, meaning that they are growing (multiplying) inside your body and making you sick. If the TB is growing in your lungs or throat, you can spread the TB germs to other people. You can get sick with TB disease weeks to years after you're infected with TB germs.
+With TB disease, your symptoms will depend on where the TB is growing in your body:
+- General symptoms may include: Chills and fever
+- Night sweats (heavy sweating during sleep)
+- Losing weight without trying
+- Loss of appetite
+- Weakness or fatigue",,
+A067,GERD,"GERD can cause pain in the lower chest, belly, or epigastric area, and may include a burning or sensitive feeling that is described as a knife stroke or tugging.","[S1] GERD / What are common symptoms of GERD?: The most common symptom of GERD is heartburn . This is a burning feeling in your chest or throat. You can also have GERD without having heartburn. Other symptoms may include:
+- Tasting acid or food in the back of your mouth
+- A dry cough or hoarse voice
+- Asthma -like symptoms
+- Trouble swallowing
+Get medical help right away if you have chest pain with shortness of breath , or pain in your jaw or arm. These can be signs of a heart problem.
+
+[S2] Heartburn / Overview: Heartburn is a painful burning feeling in your chest or throat. It happens when stomach acid backs up into your esophagus, the tube that carries food from your mouth to your stomach.
+If you have heartburn more than twice a week, you may have GERD . But you can have GERD without having heartburn.
+Pregnancy, certain foods, alcohol, and some medications can bring on heartburn. Treating heartburn is important because over time reflux can damage the esophagus.
+Over-the-counter medicines may help. If the heartburn continues, you may need prescription medicines or surgery.
+If you have other symptoms such as crushing chest pain, it could be a heart attack . Get help immediately.
+
+[S3] GERD / What is GERD?: Sometimes, after eating a large meal or lying down too soon after eating, you might feel acid coming up into your throat. This is called gastroesophageal reflux (GER). It happens when the muscle at the end of your esophagus (the tube that carries food from your mouth to your stomach) doesn't close properly. Stomach contents can then move back up and irritate the esophagus.
+Having reflux occasionally is common. But if you have symptoms two or more times a week or if they cause damage to the lining of your esophagus, you may have gastroesophageal reflux disease (GERD). GERD is a chronic (long-lasting) condition that can cause discomfort and, over time, lead to other health problems.
+Anyone can have GERD, including infants and children .",,
+A068,Anaphylaxis,"Anaphylaxis can cause symptoms such as itching, hives, redness, swelling, sneezing, stuffy nose, runny nose, itching or swelling of the lips or tongue, trouble swallowing, shortness of breath, coughing, wheezing, chest pain or tightness, vomiting, diarrhea, cramps, dizziness, or fainting.","[S1] Anaphylaxis / Overview: Anaphylaxis is a serious allergic reaction . It can begin very quickly, and symptoms may be life-threatening. The most common causes are reactions to foods (especially peanuts), medications , and stinging insects . Other causes include exercise and exposure to latex . Sometimes no cause can be found.
+It can affect many organs:
+- Skin - itching, hives, redness, swelling
+- Nose - sneezing, stuffy nose, runny nose
+- Mouth - itching, swelling of the lips or tongue
+- Throat - itching, tightness, trouble swallowing, swelling of the back of the throat
+- Chest - shortness of breath, coughing, wheezing, chest pain or tightness
+- Heart - weak pulse, passing out, shock
+- Gastrointestinal tract - vomiting, diarrhea, cramps
+- Nervous system - dizziness or fainting
+If someone is having a serious allergic reaction, call 911. If an auto-injector is available, give the person the injection right away.",,
+A069,Acute otitis media,"Ear infections, also known as acute otitis media, are infections of the middle ear that can cause pain, tugging at ears, crying more than usual, and hearing problems.","[S1] Ear Infections / Overview: Ear infections are the most common reason parents bring their child to a doctor. Three out of four children will have at least one ear infection by their third birthday. Adults can also get ear infections, but they are less common.
+The infection usually affects the middle ear and is called otitis media. The tubes inside the ears become clogged with fluid and mucus. This can affect hearing, because sound cannot get through all that fluid.
+If your child isn't old enough to say ""My ear hurts,"" here are a few things to look for:
+- Tugging at ears
+- Crying more than usual
+- Fluid draining from the ear
+- Trouble sleeping
+- Balance difficulties
+- Hearing problems
+Your health care provider will diagnose an ear infection by looking inside the ear with an instrument called an otoscope.
+Often, ear infections go away on their own. Your health care provider may recommend pain relievers. Severe infections and infections in young babies may require antibiotics.",,
+A070,GERD,"GERD is a chronic (long-lasting) condition that can cause discomfort and, over time, lead to other health problems.","[S1] Heartburn / Overview: Heartburn is a painful burning feeling in your chest or throat. It happens when stomach acid backs up into your esophagus, the tube that carries food from your mouth to your stomach.
+If you have heartburn more than twice a week, you may have GERD . But you can have GERD without having heartburn.
+Pregnancy, certain foods, alcohol, and some medications can bring on heartburn. Treating heartburn is important because over time reflux can damage the esophagus.
+Over-the-counter medicines may help. If the heartburn continues, you may need prescription medicines or surgery.
+If you have other symptoms such as crushing chest pain, it could be a heart attack . Get help immediately.
+
+[S2] GERD / What are common symptoms of GERD?: The most common symptom of GERD is heartburn . This is a burning feeling in your chest or throat. You can also have GERD without having heartburn. Other symptoms may include:
+- Tasting acid or food in the back of your mouth
+- A dry cough or hoarse voice
+- Asthma -like symptoms
+- Trouble swallowing
+Get medical help right away if you have chest pain with shortness of breath , or pain in your jaw or arm. These can be signs of a heart problem.
+
+[S3] GERD / What is GERD?: Sometimes, after eating a large meal or lying down too soon after eating, you might feel acid coming up into your throat. This is called gastroesophageal reflux (GER). It happens when the muscle at the end of your esophagus (the tube that carries food from your mouth to your stomach) doesn't close properly. Stomach contents can then move back up and irritate the esophagus.
+Having reflux occasionally is common. But if you have symptoms two or more times a week or if they cause damage to the lining of your esophagus, you may have gastroesophageal reflux disease (GERD). GERD is a chronic (long-lasting) condition that can cause discomfort and, over time, lead to other health problems.
+Anyone can have GERD, including infants and children .",,
+A071,Atrial fibrillation,Atrial fibrillation is a type of arrhythmia where the heart beats irregularly and sometimes much faster than normal.,"[S1] Atrial Fibrillation / What is atrial fibrillation (AFib)?: Atrial fibrillation, also known as AFib or AF, is one of the most common types of arrhythmias . Arrhythmias are problems with the rate or rhythm of your heartbeat. They can cause your heart to beat too slowly, too fast, or in an irregular way.
+If you have AFib, your heart beats irregularly and sometimes much faster than normal. Also, your heart's upper and lower chambers do not work together as they should. When this happens, the lower chambers do not fill completely or pump enough blood to your lungs and body. This can cause symptoms such as dizziness , fatigue , and a pounding heartbeat.
+AFib may happen in brief episodes, or it may be a permanent condition. It's very important to treat it, since AFib can put you at risk for stroke and other heart conditions .",,
+A072,Acute rhinosinusitis,"Sinusitis is an inflammation of the sinuses, which are hollow air spaces within the bones surrounding the nose. It can cause symptoms such as pain in the face, including the forehead, cheeks, nose, and eyes, as well as a burning sensation and loss of sense of smell.","[S1] Sinusitis / Overview: Symptoms of sinusitis can include fever, weakness, fatigue, cough, and congestion. There may also be mucus drainage in the back of the throat, called postnasal drip. Your health care professional diagnoses sinusitis based on your symptoms and an examination of your nose and face. You may also need imaging tests. Treatments include antibiotics, decongestants, and pain relievers. Using heat pads on the inflamed area, saline nasal sprays, and vaporizers can also help.
+
+[S2] Sinusitis / Overview: Sinusitis means your sinuses are inflamed. The cause can be an infection or another problem. Your sinuses are hollow air spaces within the bones surrounding the nose. They produce mucus, which drains into the nose. If your nose is swollen, this can block the sinuses and cause pain.
+There are several types of sinusitis, including:
+- Acute, which lasts up to 4 weeks
+- Subacute, which lasts 4 to 12 weeks
+- Chronic, which lasts more than 12 weeks and can continue for months or even years
+- Recurrent, with several attacks within a year
+Acute sinusitis often starts as a cold, which then turns into a bacterial infection. Allergies, nasal problems, and certain diseases can also cause acute and chronic sinusitis.",,
+A073,Guillain-Barré syndrome,"Patients with the classic sensorimotor form of GBS present with distal paraesthesias or sensory loss, accompanied or followed by weakness that starts in the legs and progresses to the arms and cranial muscles.","[S3] Diagnosis and management of Guillain-Barré syndrome in ten steps. / Step 1: when to suspect GBS / Typical clinical features: GBS should be considered as a diagnosis in patients who have rapidly progressive bilateral weakness of the legs and/or arms, in the absence of CNS involvement or other obvious causes. Patients with the classic sensorimotor form of GBS present with distal paraesthesias or sensory loss, accompanied or followed by weakness that starts in the legs and progresses to the arms and cranial muscles. Reflexes are decreased or absent in most patients at presentation and in almost all patients at nadir,. Dysautonomia is common and can include blood pressure or heart rate instability, pupillary dysfunction, and bowel or bladder dysfunction. Pain is frequently reported and can be muscular, radicular or neuropathic. Disease onset is acute or subacute, and patients typically reach maximum disability within 2 weeks. In patients who reach maximum disability within 24 h of disease onset or after 4 weeks, alternative diagnoses should be considered,. GBS has a monophasic clinical course, although TRFs and relapses occur in a minority of patients,.",,
+A074,Tuberculosis,Tuberculosis can cause a cough that lasts longer than 3 weeks.,"[S1] Tuberculosis / What are the symptoms of tuberculosis (TB)?: - Symptoms from TB disease in your lungs may include: A cough that lasts longer than 3 weeks
+- Coughing up blood or sputum (a thick mucus from the lungs)
+- Chest pain",,
+A075,Acute COPD exacerbation / infection,COPD is a group of lung diseases that make it hard to breathe and get worse over time. It can cause wheezing or a whistling or squeaky sound when you breathe.,"[S1] COPD / What are the symptoms of COPD?: At first, you may have no symptoms or only mild symptoms. As the disease gets worse, your symptoms usually become more severe. They can include:
+- Frequent coughing or a cough that produces a lot of mucus
+- Wheezing or a whistling or squeaky sound when you breathe
+- Shortness of breath, especially with physical activity
+- Tightness in your chest
+- Fatigue
+Some people with COPD get frequent respiratory infections such as colds and the flu . In severe cases, COPD can cause weight loss, weakness in your lower muscles, and swelling in your ankles, feet, and legs.",,
+A076,Stable angina,"Angina may feel like pressure or a squeezing pain in your chest. It may feel like indigestation. You may also feel pain in your shoulders, arms, neck, jaw, or back.","[S1] Angina / Overview: Angina is chest pain or discomfort you feel when there is not enough blood flow to your heart muscle. Your heart muscle needs the oxygen that the blood carries. Angina may feel like pressure or a squeezing pain in your chest. It may feel like indigestion. You may also feel pain in your shoulders, arms, neck, jaw, or back.
+Angina is a symptom of coronary artery disease (CAD), the most common heart disease . CAD happens when a sticky substance called plaque builds up in the arteries that supply blood to the heart, reducing blood flow.
+There are three types of angina:
+- Stable angina is the most common type. It happens when the heart is working harder than usual. Stable angina has a regular pattern. Rest and medicines usually help.
+- Unstable angina is the most dangerous. It does not follow a pattern and can happen without physical exertion. It does not go away with rest or medicine. It is a sign that you could have a heart attack soon.",,
+A077,GERD,"GERD can cause symptoms such as pain in the chest or upper abdomen, which may radiate to the lower chest or upper chest.","[S1] GERD / What are common symptoms of GERD?: The most common symptom of GERD is heartburn . This is a burning feeling in your chest or throat. You can also have GERD without having heartburn. Other symptoms may include:
+- Tasting acid or food in the back of your mouth
+- A dry cough or hoarse voice
+- Asthma -like symptoms
+- Trouble swallowing
+Get medical help right away if you have chest pain with shortness of breath , or pain in your jaw or arm. These can be signs of a heart problem.
+
+[S2] Heartburn / Overview: Heartburn is a painful burning feeling in your chest or throat. It happens when stomach acid backs up into your esophagus, the tube that carries food from your mouth to your stomach.
+If you have heartburn more than twice a week, you may have GERD . But you can have GERD without having heartburn.
+Pregnancy, certain foods, alcohol, and some medications can bring on heartburn. Treating heartburn is important because over time reflux can damage the esophagus.
+Over-the-counter medicines may help. If the heartburn continues, you may need prescription medicines or surgery.
+If you have other symptoms such as crushing chest pain, it could be a heart attack . Get help immediately.",,
+A078,Atrial fibrillation,"Atrial fibrillation is a type of arrhythmia where the heart beats irregularly and sometimes much faster than normal, which can cause symptoms such as heart palpitations, dizziness, and fatigue.","[S1] Atrial Fibrillation / What are the symptoms of atrial fibrillation (AFib)?: Some people who have AFib don't have any symptoms and don't know they have it. If you do have symptoms, you may only notice them once in a while. Or you may have symptoms that are more frequent. And in some cases, the symptoms might be severe. If you have heart disease, you are more likely to notice your symptoms. And those symptoms could get worse if your heart disease gets worse.
+The symptoms of AFib can include:
+- Extreme fatigue, which is the most common symptom
+- Heart palpitations (the feeling that your heart is skipping a beat, fluttering, pounding, or beating too hard or too fast)
+- Trouble breathing , especially when lying down or when exercising
+- Chest pain
+- Dizziness or fainting
+- Low blood pressure
+
+[S2] Atrial Fibrillation / What is atrial fibrillation (AFib)?: Atrial fibrillation, also known as AFib or AF, is one of the most common types of arrhythmias . Arrhythmias are problems with the rate or rhythm of your heartbeat. They can cause your heart to beat too slowly, too fast, or in an irregular way.
+If you have AFib, your heart beats irregularly and sometimes much faster than normal. Also, your heart's upper and lower chambers do not work together as they should. When this happens, the lower chambers do not fill completely or pump enough blood to your lungs and body. This can cause symptoms such as dizziness , fatigue , and a pounding heartbeat.
+AFib may happen in brief episodes, or it may be a permanent condition. It's very important to treat it, since AFib can put you at risk for stroke and other heart conditions .",,
+A079,URTI,Common cold can cause sore throat.,"[S1] Common Cold / What are the symptoms of the common cold?: The symptoms of a common cold usually include:
+- Sneezing
+- Stuffy nose (congestion)
+- Runny nose
+- Sore throat
+- Coughing
+- Headache
+The symptoms usually start a few days after you become infected with the virus. Some symptoms can last for 10-14 days.",,
+A080,Guillain-Barré syndrome,"Guillain-Barre syndrome can cause weakness in the facial muscles and/or eyes, which is a variant of the condition known as bilateral facial palsy with paraesthesias.","[S1] Diagnosis and management of Guillain-Barré syndrome in ten steps. / Step 1: when to suspect GBS / Variants: Some patients have a distinct and persistent clinical variant of GBS that does not progress to the classic pattern of sensory loss and weakness. These variants include: weakness without sensory signs (pure motor variant); weakness limited to the cranial nerves (bilateral facial palsy with paraesthesias), upper limbs (pharyngeal–cervical–brachial weakness) or lower limbs (paraparetic variant); and the Miller Fisher syndrome (MFS), which in its full manifestation consists of ophthalmoplegia, areflexia and ataxia,, (Fig. and Table ). In general, GBS variants are rarely ‘pure’ and often overlap in part with the classic syndrome or show features that are typical of other variant forms.",,
+A081,Unstable angina,"Unstable angina is a type of angina that is most dangerous and can cause chest pain, pressure, or a squeezing sensation in the chest, which may also be felt in the shoulders, arms, neck, jaw, or back.","[S1] Angina / Overview: Angina is chest pain or discomfort you feel when there is not enough blood flow to your heart muscle. Your heart muscle needs the oxygen that the blood carries. Angina may feel like pressure or a squeezing pain in your chest. It may feel like indigestion. You may also feel pain in your shoulders, arms, neck, jaw, or back.
+Angina is a symptom of coronary artery disease (CAD), the most common heart disease . CAD happens when a sticky substance called plaque builds up in the arteries that supply blood to the heart, reducing blood flow.
+There are three types of angina:
+- Stable angina is the most common type. It happens when the heart is working harder than usual. Stable angina has a regular pattern. Rest and medicines usually help.
+- Unstable angina is the most dangerous. It does not follow a pattern and can happen without physical exertion. It does not go away with rest or medicine. It is a sign that you could have a heart attack soon.",,
+A082,Acute COPD exacerbation / infection,COPD is a group of lung diseases that make it hard to breathe and get worse over time. It can cause wheezing or a whistling or squeaky sound when you breathe.,"[S1] COPD / What are the symptoms of COPD?: At first, you may have no symptoms or only mild symptoms. As the disease gets worse, your symptoms usually become more severe. They can include:
+- Frequent coughing or a cough that produces a lot of mucus
+- Wheezing or a whistling or squeaky sound when you breathe
+- Shortness of breath, especially with physical activity
+- Tightness in your chest
+- Fatigue
+Some people with COPD get frequent respiratory infections such as colds and the flu . In severe cases, COPD can cause weight loss, weakness in your lower muscles, and swelling in your ankles, feet, and legs.",,
+A083,Acute COPD exacerbation / infection,"COPD can cause shortness of breath, especially with physical activity.","[S1] COPD / What are the symptoms of COPD?: At first, you may have no symptoms or only mild symptoms. As the disease gets worse, your symptoms usually become more severe. They can include:
+- Frequent coughing or a cough that produces a lot of mucus
+- Wheezing or a whistling or squeaky sound when you breathe
+- Shortness of breath, especially with physical activity
+- Tightness in your chest
+- Fatigue
+Some people with COPD get frequent respiratory infections such as colds and the flu . In severe cases, COPD can cause weight loss, weakness in your lower muscles, and swelling in your ankles, feet, and legs.",,
+A084,Viral pharyngitis,"Viral pharyngitis can cause pain in the throat, tonsils, or pharynx, and the pain can be sensitive and precisely located.","[S1] Sore Throat / Overview: Your throat is a tube that carries food to your esophagus and air to your windpipe and larynx (also called the voice box). The technical name for the throat is pharynx.
+You can have a sore throat for many reasons. Often, colds and flu cause sore throats. Other causes can include:
+- Allergies
+- Mononucleosis
+- Smoking
+- Strep throat
+- Tonsillitis
+Treatment depends on the cause. Sucking on lozenges, drinking lots of liquids, and gargling may ease the pain. Over-the-counter pain relievers can also help, but children should not take aspirin.",,
+A085,Sarcoidosis,"Bone sarcoidosis can cause dactylitis, which involves the bones and soft tissue with slight swelling, tenderness, and limitations of movement.","[S3] Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis. / 2. Clinical Manifestations / 2.4. Musculoskeletal Manifestations: Bone sarcoidosis is observed in 0.5% to 30% of patients depending on the sensitivity of imaging procedures and is frequently associated with lupus pernio, uveitis and a chronic multisystemic course of the disease. On the other hand, Sparks et al. reported only 20 cases (1.5%) of osseous involvement detected in 2013 patients with sarcoidosis identified between 1994 and 2013 at Brigham and Women’s Hospital in Boston, Massachusetts. Bone lesions are asymptomatic in half cases. They are commonly located in the phalanges of the hands and feet and are usually bilateral. Dactylitis typically involves the bones and soft tissue with slight swelling, tenderness and limitations of the movement (A). The skull, as well as long bones, ribs, pelvis and axial skeleton may also be affected. Radiographic investigations may revelate sclerotic (typically in the spine) and/or osteolytic lesions, cystic and punched out lesions and cortical abnormalities (B). Vertebral sarcoidosis can affect lower thoracic and upper lumbar vertebrae and may mimic metastatic lesions. The use of more sensitive imaging procedures, such as MRI or nuclear imaging, reveals a higher rate of bone involvement than does radiography. Using fluorine-18 fluorodeoxyglucose positron emission tomography/computed tomography (18F-FDG PET CT), Demaria et al. have recently shown that bone sarcoidosis occurs in 14% of patients with sarcoidosis and affects multiple bones and mostly the axial skeleton (spine then pelvis, then sternum). Only patients with hand involvement had bony symptoms (pain and/or swelling).",,
+A086,GERD,"GERD is a chronic (long-lasting) condition that can cause discomfort and, over time, lead to other health problems.","[S1] Heartburn / Overview: Heartburn is a painful burning feeling in your chest or throat. It happens when stomach acid backs up into your esophagus, the tube that carries food from your mouth to your stomach.
+If you have heartburn more than twice a week, you may have GERD . But you can have GERD without having heartburn.
+Pregnancy, certain foods, alcohol, and some medications can bring on heartburn. Treating heartburn is important because over time reflux can damage the esophagus.
+Over-the-counter medicines may help. If the heartburn continues, you may need prescription medicines or surgery.
+If you have other symptoms such as crushing chest pain, it could be a heart attack . Get help immediately.
+
+[S2] GERD / What is GERD?: Sometimes, after eating a large meal or lying down too soon after eating, you might feel acid coming up into your throat. This is called gastroesophageal reflux (GER). It happens when the muscle at the end of your esophagus (the tube that carries food from your mouth to your stomach) doesn't close properly. Stomach contents can then move back up and irritate the esophagus.
+Having reflux occasionally is common. But if you have symptoms two or more times a week or if they cause damage to the lining of your esophagus, you may have gastroesophageal reflux disease (GERD). GERD is a chronic (long-lasting) condition that can cause discomfort and, over time, lead to other health problems.
+Anyone can have GERD, including infants and children .
+
+[S3] GERD / What are common symptoms of GERD?: The most common symptom of GERD is heartburn . This is a burning feeling in your chest or throat. You can also have GERD without having heartburn. Other symptoms may include:
+- Tasting acid or food in the back of your mouth
+- A dry cough or hoarse voice
+- Asthma -like symptoms
+- Trouble swallowing
+Get medical help right away if you have chest pain with shortness of breath , or pain in your jaw or arm. These can be signs of a heart problem.",,
+A087,GERD,The most common symptom of GERD is heartburn. This is a burning feeling in your chest or throat.,"[S3] GERD / What are common symptoms of GERD?: The most common symptom of GERD is heartburn . This is a burning feeling in your chest or throat. You can also have GERD without having heartburn. Other symptoms may include:
+- Tasting acid or food in the back of your mouth
+- A dry cough or hoarse voice
+- Asthma -like symptoms
+- Trouble swallowing
+Get medical help right away if you have chest pain with shortness of breath , or pain in your jaw or arm. These can be signs of a heart problem.",,
+A088,Panic attack,Panic Disorder can cause sudden and repeated panic attacks with symptoms like pounding or racing heart.,"[S1] Panic Disorder / What are the symptoms of panic disorder?: People with panic disorder may have:
+- Sudden and repeated panic attacks of overwhelming anxiety and fear
+- A feeling of being out of control or a fear of death during a panic attack
+- An intense worry about another panic attack
+- A fear or avoidance of places and situations where they had panic attacks in the past
+- Physical symptoms during a panic attack, such as: Pounding or racing heart
+- Sweating or chills
+- Trembling or shaking
+- Trouble breathing
+- The feeling that they are choking
+- Weakness or dizziness
+- Chest pain
+- Stomach pain or nausea
+Panic attacks can happen anytime, without warning. They can last anywhere from a few minutes to over an hour.",,
+A089,Whooping cough,"Whooping cough, or pertussis, is a respiratory infection that can cause coughing fits. In serious cases, the coughing can become violent and rapid. You may cough so hard that you vomit.","[S1] Whooping Cough / What is whooping cough?: Whooping cough, or pertussis, is a respiratory infection that can cause coughing fits. In serious cases, the coughing can become violent and rapid. You may cough so hard that you vomit . The name of the disease comes from the whooping noise you might make when you try to breathe in after coughing.
+Whooping cough is very contagious and can affect anyone. But it can be especially serious in babies who did not yet get the vaccine. About half of babies under age one who get whooping cough need care in the hospital.",,
+A090,Panic attack,"Panic Disorder is associated with recurrent, unexpected panic attacks characterized by sudden, intense fear/discomfort episodes, with symptoms such as chest pain, palpitations, dyspnea, and breathlessness.","[S1] Panic Disorder / What are the symptoms of panic disorder?: People with panic disorder may have:
+- Sudden and repeated panic attacks of overwhelming anxiety and fear
+- A feeling of being out of control or a fear of death during a panic attack
+- An intense worry about another panic attack
+- A fear or avoidance of places and situations where they had panic attacks in the past
+- Physical symptoms during a panic attack, such as: Pounding or racing heart
+- Sweating or chills
+- Trembling or shaking
+- Trouble breathing
+- The feeling that they are choking
+- Weakness or dizziness
+- Chest pain
+- Stomach pain or nausea
+Panic attacks can happen anytime, without warning. They can last anywhere from a few minutes to over an hour.
+
+[S2] Management of Treatment-Resistant Panic Disorder. / Introduction: Panic disorder (PD) is a chronic, debilitating anxiety disorder that exhibits a lifetime prevalence of 3–4% in the general population. PD is associated with psychiatric/medical comorbidity; significant impairment of daily functioning, work performance, and quality of life; and relevant social costs.
+The core features of PD are recurrent, unexpected panic attacks (PAs) characterized by sudden, intense fear/discomfort episodes, with a surge of somatic symptoms such as chest pain, palpitations, dyspnea, and breathlessness. Patients also exhibit anticipatory anxiety and/or maladaptive changes in behavior related to PAs. Most subjects with PD fear or avoid multiple situations in which PAs can occur (i.e., agoraphobia).",,
+A091,Unstable angina,Unstable angina is a sign that you could have a heart attack soon.,"[S1] Angina / Overview: Angina is chest pain or discomfort you feel when there is not enough blood flow to your heart muscle. Your heart muscle needs the oxygen that the blood carries. Angina may feel like pressure or a squeezing pain in your chest. It may feel like indigestion. You may also feel pain in your shoulders, arms, neck, jaw, or back.
+Angina is a symptom of coronary artery disease (CAD), the most common heart disease . CAD happens when a sticky substance called plaque builds up in the arteries that supply blood to the heart, reducing blood flow.
+There are three types of angina:
+- Stable angina is the most common type. It happens when the heart is working harder than usual. Stable angina has a regular pattern. Rest and medicines usually help.
+- Unstable angina is the most dangerous. It does not follow a pattern and can happen without physical exertion. It does not go away with rest or medicine. It is a sign that you could have a heart attack soon.",,
+A092,Acute otitis media,"Ear Infections, specifically Acute otitis media, are infections of the middle ear that can cause pain in the ear area and a fever.","[S1] Clinical practice guidelines for acute otitis media in children: a systematic review and appraisal of European national guidelines. / Results / Diagnostic criteria: Of note, 15 of 17 (88%) European guidelines outlined the signs and symptoms for diagnosing AOM (see ) with considerable similarities between the guidelines. Twelve of 17 (71%) used strict combinations of three diagnostic criteria: (1) acute onset of symptoms (ie, otalgia, fever), (2) evidence of middle ear (ME) effusion (ie, tympanic membrane (TM) bulging of TM or otorrhoea on examination) and (3) inflammation of TM on examination.
+
+[S2] Ear Infections / Overview: Ear infections are the most common reason parents bring their child to a doctor. Three out of four children will have at least one ear infection by their third birthday. Adults can also get ear infections, but they are less common.
+The infection usually affects the middle ear and is called otitis media. The tubes inside the ears become clogged with fluid and mucus. This can affect hearing, because sound cannot get through all that fluid.
+If your child isn't old enough to say ""My ear hurts,"" here are a few things to look for:
+- Tugging at ears
+- Crying more than usual
+- Fluid draining from the ear
+- Trouble sleeping
+- Balance difficulties
+- Hearing problems
+Your health care provider will diagnose an ear infection by looking inside the ear with an instrument called an otoscope.
+Often, ear infections go away on their own. Your health care provider may recommend pain relievers. Severe infections and infections in young babies may require antibiotics.",,
+A093,Acute otitis media,"The infection causes the tubes in the ear to become clogged with fluid, which can lead to hearing problems and discomfort.","[S2] Ear Infections / Overview: Ear infections are the most common reason parents bring their child to a doctor. Three out of four children will have at least one ear infection by their third birthday. Adults can also get ear infections, but they are less common.
+The infection usually affects the middle ear and is called otitis media. The tubes inside the ears become clogged with fluid and mucus. This can affect hearing, because sound cannot get through all that fluid.
+If your child isn't old enough to say ""My ear hurts,"" here are a few things to look for:
+- Tugging at ears
+- Crying more than usual
+- Fluid draining from the ear
+- Trouble sleeping
+- Balance difficulties
+- Hearing problems
+Your health care provider will diagnose an ear infection by looking inside the ear with an instrument called an otoscope.
+Often, ear infections go away on their own. Your health care provider may recommend pain relievers. Severe infections and infections in young babies may require antibiotics.",,
+A094,Anemia,"Anemia can cause fatigue, which is a common symptom in women with non-anemic iron deficiency.","[S1] Prevention and Management of Iron Deficiency/Iron-Deficiency Anemia in Women: An Asian Expert Consensus. / 4. Discussion / 4.1. Identification of ID/IDA in Women: Therefore, ID among women is easily missed, leaving early stages of treatable ID unidentified and untreated. For this reason, risk factors and presenting symptoms indicative of ID assume an important role in the diagnostic process, although certain symptoms of ID do not always manifest until IDA develops. When symptoms are present in adolescent females with non-anemic ID, they commonly include fatigue, and decreased verbal learning and memory. In perimenopausal women, these may include fatigue and impaired exercise capacity. However, the extent to which these non-hematological symptoms are manifested before anemia remains unclear, and given the lack of published evidence to directly inform recommendations, there are no firm pathways to guide their investigations or monitoring.",,
+A095,Possible NSTEMI / STEMI,"Heart attack can cause shortness of breath, which may occur before or during chest discomfort and can happen when resting or doing physical activity.","[S1] Heart Attack / What are the symptoms of a heart attack?: Heart attack symptoms can vary from mild to severe. The symptoms one person has may not be the same as someone else's.
+The most common symptoms include:
+- Chest discomfort. It is often in the center or left side of the chest. It usually lasts more than a few minutes and may go away and come back. It can feel like pressure, squeezing, fullness, or pain . It also can feel like heartburn or indigestion.
+- Shortness of breath . Sometimes this is your only symptom. You may get it before or during the chest discomfort. It can happen when you are resting or doing a little bit of physical activity.
+- Discomfort in the upper body. You may feel pain or discomfort in one or both arms, the back, shoulders, neck, jaw, or upper part of the stomach.",,
+A096,URTI,"Common cold is a mild infection of the upper respiratory tract, which includes the nose and throat, and its symptoms usually include a sore throat.","[S1] Common Cold / What are the symptoms of the common cold?: The symptoms of a common cold usually include:
+- Sneezing
+- Stuffy nose (congestion)
+- Runny nose
+- Sore throat
+- Coughing
+- Headache
+The symptoms usually start a few days after you become infected with the virus. Some symptoms can last for 10-14 days.",,
+A097,Scombroid food poisoning,"Scombroid poisoning can cause a generalized itchy rash without wheals, which is a key differentiating factor from food allergies.","[S2] Scombroid poisoning: an anaphylaxis mimic. / Body: Scombroid poisoning is frequently misdiagnosed. Histamine plays a key role in the occurrence of IgE-mediated allergic reactions. Therefore the symptoms produced by scombroid poisoning are almost similar to those of food allergy, and differentiating the two is challenging. Typically, only the person with a history of allergy to the particular food will develop symptoms of allergic reaction after its consumption. In scombroid poisoning, a key differentiating point is that more than one person who has consumed the same food may be affected, and they usually do not have any history of allergies.
+The onset of symptoms is typically within 10–90 min after consumption of the affected fish. Systemic symptoms of scombroid poisoning are summarised in . One of the differentiating factors between the urticarial rash of scombroid poisoning and allergy is the lack of wheals (patchy areas of skin swelling typically known as hives). The rash typically lasts 2–5 h, and patients usually recover within 3–36 h. In a few rare cases requiring hospitalisation for anaphylactic shock, vasopressor support may be required in the initial stages.
+
+[S3] Scombroid poisoning: an anaphylaxis mimic. / Body: A 48-year-old man presented to the ED with complaints of generalised itchy rash over his body about 10 min after eating tuna, followed by swelling of the lips and throat. He had eaten home-cooked frozen tuna fish from Vietnam, which he had bought from an online supplier. He subsequently developed light-headedness with transient blurring of vision, and his systolic blood pressure at home was around 80 mmHg. He had taken a tablet of antihistamine before presenting to the ED. He denied any other complaints. He did not have any previous allergies and had consumed tuna and seafood in the past without any adverse effects. On arrival to the ED, his heart rate was 123 beats/min, blood pressure was 94/63 mmHg and oxygen saturation was 94% on room air. On examination, there was no airway compromise and he had generalised rash over the entire body without any wheals. The rest of his examination was normal. He was initially diagnosed to have Level 1 anaphylaxis based on Brighton criteria and was given 0.3 mg of intramuscular adrenaline, intravenous hydrocortisone and ranitidine. He was also given intravenous fluids, and in view of persistent hypotension, he was given a second dose of intramuscular adrenaline. His symptoms gradually resolved over the next hour, and his blood pressure stabilised to 122/84 mmHg.",,
+A098,Stable angina,"Stable angina is the most common type. It happens when the heart is working harder than usual. It may feel like pressure or a squeezing pain in your chest. It may feel like indigestation. You may also feel pain in your shoulders, arms, neck, jaw, or back.","[S2] Angina / Overview: Angina is chest pain or discomfort you feel when there is not enough blood flow to your heart muscle. Your heart muscle needs the oxygen that the blood carries. Angina may feel like pressure or a squeezing pain in your chest. It may feel like indigestion. You may also feel pain in your shoulders, arms, neck, jaw, or back.
+Angina is a symptom of coronary artery disease (CAD), the most common heart disease . CAD happens when a sticky substance called plaque builds up in the arteries that supply blood to the heart, reducing blood flow.
+There are three types of angina:
+- Stable angina is the most common type. It happens when the heart is working harder than usual. Stable angina has a regular pattern. Rest and medicines usually help.
+- Unstable angina is the most dangerous. It does not follow a pattern and can happen without physical exertion. It does not go away with rest or medicine. It is a sign that you could have a heart attack soon.
+
+[S3] Impact of self-management interventions on stable angina symptoms and health-related quality of life: a meta-analysis. / Background: Chronic stable angina (CSA) is a primary symptom of coronary artery disease (CAD) characterized by the predictable occurrence of pain or discomfort in the substernal and adjacent areas of the chest. Symptomatology can vary in terms of severity (Canadian Cardiovascular Society [CCS] class) and may include anginal equivalents such as nausea, breathlessness upon exertion, and/or fatigue. Classic presentation of CSA is featured by reversibility of symptoms and repetitiveness of angina episodes over time, typically months or years. As CAD survival rates increase, the global prevalence of CSA is also rising. Prevalence estimates suggest that CSA affects 3.8% of Americans aged 20 and over (6 million) and 1.9% of Canadians over the age of 12 (n = 483,000). In Scotland, CSA is prevalent in 2.6% of the general population, with 28 per 1000 men and 25 per 1000 women being affected, respectively.",,
+A099,Viral pharyngitis,"Viral pharyngitis can cause pain in the throat area, including the tonsils, thyroid cartilage, and other regions of the pharynx.","[S1] Sore Throat / Overview: Your throat is a tube that carries food to your esophagus and air to your windpipe and larynx (also called the voice box). The technical name for the throat is pharynx.
+You can have a sore throat for many reasons. Often, colds and flu cause sore throats. Other causes can include:
+- Allergies
+- Mononucleosis
+- Smoking
+- Strep throat
+- Tonsillitis
+Treatment depends on the cause. Sucking on lozenges, drinking lots of liquids, and gargling may ease the pain. Over-the-counter pain relievers can also help, but children should not take aspirin.",,
+A100,Unstable angina,Unstable angina is a type of angina that does not follow a pattern and can happen without physical exertion. It is a sign that you could have a heart attack soon.,"[S1] Angina / Overview: Angina is chest pain or discomfort you feel when there is not enough blood flow to your heart muscle. Your heart muscle needs the oxygen that the blood carries. Angina may feel like pressure or a squeezing pain in your chest. It may feel like indigestion. You may also feel pain in your shoulders, arms, neck, jaw, or back.
+Angina is a symptom of coronary artery disease (CAD), the most common heart disease . CAD happens when a sticky substance called plaque builds up in the arteries that supply blood to the heart, reducing blood flow.
+There are three types of angina:
+- Stable angina is the most common type. It happens when the heart is working harder than usual. Stable angina has a regular pattern. Rest and medicines usually help.
+- Unstable angina is the most dangerous. It does not follow a pattern and can happen without physical exertion. It does not go away with rest or medicine. It is a sign that you could have a heart attack soon.",,

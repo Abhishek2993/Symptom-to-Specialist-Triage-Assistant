@@ -43,8 +43,8 @@ The goal is to shorten the path to the right doctor. The system does not diagnos
 | 2 | DDXPlus baseline model + evaluation harness | ✅ done ([notes](docs/progress/PHASE_2.md), [report](eval/reports/phase2/report.md)) |
 | 3 | Adaptive questionnaire + interactive evaluation | ✅ done ([notes](docs/progress/PHASE_3.md), [report](eval/reports/phase3/report.md)) |
 | 4 | Open-licence RAG corpus + retrieval evaluation | ✅ done ([notes](docs/progress/PHASE_4.md), [report](eval/reports/phase4/report.md)) |
-| 5 | LLM explanations + hybrid + faithfulness evaluation | next |
-| 6 | Facility finder (OpenStreetMap) | planned |
+| 5 | LLM explanations + hybrid + faithfulness evaluation | ✅ done ([notes](docs/progress/PHASE_5.md), [report](eval/reports/phase5/report.md)) |
+| 6 | Facility finder (OpenStreetMap) | next |
 | 7 | Web UI | planned |
 | 8 | Full evaluation, vignette comparison, final docs | planned |
 
@@ -92,6 +92,13 @@ make corpus          # download, verify every licence against the article itself
 make eval-retrieval  # -> eval/reports/phase4/report.md
 ```
 
+LLM explanations and the classical / LLM / hybrid ablation need a local Ollama server with the
+pinned model ([setup](docs/progress/PHASE_5.md#reproducing)); nothing is sent off the machine:
+
+```bash
+make eval-llm        # -> eval/reports/phase5/report.md (about 3 hours on a 4-core CPU)
+```
+
 ## Results (DDXPlus, simulated patients)
 
 Protocol fixed in advance: [docs/EVALUATION.md](docs/EVALUATION.md). 3,000 random test adults
@@ -129,6 +136,27 @@ symptoms; the ranking of candidates still comes from the classifier. 7 of 49 con
 never supported, because of corpus gaps (no source, or sources that don't fit the symptoms); for
 these the app says "insufficient information - see a general physician".
 [Phase 4 notes](docs/progress/PHASE_4.md).
+
+### LLM explanations and ablation (Phase 5)
+
+300 test patients; local Qwen3-4B (4-bit, CPU) via Ollama. The LLM only explains; the classifier,
+rules and condition map decide.
+
+| Arm | Top-1 | Under-triage | Emergency sensitivity | Over-triage |
+|---|---|---|---|---|
+| Hybrid (classical + red flags + LLM) | 98.7% | 0.0% | 100% | 46.0% |
+| LLM only | 15.0% [11.3, 19.0] | 9.7% [6.3, 13.0] | 67.2% | 45.7% |
+| LLM only + red flags | 15.0% | 2.7% | 93.8% | 61.0% |
+
+- On its own, the small LLM is a poor triage system. In the hybrid it changed nothing: it
+  proposed no warning sign, so it never escalated.
+- **Faithfulness:** 61.4% of the sentences it wrote are entailed by the passage they cite
+  (pre-registered checker). It is 70.6% with a checker defect fixed after the run, which is
+  disclosed and labelled post hoc. Unsupported sentences are removed. A candidate left with
+  none gets "insufficient information".
+- 53.5% of true conditions get a cited explanation.
+- A blind human annotation of 100 sentences is pending.
+[Phase 5 notes](docs/progress/PHASE_5.md).
 
 ## Repository layout
 
