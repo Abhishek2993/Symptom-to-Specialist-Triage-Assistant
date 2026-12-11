@@ -1,6 +1,6 @@
 # Data flow
 
-**Version 0.2 (draft, Phase 1).** Describes the target design. Each component's section is
+**Version 0.3 (draft, Phase 5).** Describes the target design. Each component's section is
 confirmed against the implementation when that component is built.
 
 Under GDPR, data concerning health is a special category (Art. 9). The system is designed so
@@ -45,6 +45,32 @@ server. It is opt-in and is disclosed on screen.
 - The embedding model is downloaded once from Hugging Face at setup; no user data is involved.
 - The passage index is a NumPy matrix in memory, not a vector-database service, so there is no
   database process, file or telemetry that could hold queries (ADR 0007).
+
+## Implemented so far (Phase 5: LLM explanations)
+
+What is sent to the LLM, per candidate condition (`triage.explain.prompts`):
+
+| Sent | Not sent |
+|---|---|
+| The condition's name | Anything the user typed (free-text complaint) |
+| The patient's answers, as DDXPlus question wording ("a cough", "pain location: forehead") | Name, contact details, location, device or session identifiers |
+| Age and sex (LLM-only ablation arm only, not in the product path) | Previous sessions (there are none) |
+| Up to 3 corpus passages with their titles | |
+
+- **Local mode (default):** the provider is Ollama at `http://127.0.0.1:11434`. A provider counts
+  as local only if its address is a loopback address (`ProviderInfo.local`); an Ollama server
+  on another machine on the network is treated like a cloud provider and must be disclosed.
+- **Cloud mode:** any OpenAI-compatible endpoint (`provider: openai_compatible`). The same
+  content as above leaves the machine and reaches that provider, under its terms. The API key
+  is read from an environment variable at call time and never logged.
+- **No logging of prompts or answers:** the LLM and explanation modules write no logs; error
+  messages carry HTTP status or exception type only (tested: an error page that echoes the
+  request does not leak into the exception).
+- **The evaluation cache** (`data/cache/llm/`, not committed) stores requests' hashes and the
+  responses for synthetic DDXPlus patients, to make evaluation reproducible. The app must never
+  wrap its client in this cache.
+- **The NLI checker** (`nli-deberta-v3-small`) runs locally with ONNX Runtime; downloaded once
+  from Hugging Face, no user data involved.
 
 ## Dataset and corpus (offline, development time only)
 
