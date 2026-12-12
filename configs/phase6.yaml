@@ -1,0 +1,33 @@
+# Phase 6: facility finder. `make facilities` builds the offline extracts (Overture Maps places,
+# downloaded by range requests from Amazon S3); `make eval-facilities` runs the audit.
+# Protocol: docs/EVALUATION.md section 3d. Fixed before the first extract was built.
+name: phase6
+extract:
+  release: 2026-11-18.0
+  output_dir: data/facilities/overture
+  reference_points: 2000          # sampled from all places in a region ("places people go")
+  seed: 20261212
+  # Boxes are rough on purpose (lon_min, lat_min, lon_max, lat_max). "rural" boxes are
+  # district-scale and include small towns; they contain no city over ~500,000 people.
+  regions:
+    - {name: delhi, label: Delhi, setting: urban, bbox: [76.84, 28.40, 77.35, 28.88]}
+    - {name: mumbai, label: Mumbai, setting: urban, bbox: [72.77, 18.89, 72.99, 19.27]}
+    - {name: bengaluru, label: Bengaluru, setting: urban, bbox: [77.46, 12.83, 77.78, 13.14]}
+    - {name: chennai, label: Chennai, setting: urban, bbox: [80.17, 12.92, 80.31, 13.15]}
+    - {name: kolkata, label: Kolkata, setting: urban, bbox: [88.27, 22.45, 88.45, 22.65]}
+    - {name: lucknow, label: Lucknow, setting: urban, bbox: [80.86, 26.76, 81.06, 26.94]}
+    - {name: patna, label: Patna, setting: urban, bbox: [85.03, 25.56, 85.25, 25.64]}
+    - {name: guwahati, label: Guwahati, setting: urban, bbox: [91.64, 26.10, 91.84, 26.20]}
+    - {name: madhubani, label: "Madhubani district, Bihar", setting: rural, bbox: [85.90, 26.20, 86.30, 26.60]}
+    - {name: barmer, label: "Barmer district, Rajasthan", setting: rural, bbox: [71.00, 25.40, 71.80, 26.00]}
+    - {name: kalahandi, label: "Kalahandi district, Odisha", setting: rural, bbox: [82.90, 19.70, 83.50, 20.20]}
+    - {name: bahraich, label: "Bahraich district, Uttar Pradesh", setting: rural, bbox: [81.40, 27.40, 81.90, 27.90]}
+    - {name: berlin, label: "Berlin (comparison)", setting: comparison, bbox: [13.09, 52.34, 13.76, 52.68]}
+audit:
+  report_dir: eval/reports/phase6
+  points_per_region: 500          # of the reference points, seeded
+  seed: 20261212
+  radii_km: [2, 5, 10, 25]
+  headline_radius_km: 10
+  at: "2026-12-14T11:00:00+05:30"  # a Monday morning, for the finder's hours logic
+  bootstrap_resamples: 1000

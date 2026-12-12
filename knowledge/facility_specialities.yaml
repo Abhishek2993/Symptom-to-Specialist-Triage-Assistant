@@ -1,0 +1,132 @@
+# Facility knowledge map: which facilities count as which specialist, and which are excluded.
+# Data, not code, so a reviewer can check it without reading Python (loader:
+# src/triage/facilities/specialities.py). Specialist names are triage.domain.Specialist values.
+#
+# Sources of the vocabularies:
+# - OpenStreetMap: healthcare:speciality values, https://wiki.openstreetmap.org/wiki/Key:healthcare:speciality
+# - Overture Maps places taxonomy (taxonomy.primary / hierarchy / alternates), release 2026-11-18.0
+#
+# Rules:
+# - A facility gets a specialist only from an explicit tag or category ("tag"), or, if it has
+#   none, from a whole-word keyword in its name ("name"). Name matches are shown as "name
+#   suggests ..." and evaluated against the categories in the Phase 6 audit.
+# - Excluded facilities (dentists, labs, alternative medicine, ...) are never shown: the app
+#   recommends medical doctors only.
+version: 1
+
+osm_speciality:
+  general: general_physician
+  family: general_physician
+  general_practice: general_physician
+  internal: general_physician
+  emergency: emergency_medicine
+  cardiology: cardiologist
+  pulmonology: pulmonologist
+  otolaryngology: ent
+  ear_nose_throat: ent
+  neurology: neurologist
+  gastroenterology: gastroenterologist
+  infectious_diseases: infectious_disease
+  rheumatology: rheumatologist
+  psychiatry: psychiatrist
+  surgery: general_surgeon
+  general_surgery: general_surgeon
+  oncology: oncologist
+  haematology: hematologist
+  hematology: hematologist
+  orthopaedics: orthopedist
+  orthopedics: orthopedist
+  paediatrics: pediatrician
+  pediatrics: pediatrician
+  allergology: allergist
+
+# OSM healthcare:speciality values that mark a non-medical or out-of-scope facility. A facility
+# is excluded only if *all* of its listed specialities are in this list.
+osm_excluded_speciality:
+  [dentistry, orthodontics, ayurveda, homeopathy, unani, siddha, naturopathy, acupuncture,
+   chiropractic, osteopathy, traditional_chinese_medicine, physiotherapy, optometry,
+   ophthalmology, psychology, dialysis, blood_donation, vaccination, abortion, fertility]
+
+overture_category:
+  family_practice: general_physician
+  primary_care_or_general_clinic: general_physician
+  internal_medicine: general_physician
+  general_practice: general_physician
+  emergency_department: emergency_medicine
+  cardiology: cardiologist
+  pediatric_cardiology: cardiologist
+  cardiovascular_and_thoracic_surgery: cardiologist
+  pulmonology: pulmonologist
+  ear_nose_and_throat: ent
+  otolaryngology: ent
+  neurology: neurologist
+  pediatric_neurology: neurologist
+  gastroenterology: gastroenterologist
+  infectious_disease: infectious_disease
+  rheumatology: rheumatologist
+  psychiatry: psychiatrist
+  child_psychiatry: psychiatrist
+  surgery: general_surgeon
+  general_surgery: general_surgeon
+  oncology: oncologist
+  hematology: hematologist
+  orthopedics: orthopedist
+  pediatric_clinic: pediatrician
+  pediatrics: pediatrician
+  allergy_and_immunology: allergist
+
+# Overture categories (matched against primary and hierarchy) that are never shown.
+overture_excluded_category:
+  [dental_clinic, complementary_and_alternative_medicine, diagnostics_imaging_or_lab_service,
+   physical_medicine_and_rehabilitation, vision_or_eye_care_clinic, home_health_care, nursing,
+   blood_and_plasma_donation_center, ambulance_or_ems_service, medical_transportation,
+   counseling, psychology, speech_therapy, audiology, prosthetics, fertility_clinic,
+   medical_service_organization, abuse_and_addiction_treatment_center, sex_therapy,
+   marriage_or_relationship_counseling, occupational_therapy, cosmetic_surgery, spa,
+   pharmacy, health_insurance_office, veterinarian]
+
+# Words in a facility's name that mark it as non-medical or out of scope (whole words or
+# phrases, case-insensitive). Used for facilities without a usable category, e.g. a generic
+# "health_care" place called "Aarya Ayurveda". The second list is ignored when the name also
+# says "hospital" ("City Hospital and Diagnostic Centre" is a hospital).
+name_excluded:
+  [ayurveda, ayurvedic, homeopathy, homoeopathy, homeopathic, homoeopathic, unani, siddha,
+   naturopathy, dental, dentist, dentistry, dentists, veterinary, "pet clinic", "hair transplant",
+   yoga, spa]
+name_excluded_unless_hospital:
+  [physiotherapy, physio, pathology, diagnostic, diagnostics, laboratory, lab, labs, pharmacy,
+   chemist, chemists, "medical store", "medical hall", optical, opticals, "eye care", scan,
+   scans, imaging, "x-ray"]
+
+# Name keywords per specialist (whole words or phrases, case-insensitive). Conservative: a
+# keyword must name the specialty, not just a body part that appears in other names.
+name_keywords:
+  cardiologist: [cardiac, cardiology, cardiologist, "heart hospital", "heart centre",
+                 "heart center", "heart institute", "heart clinic", "heart care"]
+  pulmonologist: [chest clinic, chest hospital, pulmonology, pulmonologist, "lung care",
+                  "lung clinic", "respiratory clinic", "tb hospital", "tb clinic"]
+  ent: [ent, e.n.t, "ear nose throat", "ear, nose", otolaryngology, otorhinolaryngology]
+  neurologist: [neurology, neurologist, neuro, "brain and spine", "brain & spine"]
+  gastroenterologist: [gastro, gastroenterology, gastroenterologist, "liver clinic",
+                       "digestive", "endoscopy"]
+  infectious_disease: ["infectious disease", "infectious diseases", "fever hospital",
+                       "fever clinic"]
+  rheumatologist: [rheumatology, rheumatologist, "arthritis clinic"]
+  psychiatrist: [psychiatry, psychiatrist, psychiatric, "mental health", "mental hospital"]
+  general_surgeon: ["general surgery", "surgical clinic", "surgical centre", "surgical center"]
+  oncologist: [cancer, oncology, oncologist, tumour, tumor]
+  hematologist: [haematology, hematology, haematologist, hematologist, "blood disorders"]
+  orthopedist: [ortho, orthopaedic, orthopedic, orthopaedics, orthopedics, "bone and joint",
+                "bone & joint", fracture]
+  pediatrician: [child, children, childrens, "children's", kids, paediatric, pediatric,
+                 paediatrics, pediatrics, shishu]
+  allergist: [allergy, allergist, "asthma and allergy"]
+  general_physician: ["family clinic", "family physician", "family doctor", "general physician",
+                      "general practitioner", polyclinic]
+
+# Names that contain a keyword above but do not mean that specialty.
+name_keyword_exceptions:
+  - "sacred heart"
+  - "holy heart"
+  - "heart of"
+  - "neurology lab"

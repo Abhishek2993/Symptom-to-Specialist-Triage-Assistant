@@ -1,6 +1,6 @@
 # Evaluation protocol
 
-**Version 0.5 (Phase 5 results).** This document fixes, in advance, how every reported number is
+**Version 0.6 (Phase 6).** This document fixes, in advance, how every reported number is
 produced, so that results cannot be shaped after seeing them. Changes are logged at the end.
 
 ## 1. Data splits and what touches them
@@ -177,6 +177,43 @@ threshold, patients and outputs; the triage results are identical. The pre-regis
 numbers are reported next to it and labelled post hoc. Details:
 `docs/progress/PHASE_5.md`, Finding 3.
 
+## 3d. Facility finder audit (Phase 6)
+
+Fixed before the first extract was built. Implementation: `triage.facilities` and
+`triage.evaluation.facility_audit`; config `configs/phase6.yaml`; `make facilities` then
+`make eval-facilities`. Design: ADR 0009.
+
+**Why this data.** The app's default provider is OpenStreetMap (Overpass API), which the build
+environment cannot reach. The audit therefore uses **Overture Maps places** (release
+2026-11-18.0, CDLA-Permissive-2.0), which is also the app's offline provider. It measures what
+open map data can and cannot support in India; OSM coverage is not measured here (stated as a
+limitation, not estimated).
+
+1. **Regions:** 8 Indian cities, 4 rural districts (with small towns) and Berlin as a
+   comparison, as rough boxes in the config. Health facilities are mapped with
+   `knowledge/facility_specialities.yaml` v1 (exclusions: dentists, labs, alternative medicine,
+   etc.). Records whose source licence is not CDLA-Permissive-2.0 are dropped and counted.
+2. **Reference points:** 500 per region, a seeded sample of *all* places in the region (any
+   category), as a stand-in for "where people are". This over-represents towns within rural
+   boxes, so rural access is if anything overstated.
+3. **Completeness**, per region: share of facilities with a specialty from a category, with a
+   specialty only from the name, with a phone number, with a website, with a confirmed
+   emergency department, and with opening hours.
+4. **Access**, per region: share of reference points with at least one facility within 2, 5,
+   10 and 25 km (straight line) of each type: confirmed emergency department; any hospital; each
+   specialist the condition map recommends (by category; by category or name); general
+   practice. Also the median distance to the nearest. 95% bootstrap CIs over points.
+5. **What the user would see** at the headline radius (10 km, widened once to 25 km if empty,
+   as the finder does), per region: for EMERGENCY, a confirmed emergency department / only
+   hospitals with an unconfirmed one / nothing; for each specialist at ROUTINE, a matching
+   facility / only hospitals / only general practices / nothing.
+6. **Name inference** (pooled over regions): for facilities that have a specialty from a
+   category, precision and recall of the name keywords per specialist, with the category as
+   reference. The categories are themselves imperfect; this is agreement, not accuracy.
+7. **Not measured:** whether a listed facility exists, is open, or has the department; OSM
+   coverage; travel time (distances are straight-line). The Overpass and Google providers and
+   the opening-hours logic are verified by unit tests on fixtures, not on live data.
+
 ## 4. Metrics
 
 | Metric | Definition |
@@ -249,3 +286,4 @@ draft. Every report says so.
   with a disclosure of the development done on validation patients.
 - 0.5 (Phase 5 results): post-hoc correction of the faithfulness premises (§3c), disclosed;
   the pre-registered result stays primary.
+- 0.6 (Phase 6): facility finder audit (§3d) added before the first extract.

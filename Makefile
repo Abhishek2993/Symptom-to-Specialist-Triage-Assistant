@@ -2,7 +2,7 @@
 DATA_DIR ?= data/raw/ddxplus
 LOCK     ?= manifests/ddxplus_en.lock.json
 
-.PHONY: help setup lint format typecheck test check data data-lock data-report train eval eval-interactive corpus corpus-lock eval-retrieval eval-llm smoke
+.PHONY: help setup lint format typecheck test check data data-lock data-report train eval eval-interactive corpus corpus-lock eval-retrieval eval-llm facilities eval-facilities smoke
 
 help:  ## Show available targets
 	@grep -E '^[a-zA-Z_-]+:.*?## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-16s %s\n", $$1, $$2}'
@@ -55,6 +55,12 @@ eval-retrieval:  ## Phase 4: retrieval and grounding-support evaluation -> eval/
 
 eval-llm:  ## Phase 5: LLM explanations, faithfulness, ablation -> eval/reports/phase5/ (needs Ollama)
 	uv run python -m triage.evaluation.llm_eval --config configs/phase5.yaml
+
+facilities:  ## Phase 6: build offline facility extracts from Overture Maps places -> data/facilities/
+	uv run python -m triage.facilities.overture --config configs/phase6.yaml
+
+eval-facilities:  ## Phase 6: facility finder audit -> eval/reports/phase6/
+	uv run python -m triage.evaluation.facility_audit --config configs/phase6.yaml
 
 smoke:  ## End-to-end pipeline check on SYNTHETIC data -> data/smoke/ (not results)
 	uv run python -m triage.data.synthetic --out data/smoke/ddxplus --patients 4000
