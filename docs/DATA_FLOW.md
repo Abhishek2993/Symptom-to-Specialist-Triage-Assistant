@@ -1,6 +1,6 @@
 # Data flow
 
-**Version 0.3 (draft, Phase 5).** Describes the target design. Each component's section is
+**Version 0.4 (draft, Phase 6).** Describes the target design. Each component's section is
 confirmed against the implementation when that component is built.
 
 Under GDPR, data concerning health is a special category (Art. 9). The system is designed so
@@ -22,13 +22,13 @@ told exactly what leaves and where it goes before it does.
 |---|---|---|
 | Age, sex, answers | Browser ↔ local backend (memory only) | Same, **plus** the relevant parts sent to the cloud LLM provider for explanation text |
 | Retrieved corpus passages | Local vector store | Sent to the cloud LLM together with the answers |
-| Approximate location | To the OpenStreetMap Overpass API as a *generic* query (all hospitals/clinics/doctors in a box); specialty filtering is local | Same |
+| Approximate location | Default: to the OpenStreetMap Overpass API as a *generic* query (all hospitals/clinics/doctors around a ~1 km grid point); specialty filtering and exact distances are local. With an offline extract: nowhere | Same; Google Places only if the operator enables it (disclosed) |
 | Map tiles | Tile server sees the tile area | Same |
 | Doctor summary | Generated in memory; downloaded by the browser | Same |
 | Telemetry | Disabled (web framework, vector store) | Disabled |
 
-Note: even in local mode, the facility search reveals an approximate area to the Overpass
-server. It is opt-in and is disclosed on screen.
+Note: unless an offline extract is used, the facility search reveals an approximate area to
+the Overpass server. It is opt-in and is disclosed on screen.
 
 ## Implemented so far (Phase 1)
 
@@ -71,6 +71,22 @@ What is sent to the LLM, per candidate condition (`triage.explain.prompts`):
   wrap its client in this cache.
 - **The NLI checker** (`nli-deberta-v3-small`) runs locally with ONNX Runtime; downloaded once
   from Hugging Face, no user data involved.
+
+## Implemented so far (Phase 6: facility search)
+
+| Step | What is sent | What is not sent |
+|---|---|---|
+| Overpass (default) | A grid point rounded to 0.01° (~1 km) and a radius widened to cover the grid cell; a fixed, generic query for hospitals, clinics and doctors | The exact position, the urgency, the specialist, any answer |
+| Google Places (optional, off by default) | The same grid point and radius, the place types "doctor" and "hospital", and the operator's API key | Same as above |
+| Offline extract | Nothing: the search runs on a file on the machine | - |
+
+- The exact position is used in memory to compute straight-line distances and is then
+  discarded. It is not logged: error messages name the provider and the HTTP status, never
+  coordinates (tested).
+- Requests carry a generic user agent (`triage-assistant/0.1 (research prototype)`), no
+  identifiers.
+- Offline extracts are built in advance from Overture Maps open data (`make facilities`) by
+  range requests to Amazon S3 for whole regions; no user data is involved.
 
 ## Dataset and corpus (offline, development time only)
 

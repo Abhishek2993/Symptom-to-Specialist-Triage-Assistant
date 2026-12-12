@@ -52,7 +52,7 @@ Living document. Each phase ends with working code, tests and a note in `docs/pr
 | 3 ✅ | Expected-information-gain question selection; DDXPlus question dependencies; stopping rule; simulated patients | Accuracy & under-triage vs. #questions, against random and fixed-order baselines |
 | 4 ✅ | Licence verification → CORPUS_SOURCES.md; MedlinePlus Health Topics + licence-checked PMC reviews (StatPearls excluded: ND licence); condition-tagged chunks; in-memory index (no vector DB, ADR 0007); BM25 vs BGE-small vs hybrid; rank-based grounding-support rule | Hit@k / MRR and true- vs wrong-condition support on DDXPlus symptom queries, per condition (EVALUATION.md §3b) |
 | 5 ✅ | LLM provider interface (Ollama default, OpenAI-compatible optional); cited explanations with citation and content guards and an NLI faithfulness check; escalate-only by one level via verified warning signs (the planned LLM *reranker* was dropped: Phase 4 showed retrieval cannot tell right from wrong candidates, ADR 0008); pinned model digests, temperature 0, cached outputs | Ablations (classical / LLM / hybrid; ± rules); faithfulness via NLI (EVALUATION.md §3c) + blind annotation sheet of 100 sentences (pending) |
-| 6 | Overpass provider; opening_hours parsing; "hours unknown" shown; timeouts | Fixture-based tests; emergency output never blocked on this |
+| 6 ✅ | Provider interface: Overpass (default, multi-endpoint fallback), offline Overture extracts, optional Google Places; ~1 km coarse generic queries; opening_hours via opening-hours-py (open / closed / unknown, holiday caveat); specialty from tags or conservative name keywords (YAML); finder with time budget that never raises; emergency numbers first (ADR 0009) | Fixture tests for every provider and the ranking rules; property test that coarsening loses no facility; audit of open-data coverage in 8 Indian cities, 4 rural districts and Berlin (EVALUATION.md §3d) |
 | 7 | Web UI; fixed disclaimer; cloud-mode banner; printable summary; no telemetry | Mobile check; privacy checklist |
 | 8 | Vignette run on the frozen system; plots; final docs | One command regenerates every number in the README |
 
@@ -70,6 +70,8 @@ Living document. Each phase ends with working code, tests and a note in `docs/pr
   guideline on *chronic* cardiomyopathy, while DDXPlus patients have acute symptoms). More CC BY
   or public-domain sources (e.g. WHO, CDC) could close them; they are re-checked by `make corpus`.
 - ~~Verify India crisis-line numbers~~ Done in Phase 1 (112, 108, Tele-MANAS 14416).
+- Live check of the Overpass provider and of OpenStreetMap coverage in India (the build
+  environment could not reach OpenStreetMap; Phase 6 measured Overture data instead).
 - Check the 11 `unverified` rule sources in `rules/red_flags.v1.yaml` (nhs.uk / NICE were not
   reachable from the build environment).
 - ~~Map DDXPlus evidences to red-flag findings~~ Done in Phase 3 (draft, needs review).

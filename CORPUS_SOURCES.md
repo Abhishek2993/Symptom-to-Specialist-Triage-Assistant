@@ -29,3 +29,17 @@ of every source file are committed in [`manifests/corpus.lock.json`](manifests/c
 
 Documented separately: [docs/data/DDXPLUS_DATA_CARD.md](docs/data/DDXPLUS_DATA_CARD.md)
 (DDXPlus, CC BY 4.0).
+
+## Facility data (Phase 6)
+
+Not part of the explanation corpus; listed here so that every external data source and its
+licence is in one place.
+
+| Source | Use | Licence | Attribution shown |
+|---|---|---|---|
+| OpenStreetMap via the Overpass API | Default live facility search | ODbL 1.0 | "© OpenStreetMap contributors" |
+| Overture Maps places, release 2026-11-18.0 | Offline extracts and the Phase 6 audit | CDLA-Permissive-2.0 (records with any other source licence are dropped: 839 in the audit regions, all Apache-2.0) | "© Overture Maps Foundation" |
+| Google Places API (New) | Optional provider, off by default | Google Maps Platform Terms (no storage of results) | "Data from Google" |
+
+Extracts are built locally and not committed; `data/facilities/overture/<release>/manifest.json`
+records the SHA-256 of every output file.

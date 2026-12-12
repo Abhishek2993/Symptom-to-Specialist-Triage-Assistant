@@ -44,8 +44,8 @@ The goal is to shorten the path to the right doctor. The system does not diagnos
 | 3 | Adaptive questionnaire + interactive evaluation | ✅ done ([notes](docs/progress/PHASE_3.md), [report](eval/reports/phase3/report.md)) |
 | 4 | Open-licence RAG corpus + retrieval evaluation | ✅ done ([notes](docs/progress/PHASE_4.md), [report](eval/reports/phase4/report.md)) |
 | 5 | LLM explanations + hybrid + faithfulness evaluation | ✅ done ([notes](docs/progress/PHASE_5.md), [report](eval/reports/phase5/report.md)) |
-| 6 | Facility finder (OpenStreetMap) | next |
-| 7 | Web UI | planned |
+| 6 | Facility finder (OpenStreetMap, offline extracts) | ✅ done ([notes](docs/progress/PHASE_6.md), [report](eval/reports/phase6/report.md)) |
+| 7 | Web UI | next |
 | 8 | Full evaluation, vignette comparison, final docs | planned |
 
 The full plan, the scope decisions behind it, and its known weaknesses: [docs/PLAN.md](docs/PLAN.md).
@@ -97,6 +97,14 @@ pinned model ([setup](docs/progress/PHASE_5.md#reproducing)); nothing is sent of
 
 ```bash
 make eval-llm        # -> eval/reports/phase5/report.md (about 3 hours on a 4-core CPU)
+```
+
+Facility search: build offline extracts from Overture Maps open data and audit what they
+support (the live default, OpenStreetMap via Overpass, needs no setup):
+
+```bash
+make facilities       # ~220 MB of Overture row groups for 13 regions -> data/facilities/
+make eval-facilities  # -> eval/reports/phase6/report.md
 ```
 
 ## Results (DDXPlus, simulated patients)
@@ -158,6 +166,26 @@ rules and condition map decide.
 - A blind human annotation of 100 sentences is pending.
 [Phase 5 notes](docs/progress/PHASE_5.md).
 
+### Facility finder (Phase 6)
+
+The app's own finder was run at 500 points in each of 8 Indian cities, 4 rural districts and
+Berlin, on Overture Maps open data. OpenStreetMap, the live default, could not be reached
+from the build environment.
+
+| | Indian cities | Rural districts | Berlin |
+|---|---|---|---|
+| Facilities with opening hours | 0% | 0% | 0% |
+| Confirmed emergency department within 10 km | 0-99% | 0% | 93% |
+| Any hospital within 10 km | 100% | 87-100% | 100% |
+| Matching specialist shown first (ROUTINE) | 90-100% | 5-32% | 97% |
+
+Open data rarely says whether a hospital has an emergency department, and never gives its
+opening hours here. So at EMERGENCY the app shows the emergency numbers first, lists only
+*confirmed* emergency departments as such, and labels the rest "emergency department not
+confirmed". Hours are shown as "not listed" rather than guessed. Providers only ever see a
+~1 km grid point, never the exact position or what the user needs.
+[Phase 6 notes](docs/progress/PHASE_6.md).
+
 ## Repository layout
 
 ```
@@ -183,3 +211,6 @@ DDXPlus patients are synthetic, so DDXPlus accuracy measures agreement with the 
 not clinical validity. The external check is a small set of published clinical vignettes.
 The specialist map and red-flag rules have not yet been reviewed by a clinician, and 11 of
 the 20 rule sources still need to be checked against the original guidance.
+Facility listings come from open map data, which in India rarely has opening hours or
+emergency-department tags and is thin outside cities; the live OpenStreetMap provider has only
+been tested against synthetic responses.

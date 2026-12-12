@@ -36,6 +36,9 @@ an assessment by a health professional.
   explicit "outside what this tool can assess" answer with advice to see a general physician
   and the emergency numbers. They never get a ROUTINE default.
 - Explanations are possibilities, never a diagnosis; the UI says so on every result page.
+- Nearby facilities are a convenience, taken from open map data. The app does not confirm
+  that a facility is open, has the department, or has an emergency department. Unless the data
+  says so explicitly, it says it does not know. The emergency numbers always come first.
 
 ## Regulatory reflection (EU MDR 2017/745)
 
