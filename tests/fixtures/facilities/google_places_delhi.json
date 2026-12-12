@@ -1,0 +1,17 @@
+{
+  "places": [
+    {"id": "p1", "displayName": {"text": "Synthetic General Hospital"}, "primaryType": "hospital",
+     "types": ["hospital", "health", "point_of_interest"], "businessStatus": "OPERATIONAL",
+     "location": {"latitude": 28.60, "longitude": 77.20},
+     "currentOpeningHours": {"openNow": true}, "nationalPhoneNumber": "011 0000 0000"},
+    {"id": "p2", "displayName": {"text": "Delhi Heart Clinic"}, "primaryType": "doctor",
+     "types": ["doctor", "health"], "businessStatus": "OPERATIONAL",
+     "location": {"latitude": 28.62, "longitude": 77.22}},
+    {"id": "p3", "displayName": {"text": "Bright Smile"}, "primaryType": "dental_clinic",
+     "types": ["dental_clinic", "dentist", "doctor", "health"], "businessStatus": "OPERATIONAL",
+     "location": {"latitude": 28.63, "longitude": 77.23}},
+    {"id": "p4", "displayName": {"text": "Closed Nursing Home"}, "primaryType": "hospital",
+     "types": ["hospital", "health"], "businessStatus": "CLOSED_PERMANENTLY",
+     "location": {"latitude": 28.64, "longitude": 77.24}}
+  ]
+}

@@ -237,6 +237,7 @@ def to_facility(row: dict[str, Any], knowledge: FacilityKnowledge) -> Facility |
         ),
         specialities=specialities,
         speciality_source=source,
+        other_speciality=knowledge.overture_other_speciality(primary),
         emergency=Emergency.YES if "emergency_department" in path else Emergency.UNKNOWN,
         phone=(row.get("phones") or [None])[0],
         website=(row.get("websites") or [None])[0],

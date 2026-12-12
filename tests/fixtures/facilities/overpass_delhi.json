@@ -1,0 +1,33 @@
+{
+  "version": 0.6,
+  "generator": "synthetic fixture",
+  "elements": [
+    {"type": "way", "id": 1001, "center": {"lat": 28.5672, "lon": 77.2100},
+     "tags": {"amenity": "hospital", "healthcare": "hospital", "name": "एम्स",
+              "name:en": "All India Institute of Medical Sciences", "emergency": "yes"}},
+    {"type": "node", "id": 2001, "lat": 28.6201, "lon": 77.2101,
+     "tags": {"amenity": "clinic", "healthcare": "clinic", "name": "Synthetic Cardiac Care",
+              "healthcare:speciality": "cardiology", "opening_hours": "Mo-Sa 09:00-20:00"}},
+    {"type": "node", "id": 2002, "lat": 28.6150, "lon": 77.2050,
+     "tags": {"amenity": "doctors", "name": "Dr Rao ENT Clinic"}},
+    {"type": "node", "id": 2003, "lat": 28.6160, "lon": 77.2060,
+     "tags": {"amenity": "clinic", "name": "Herbal Wellness", "healthcare:speciality": "ayurveda"}},
+    {"type": "node", "id": 2004, "lat": 28.6170, "lon": 77.2070,
+     "tags": {"amenity": "hospital", "name": "Day Care Hospital", "emergency": "no"}},
+    {"type": "node", "id": 2005, "lat": 28.6180, "lon": 77.2080,
+     "tags": {"amenity": "clinic", "name": "Smile Dental Clinic"}},
+    {"type": "node", "id": 2006, "lat": 28.6190, "lon": 77.2090,
+     "tags": {"amenity": "pharmacy", "name": "Synthetic Chemist"}},
+    {"type": "way", "id": 1002,
+     "tags": {"amenity": "hospital", "name": "Hospital without coordinates"}},
+    {"type": "node", "id": 2007, "lat": 28.5700, "lon": 77.2200,
+     "tags": {"healthcare": "centre", "name": "Synthetic Health Centre",
+              "addr:housenumber": "12", "addr:street": "Ring Road", "addr:city": "New Delhi",
+              "addr:postcode": "110029", "phone": "+91 11 0000 0000"}},
+    {"type": "node", "id": 2008, "lat": 28.6300, "lon": 77.2150,
+     "tags": {"amenity": "clinic", "name": "Neighbourhood Clinic", "opening_hours": "Mo-Fr 9-5"}},
+    {"type": "node", "id": 2009, "lat": 28.6310, "lon": 77.2160,
+     "tags": {"amenity": "clinic", "name": "Synthetic Women's Clinic",
+              "healthcare:speciality": "gynaecology"}}
+  ]
+}

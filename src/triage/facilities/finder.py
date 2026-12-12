@@ -213,7 +213,11 @@ def rank(
                 Specialist.GENERAL_PHYSICIAN in f.specialities
             ):
                 return True
-            return not f.specialities and f.kind is not FacilityKind.HOSPITAL
+            return (
+                not f.specialities
+                and not f.other_speciality
+                and f.kind is not FacilityKind.HOSPITAL
+            )
 
         matches = [r for r in by_distance if specialist in r.facility.specialities]
         taken = {r.facility.id for r in matches}

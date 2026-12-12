@@ -12,7 +12,7 @@
 #   suggests ..." and evaluated against the categories in the Phase 6 audit.
 # - Excluded facilities (dentists, labs, alternative medicine, ...) are never shown: the app
 #   recommends medical doctors only.
-version: 1
+version: 2  # v2 (Phase 6, before the audit ran): overture_kept_category, overture_generic_category
 
 osm_speciality:
   general: general_physician
@@ -74,6 +74,23 @@ overture_category:
   pediatric_clinic: pediatrician
   pediatrics: pediatrician
   allergy_and_immunology: allergist
+
+# Overture primary categories that are kept even when an ancestor is excluded. Overture's
+# taxonomy files "doctors_office" under "diagnostics_imaging_or_lab_service"; without this, every
+# doctor's office would be dropped with the labs.
+overture_kept_category: [doctors_office]
+
+# Overture primary categories that say nothing about a specialty. A facility whose primary
+# category is not in this list and not mapped above has *another* specialty (dermatology,
+# gynaecology, ...): it is not listed as a general practice.
+overture_generic_category:
+  [health_care, outpatient_care_facility, doctors_office, medical_service, hospital,
+   specialty_hospital, emergency_department, emergency_or_urgent_care_facility, walk_in_clinic,
+   primary_care_or_general_clinic, family_practice, internal_medicine, general_practice,
+   medical_center, clinic]
+
+# OSM healthcare:speciality values that say nothing about a specialty.
+osm_generic_speciality: [general, family, general_practice, internal, emergency, community]
 
 # Overture categories (matched against primary and hierarchy) that are never shown.
 overture_excluded_category:

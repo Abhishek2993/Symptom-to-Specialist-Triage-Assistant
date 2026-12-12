@@ -214,6 +214,13 @@ limitation, not estimated).
    coverage; travel time (distances are straight-line). The Overpass and Google providers and
    the opening-hours logic are verified by unit tests on fixtures, not on live data.
 
+**Change before the audit ran (disclosed).** Inspecting the first extract (before any audit
+metric was computed) showed that Overture files `doctors_office` under
+`diagnostics_imaging_or_lab_service`, so the v1 exclusion rule removed every doctor's office
+with the labs. Knowledge map v2 keeps `doctors_office` and marks facilities whose category is a
+specialty the app does not recommend (e.g. dermatology), so they are not offered as general
+practices. The extracts were rebuilt and the audit run once, on v2.
+
 ## 4. Metrics
 
 | Metric | Definition |

@@ -93,6 +93,7 @@ def _parse_one(element: Mapping[str, Any], knowledge: FacilityKnowledge) -> Faci
         location=Coordinates(lat=float(lat), lon=float(lon)),
         specialities=specialities,
         speciality_source=source,
+        other_speciality=knowledge.osm_other_speciality(tags.get("healthcare:speciality")),
         emergency=emergency,
         opening_hours=tags.get("opening_hours"),
         phone=tags.get("contact:phone") or tags.get("phone"),

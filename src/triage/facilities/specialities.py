@@ -31,6 +31,9 @@ class FacilityKnowledge(BaseModel):
     osm_excluded_speciality: frozenset[str]
     overture_category: dict[str, Specialist]
     overture_excluded_category: frozenset[str]
+    overture_kept_category: frozenset[str]
+    overture_generic_category: frozenset[str]
+    osm_generic_speciality: frozenset[str]
     name_excluded: tuple[str, ...]
     name_excluded_unless_hospital: tuple[str, ...]
     name_keywords: dict[Specialist, tuple[str, ...]]
@@ -57,10 +60,24 @@ class FacilityKnowledge(BaseModel):
     def from_osm(self, speciality_tag: str | None) -> tuple[tuple[Specialist, ...], bool]:
         """Specialists from ``healthcare:speciality`` ("cardiology;paediatrics"), and whether
         the facility is out of scope (every listed speciality is excluded)."""
-        values = [v.strip().lower() for v in (speciality_tag or "").split(";") if v.strip()]
+        values = self._osm_values(speciality_tag)
         found = _unique(self.osm_speciality[v] for v in values if v in self.osm_speciality)
         excluded = bool(values) and all(v in self.osm_excluded_speciality for v in values)
         return found, excluded
+
+    def osm_other_speciality(self, speciality_tag: str | None) -> bool:
+        """A listed speciality the app does not recommend (e.g. "gynaecology")."""
+        values = self._osm_values(speciality_tag)
+        return any(
+            v not in self.osm_speciality
+            and v not in self.osm_generic_speciality
+            and v not in self.osm_excluded_speciality
+            for v in values
+        )
+
+    @staticmethod
+    def _osm_values(tag: str | None) -> list[str]:
+        return [v.strip().lower() for v in (tag or "").split(";") if v.strip()]
 
     # -- Overture --------------------------------------------------------------------------
 
@@ -69,11 +86,21 @@ class FacilityKnowledge(BaseModel):
     ) -> tuple[tuple[Specialist, ...], bool]:
         """Specialists from the taxonomy, and whether the primary category is out of scope."""
         path = [c for c in (*hierarchy, primary) if c]
-        excluded = any(c in self.overture_excluded_category for c in path)
+        if primary in self.overture_excluded_category:
+            excluded = True
+        elif primary in self.overture_kept_category or primary in self.overture_category:
+            excluded = False
+        else:
+            excluded = any(c in self.overture_excluded_category for c in path)
         found = _unique(
             self.overture_category[c] for c in (*path, *alternates) if c in self.overture_category
         )
         return found, excluded
+
+    def overture_other_speciality(self, primary: str | None) -> bool:
+        return bool(primary) and (
+            primary not in self.overture_category and primary not in self.overture_generic_category
+        )
 
     # -- Names -----------------------------------------------------------------------------
 

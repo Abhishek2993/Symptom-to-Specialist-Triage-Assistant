@@ -47,6 +47,9 @@ class Facility(BaseModel):
     location: Coordinates
     specialities: tuple[Specialist, ...] = ()
     speciality_source: SpecialitySource | None = None
+    # The source lists a specialty the app does not recommend (e.g. dermatology): such a
+    # facility is never offered as a general practice.
+    other_speciality: bool = False
     emergency: Emergency = Emergency.UNKNOWN
     opening_hours: str | None = None  # OpenStreetMap opening_hours syntax, as published
     open_now: bool | None = None  # only providers that compute it themselves (Google)
