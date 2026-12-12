@@ -136,8 +136,8 @@ Micro-averaged: precision 81%, recall 16%.
 ```json
 {
   "git": {
-    "commit": "b9e1c8a8251a32c5e80de18aa83a61a3a3feb5e0",
-    "dirty": true
+    "commit": "4c02a6917e2c3cf3310580ce2f628f35257ecc2b",
+    "dirty": false
   },
   "extracts": {
     "delhi": {

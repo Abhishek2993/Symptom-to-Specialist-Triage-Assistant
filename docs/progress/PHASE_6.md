@@ -95,7 +95,9 @@ rebuilt and the audit run once, on v2 (EVALUATION.md §3d). Regression tests pin
   - the time budget, provider bugs, and widening the search once;
   - a property test that coarsening loses no facility;
   - an end-to-end audit on a tiny synthetic extract.
-- The audit ran at a clean commit; the report records it.
+- The audit ran at a clean commit (`4c02a69`); the report records it. The extract files were
+  built earlier with the same knowledge map (v2). The report pins them by SHA-256, so a
+  rebuilt extract that differs is detectable. Re-running the audit gave identical numbers.
 
 ## Reproducing
 
